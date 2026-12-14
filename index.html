@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101014">
+  <title>Каталог периферии · Tech</title>
+  <link rel="icon" href="/tech/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/tech/style.css">
+  <script type="module" src="/tech/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">К содержанию</a>
+  <div class="blossoms" aria-hidden="true"></div>
+  <div class="shell">
+    <header>
+      <a class="brand" href="/tech" aria-label="На главную каталога">
+        <!-- Две полосы из mark.svg появляются по очереди, даже пока грузится каталог. -->
+        <svg width="48" height="32" viewBox="0 0 48 32" fill="currentColor" aria-hidden="true">
+          <path d="M0 29 18 4h13L13 29z"/><path d="M18 29 36 4h12L30 29z"/>
+        </svg>
+      </a>
+      <div class="search-wrap"><label class="search"><span data-icon="search"></span><input id="query" type="search" aria-label="Поиск по моделям" placeholder="Поиск по моделям" autocomplete="off"></label></div>
+      <nav id="tools" aria-label="Личные разделы"></nav>
+    </header>
+    <main id="content" tabindex="-1" aria-busy="true">
+      <div class="toolbar"><h1 id="heading">Каталог периферии</h1><div id="options"></div></div>
+      <nav id="tabs" aria-label="Каталог"></nav>
+      <div id="filters"></div><div id="results"></div>
+    </main>
+    <footer><div id="credits"></div><span id="demo-foot"></span></footer>
+  </div>
+  <div id="notice" role="status" aria-live="polite"></div>
+  <noscript>Для поиска и сравнения устройств включи JavaScript.</noscript>
+</body>
+</html>
