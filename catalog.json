@@ -5,7 +5,6 @@
       "label": "Мыши",
       "filters": [
         "sensor",
-        "grip",
         "shape"
       ]
     },
@@ -24,7 +23,6 @@
   },
   "labels": {
     "sensor": "Сенсор",
-    "grip": "Хват",
     "shape": "Форма",
     "weight": "Масса",
     "driver": "Излучатель",
@@ -118,20 +116,18 @@
         "switch": "Omron Optical",
         "encoder": "F-Switch",
         "shape": "Симметричная",
-        "click": "0,5 мс",
-        "grip": "малая ладонь: когтевой/пальцевый; средняя ладонь: когтевой/пальцевый; большая ладонь: пальцевый"
+        "click": "0,5 мс"
       },
       "offers": [
         {
           "shop": "Ozon",
           "condition": "new",
-          "status": "missing",
-          "amount": null,
-          "checkedAt": null,
-          "url": "https://www.ozon.ru/product/igrovaya-besprovodnaya-myshka-scyrox-v6-blue-3437056232/",
+          "status": "available",
+          "amount": 5043,
+          "checkedAt": "2026-12-15",
+          "url": "https://www.ozon.ru/product/scyrox-igrovaya-mysh-besprovodnaya-v6-pixart3950-30000dpi-siniy-6048172638/",
           "snapshot": 7211,
-          "snapshotLabel": "конец ноября 2026",
-          "failedAttempt": "2026-12-14"
+          "snapshotLabel": "конец ноября 2026"
         },
         {
           "shop": "Wildberries",
@@ -257,7 +253,6 @@
         "sensor": "HERO 2",
         "weight": "61 г",
         "shape": "Симметричная",
-        "grip": "Ладонь",
         "switch": "Индуктивные HITS",
         "connection": "LIGHTSPEED",
         "encoder": "TTC Dustproof",
@@ -366,13 +361,12 @@
         {
           "shop": "Ozon",
           "condition": "new",
-          "status": "missing",
-          "amount": null,
-          "checkedAt": null,
+          "status": "available",
+          "amount": 29247,
+          "checkedAt": "2026-12-15",
           "url": "https://www.ozon.ru/product/naushniki-hifiman-sundara-1416987993/",
           "snapshot": 31336,
-          "snapshotLabel": "ноя. 2026",
-          "failedAttempt": "2026-12-14"
+          "snapshotLabel": "ноя. 2026"
         },
         {
           "shop": "Wildberries",
@@ -464,8 +458,7 @@
         "poll": "До 8000 Гц",
         "connection": "USB и 2,4 ГГц",
         "encoder": "TTC Silver Dustproof",
-        "click": "0,67 мс",
-        "grip": "малая ладонь: ладонный; средняя ладонь: когтевой/ладонный; большая ладонь: когтевой/ладонный"
+        "click": "0,67 мс"
       },
       "offers": [
         {
@@ -533,20 +526,18 @@
         "sensor": "Focus Pro 30K",
         "switch": "Razer Optical Gen-3",
         "encoder": "TTC Gold Dustproof",
-        "click": "0,7 мс",
-        "grip": "малая ладонь: ладонный; средняя ладонь: ладонный; большая ладонь: когтевой/ладонный"
+        "click": "0,7 мс"
       },
       "offers": [
         {
           "shop": "Ozon",
           "condition": "new",
-          "status": "missing",
-          "amount": null,
-          "checkedAt": null,
+          "status": "available",
+          "amount": 7511,
+          "checkedAt": "2026-12-15",
           "url": "https://www.ozon.ru/product/razer-deathadder-v3-pro-besprovodnaya-mysh-chernaya-1502540530/",
           "snapshot": 7970,
-          "snapshotLabel": "дек. 2026",
-          "failedAttempt": "2026-12-14"
+          "snapshotLabel": "дек. 2026"
         },
         {
           "shop": "Wildberries",
@@ -615,13 +606,12 @@
         {
           "shop": "Ozon",
           "condition": "new",
-          "status": "missing",
-          "amount": null,
-          "checkedAt": null,
+          "status": "available",
+          "amount": 32999,
+          "checkedAt": "2026-12-15",
           "url": "https://www.ozon.ru/product/naushniki-sony-wh-1000xm6-chernyy-2207359674/",
           "snapshot": 32999,
-          "snapshotLabel": "10.12.2026",
-          "failedAttempt": "2026-12-14"
+          "snapshotLabel": "10.12.2026"
         },
         {
           "shop": "Wildberries",
@@ -708,8 +698,7 @@
         "switch": "Omron Optical",
         "encoder": "F-Switch",
         "shape": "Симметричная",
-        "click": "0,5 мс",
-        "grip": "малая ладонь: когтевой; средняя ладонь: когтевой; большая ладонь: пальцевый/когтевой"
+        "click": "0,5 мс"
       },
       "offers": [
         {
@@ -851,20 +840,18 @@
         "weight": "48 г",
         "switch": "Huano Ice Berry Pink Dot",
         "encoder": "F-Switch E10",
-        "shape": "Симметричная",
-        "grip": "малая ладонь: когтевой; средняя ладонь: когтевой; большая ладонь: пальцевый/когтевой"
+        "shape": "Симметричная"
       },
       "offers": [
         {
           "shop": "Ozon",
           "condition": "new",
-          "status": "missing",
-          "amount": null,
-          "checkedAt": null,
+          "status": "available",
+          "amount": 3873,
+          "checkedAt": "2026-12-15",
           "url": "https://www.ozon.ru/product/vxe-igrovaya-mysh-besprovodnaya-dragonfly-r1-pro-1k-2-4ghz-i-4k-provodnaya-chernyy-matovyy-1960130348/",
           "snapshot": 3876,
-          "snapshotLabel": "13.12.2026",
-          "failedAttempt": "2026-12-14"
+          "snapshotLabel": "13.12.2026"
         },
         {
           "shop": "Wildberries",
@@ -1015,20 +1002,18 @@
         "weight": "53г",
         "switch": "Omron Optical",
         "encoder": "TTC Gold Dustproof",
-        "shape": "Симметричная",
-        "grip": "малая ладонь: ладонный; средняя ладонь: когтевой/ладонный; большая ладонь: когтевой/ладонный"
+        "shape": "Симметричная"
       },
       "offers": [
         {
           "shop": "Ozon",
           "condition": "new",
-          "status": "missing",
-          "amount": null,
-          "checkedAt": null,
+          "status": "available",
+          "amount": 8171,
+          "checkedAt": "2026-12-15",
           "url": "https://www.ozon.ru/product/igrovaya-mysh-besprovodnaya-mchose-a7x-ultra-trehrezhimnoe-podklyuchenie-500-mach-razreshenie-42000-4131878438/",
           "snapshot": 7947,
-          "snapshotLabel": "ноя. 2026",
-          "failedAttempt": "2026-12-14"
+          "snapshotLabel": "ноя. 2026"
         },
         {
           "shop": "Wildberries",
@@ -1094,13 +1079,12 @@
         {
           "shop": "Ozon",
           "condition": "new",
-          "status": "missing",
-          "amount": null,
-          "checkedAt": null,
+          "status": "available",
+          "amount": 17395,
+          "checkedAt": "2026-12-15",
           "url": "https://www.ozon.ru/product/sennheiser-naushniki-besprovodnye-s-mikrofonom-sennheiser-momentum-4-wireless-3-5-mm-usb-type-1223030216/",
           "snapshot": 16086,
-          "snapshotLabel": "ноя. 2026",
-          "failedAttempt": "2026-12-14"
+          "snapshotLabel": "ноя. 2026"
         },
         {
           "shop": "Wildberries",
@@ -1319,7 +1303,6 @@
       "params": {
         "sensor": "PAW3950",
         "shape": "Симметричная",
-        "grip": "Коготь",
         "connection": "USB, 2,4 ГГц и Bluetooth",
         "poll": "До 8000 Гц",
         "weight": "59г",
@@ -1400,11 +1383,10 @@
         {
           "shop": "Ozon",
           "condition": "new",
-          "status": "missing",
-          "amount": null,
-          "checkedAt": null,
-          "url": "https://www.ozon.ru/product/3166987294/",
-          "failedAttempt": "2026-12-14"
+          "status": "available",
+          "amount": 11980,
+          "checkedAt": "2026-12-15",
+          "url": "https://www.ozon.ru/product/3166987294/"
         },
         {
           "shop": "Wildberries",
@@ -1469,13 +1451,12 @@
         {
           "shop": "Ozon",
           "condition": "new",
-          "status": "missing",
-          "amount": null,
-          "checkedAt": null,
+          "status": "available",
+          "amount": 4875,
+          "checkedAt": "2026-12-15",
           "url": "https://www.ozon.ru/product/huawei-naushniki-besprovodnye-s-mikrofonom-huawei-freebuds-5i-bluetooth-usb-type-c-siniy-5749795920/",
           "snapshot": 4808,
-          "snapshotLabel": "ноя. 2026",
-          "failedAttempt": "2026-12-14"
+          "snapshotLabel": "ноя. 2026"
         },
         {
           "shop": "Wildberries",
@@ -1539,13 +1520,12 @@
         {
           "shop": "Ozon",
           "condition": "new",
-          "status": "missing",
-          "amount": null,
-          "checkedAt": null,
+          "status": "available",
+          "amount": 17735,
+          "checkedAt": "2026-12-15",
           "url": "https://www.ozon.ru/product/1726125794/",
           "snapshot": 17766,
-          "snapshotLabel": "ноя. 2026",
-          "failedAttempt": "2026-12-14"
+          "snapshotLabel": "ноя. 2026"
         },
         {
           "shop": "Wildberries",
@@ -1631,13 +1611,12 @@
         {
           "shop": "Ozon",
           "condition": "new",
-          "status": "missing",
-          "amount": null,
-          "checkedAt": null,
+          "status": "available",
+          "amount": 9679,
+          "checkedAt": "2026-12-15",
           "url": "https://www.ozon.ru/product/mchose-igrovaya-klaviatura-provodnaya-ace68-turbo-mount-tai-magnetic-switch-gt-taishan-magnetic-4981492855/",
           "snapshot": 9587,
-          "snapshotLabel": "дек. 2026",
-          "failedAttempt": "2026-12-15"
+          "snapshotLabel": "дек. 2026"
         },
         {
           "shop": "Wildberries",
@@ -1701,13 +1680,12 @@
         {
           "shop": "Ozon",
           "condition": "new",
-          "status": "missing",
-          "amount": null,
-          "checkedAt": null,
+          "status": "available",
+          "amount": 7620,
+          "checkedAt": "2026-12-15",
           "url": "https://www.ozon.ru/product/naushniki-provodnye-jade-audio-jt1-5278012613/",
           "snapshot": 7497,
-          "snapshotLabel": "07.12.2026",
-          "failedAttempt": "2026-12-14"
+          "snapshotLabel": "07.12.2026"
         },
         {
           "shop": "Wildberries",
@@ -1794,13 +1772,12 @@
         {
           "shop": "Ozon",
           "condition": "new",
-          "status": "missing",
-          "amount": null,
-          "checkedAt": null,
+          "status": "available",
+          "amount": 487,
+          "checkedAt": "2026-12-15",
           "url": "https://www.ozon.ru/product/kz-naushniki-provodnye-s-mikrofonom-3-5-mm-seryy-1673219990/",
           "snapshot": 464,
-          "snapshotLabel": "ноя. 2026",
-          "failedAttempt": "2026-12-14"
+          "snapshotLabel": "ноя. 2026"
         },
         {
           "shop": "Wildberries",
@@ -1930,7 +1907,6 @@
         "sensor": "HERO 2",
         "weight": "60 г",
         "shape": "Эргономичная",
-        "grip": "Ладонь",
         "switch": "LIGHTFORCE",
         "connection": "LIGHTSPEED",
         "encoder": "TTC Silver Dustproof",
@@ -1940,13 +1916,12 @@
         {
           "shop": "Ozon",
           "condition": "new",
-          "status": "missing",
-          "amount": null,
-          "checkedAt": null,
+          "status": "available",
+          "amount": 12609,
+          "checkedAt": "2026-12-15",
           "url": "https://www.ozon.ru/product/logitech-g-pro-x-superlight-2-dex-besprovodnaya-igrovaya-mysh-chernaya-1767697372/",
           "snapshot": 10580,
-          "snapshotLabel": "ноя. 2026",
-          "failedAttempt": "2026-12-14"
+          "snapshotLabel": "ноя. 2026"
         },
         {
           "shop": "Wildberries",
@@ -2143,20 +2118,18 @@
         "switch": "Kailh GM 8.0",
         "encoder": "TTC Gold Dustproof",
         "shape": "Симметричная",
-        "click": "2,73 мс",
-        "grip": "малая ладонь: когтевой/пальцевый; средняя ладонь: когтевой/пальцевый; большая ладонь: пальцевый"
+        "click": "2,73 мс"
       },
       "offers": [
         {
           "shop": "Ozon",
           "condition": "new",
-          "status": "missing",
-          "amount": null,
-          "checkedAt": null,
+          "status": "available",
+          "amount": 9110,
+          "checkedAt": "2026-12-15",
           "url": "https://www.ozon.ru/product/mysh-attack-shark-r3-cosmic-black-paw3395-web-cnc-besprovodnaya-1613759472/",
           "snapshot": 9141,
-          "snapshotLabel": "ноя. 2026",
-          "failedAttempt": "2026-12-14"
+          "snapshotLabel": "ноя. 2026"
         },
         {
           "shop": "Wildberries",
@@ -2231,13 +2204,12 @@
         {
           "shop": "Ozon",
           "condition": "new",
-          "status": "missing",
-          "amount": null,
-          "checkedAt": null,
+          "status": "available",
+          "amount": 4568,
+          "checkedAt": "2026-12-15",
           "url": "https://www.ozon.ru/product/naushniki-igrovye-besprovodnye-mchose-v9-pro-c-mikrofonom-chernaya-stal-3385656853/",
           "snapshot": 4490,
-          "snapshotLabel": "ноя. 2026",
-          "failedAttempt": "2026-12-14"
+          "snapshotLabel": "ноя. 2026"
         },
         {
           "shop": "Wildberries",
@@ -2372,13 +2344,12 @@
         {
           "shop": "Ozon",
           "condition": "new",
-          "status": "missing",
-          "amount": null,
-          "checkedAt": null,
+          "status": "available",
+          "amount": 11255,
+          "checkedAt": "2026-12-15",
           "url": "https://www.ozon.ru/product/hifiman-he-400se-v2-stealth-magnet-naushniki-provodnye-3337795576/",
           "snapshot": 11795,
-          "snapshotLabel": "09.12.2026",
-          "failedAttempt": "2026-12-14"
+          "snapshotLabel": "09.12.2026"
         },
         {
           "shop": "Wildberries",
@@ -2531,8 +2502,7 @@
         "weight": "49г",
         "switch": "Omron Optical",
         "encoder": "F Switch",
-        "shape": "Симметричная",
-        "grip": "малая ладонь: когтевой/пальцевый; средняя ладонь: когтевой/пальцевый; большая ладонь: пальцевый"
+        "shape": "Симметричная"
       },
       "offers": [
         {
@@ -2606,20 +2576,18 @@
         "switch": "LIGHTFORCE Hybrid",
         "encoder": "TTC Silver Dustproof",
         "shape": "Симметричная",
-        "click": "0,78 мс",
-        "grip": "малая ладонь: ладонный; средняя ладонь: когтевой/ладонный; большая ладонь: когтевой/ладонный"
+        "click": "0,78 мс"
       },
       "offers": [
         {
           "shop": "Ozon",
           "condition": "new",
-          "status": "missing",
-          "amount": null,
-          "checkedAt": null,
+          "status": "available",
+          "amount": 13040,
+          "checkedAt": "2026-12-15",
           "url": "https://www.ozon.ru/product/mysh-besprovodnaya-logitech-g-pro-h-superlight-2-wireless-gaming-black-retail-910-006630-chernyy-3799288472/",
           "snapshot": 11997,
-          "snapshotLabel": "ноя. 2026",
-          "failedAttempt": "2026-12-14"
+          "snapshotLabel": "ноя. 2026"
         },
         {
           "shop": "Wildberries",
@@ -2688,13 +2656,12 @@
         {
           "shop": "Ozon",
           "condition": "new",
-          "status": "missing",
-          "amount": null,
-          "checkedAt": null,
+          "status": "available",
+          "amount": 6195,
+          "checkedAt": "2026-12-15",
           "url": "https://www.ozon.ru/product/nuphy-igrovaya-klaviatura-provodnaya-bh65-magnetic-jade-pro-gateron-magnetic-jade-pro-linear-6075960930/",
           "snapshot": 6195,
-          "snapshotLabel": "дек. 2026",
-          "failedAttempt": "2026-12-14"
+          "snapshotLabel": "дек. 2026"
         },
         {
           "shop": "Wildberries",
@@ -2825,13 +2792,12 @@
         {
           "shop": "Ozon",
           "condition": "new",
-          "status": "missing",
-          "amount": null,
-          "checkedAt": null,
+          "status": "available",
+          "amount": 6302,
+          "checkedAt": "2026-12-15",
           "url": "https://www.ozon.ru/product/mchose-igrovaya-klaviatura-provodnaya-jet75-kailh-magnetic-god-switch-russkaya-raskladka-chernyy-4981541657/",
           "snapshot": 6303,
-          "snapshotLabel": "дек. 2026",
-          "failedAttempt": "2026-12-14"
+          "snapshotLabel": "дек. 2026"
         },
         {
           "shop": "Wildberries",
@@ -2895,13 +2861,12 @@
         {
           "shop": "Ozon",
           "condition": "new",
-          "status": "missing",
-          "amount": null,
-          "checkedAt": null,
+          "status": "available",
+          "amount": 9322,
+          "checkedAt": "2026-12-15",
           "url": "https://www.ozon.ru/product/portativnyy-usilitel-tsap-dlya-naushnikov-fiio-ka13-black-audio-usilitel-tsap-dlya-naushnikov-1313292240/",
           "snapshot": 9417,
-          "snapshotLabel": "10.12.2026",
-          "failedAttempt": "2026-12-14"
+          "snapshotLabel": "10.12.2026"
         },
         {
           "shop": "Wildberries",
@@ -2991,13 +2956,12 @@
         {
           "shop": "Ozon",
           "condition": "new",
-          "status": "missing",
-          "amount": null,
-          "checkedAt": null,
+          "status": "available",
+          "amount": 3309,
+          "checkedAt": "2026-12-15",
           "url": "https://www.ozon.ru/product/mchose-naushniki-s-mikrofonom-mchose-s9-pro-bluetooth-radiokanal-3-5-mm-usb-type-c-chernyy-krasnyy-2107947686/",
           "snapshot": 3231,
-          "snapshotLabel": "ноя. 2026",
-          "failedAttempt": "2026-12-14"
+          "snapshotLabel": "ноя. 2026"
         },
         {
           "shop": "Wildberries",
@@ -3063,13 +3027,12 @@
         {
           "shop": "Ozon",
           "condition": "new",
-          "status": "missing",
-          "amount": null,
-          "checkedAt": null,
+          "status": "available",
+          "amount": 3221,
+          "checkedAt": "2026-12-15",
           "url": "https://www.ozon.ru/product/naushniki-provodnye-moondrop-chu-2-vnutrikanalnye-bez-mikrofona-3-5-mm-1849317726/",
           "snapshot": 3094,
-          "snapshotLabel": "13.12.2026",
-          "failedAttempt": "2026-12-14"
+          "snapshotLabel": "13.12.2026"
         },
         {
           "shop": "Wildberries",
@@ -3228,13 +3191,12 @@
         {
           "shop": "Ozon",
           "condition": "new",
-          "status": "missing",
-          "amount": null,
-          "checkedAt": null,
+          "status": "available",
+          "amount": 11886,
+          "checkedAt": "2026-12-15",
           "url": "https://www.ozon.ru/product/sennheiser-naushniki-provodnye-sennheiser-hd-560s-3-5-mm-6-3-mm-chernyy-cherno-seryy-1967272179/",
           "snapshot": 12559,
-          "snapshotLabel": "12.12.2026",
-          "failedAttempt": "2026-12-14"
+          "snapshotLabel": "12.12.2026"
         },
         {
           "shop": "Wildberries",
@@ -3389,8 +3351,7 @@
         "connection": "Беспроводное",
         "poll": "До 4 000 Гц",
         "switch": "RAESHA Optical",
-        "encoder": "TTC Gold Dustproof",
-        "grip": "малая ладонь: ладонный; средняя ладонь: ладонный; большая ладонь: когтевой/ладонный"
+        "encoder": "TTC Gold Dustproof"
       },
       "offers": [
         {
@@ -3466,13 +3427,12 @@
         {
           "shop": "Ozon",
           "condition": "new",
-          "status": "missing",
-          "amount": null,
-          "checkedAt": null,
+          "status": "available",
+          "amount": 8133,
+          "checkedAt": "2026-12-15",
           "url": "https://www.ozon.ru/product/tanchjim-naushniki-s-mikrofonom-rita-bluetooth-3-5-mm-usb-type-c-belyy-3418908940/",
           "snapshot": 5434,
-          "snapshotLabel": "ноя. 2026",
-          "failedAttempt": "2026-12-14"
+          "snapshotLabel": "ноя. 2026"
         },
         {
           "shop": "Wildberries",
@@ -3600,7 +3560,6 @@
         "sensor": "PixArt PAW3950",
         "weight": "36 г",
         "shape": "Симметричная",
-        "grip": "Коготь",
         "poll": "До 8 000 Гц",
         "connection": "Беспроводное",
         "switch": "Omron Optical",
@@ -3610,13 +3569,12 @@
         {
           "shop": "Ozon",
           "condition": "new",
-          "status": "missing",
-          "amount": null,
-          "checkedAt": null,
+          "status": "available",
+          "amount": 5556,
+          "checkedAt": "2026-12-15",
           "url": "https://www.ozon.ru/product/vxe-igrovaya-mysh-mad-r-major-dvuhrezhimnyy-8k-u00g-chernyy-2060292930/",
           "snapshot": 5513,
-          "snapshotLabel": "ноя. 2026",
-          "failedAttempt": "2026-12-14"
+          "snapshotLabel": "ноя. 2026"
         },
         {
           "shop": "Wildberries",
@@ -3685,13 +3643,12 @@
         {
           "shop": "Ozon",
           "condition": "new",
-          "status": "missing",
-          "amount": null,
-          "checkedAt": null,
+          "status": "available",
+          "amount": 50600,
+          "checkedAt": "2026-12-15",
           "url": "https://www.ozon.ru/product/naushniki-sennheiser-hd-490-pro-1770678092/",
           "snapshot": 51692,
-          "snapshotLabel": "конец ноя. 2026",
-          "failedAttempt": "2026-12-14"
+          "snapshotLabel": "конец ноя. 2026"
         },
         {
           "shop": "Wildberries",
@@ -3774,8 +3731,7 @@
         "shape": "Симметричная",
         "connection": "Беспроводное",
         "switch": "Omron D2FC-F-K (60M)",
-        "encoder": "TTC Gold Dustproof",
-        "grip": "малая ладонь: когтевой/пальцевый; средняя ладонь: когтевой/пальцевый; большая ладонь: пальцевый"
+        "encoder": "TTC Gold Dustproof"
       },
       "offers": [
         {
@@ -3926,8 +3882,7 @@
         "poll": "До 8 000 Гц",
         "switch": "Huano Blue Shell Pink Dot",
         "encoder": "TTC Silver Dustproof",
-        "click": "0,83 мс",
-        "grip": "малая ладонь: когтевой/пальцевый; средняя ладонь: когтевой/пальцевый; большая ладонь: пальцевый"
+        "click": "0,83 мс"
       },
       "offers": [
         {
@@ -4070,8 +4025,7 @@
       "tierNote": "SAYO · май 2026",
       "params": {
         "sensor": "PixArt PAW3395",
-        "shape": "Симметричная",
-        "grip": "Коготь",
+        "shape": "Мыльница",
         "connection": "Беспроводное",
         "poll": "До 4 000 Гц",
         "weight": "46г",
@@ -4222,13 +4176,12 @@
         {
           "shop": "Ozon",
           "condition": "new",
-          "status": "missing",
-          "amount": null,
-          "checkedAt": null,
+          "status": "available",
+          "amount": 4701,
+          "checkedAt": "2026-12-15",
           "url": "https://www.ozon.ru/product/vivo-naushniki-besprovodnye-s-mikrofonom-vivo-tws-5-bluetooth-usb-type-c-chernyy-2977583179/",
           "snapshot": 4648,
-          "snapshotLabel": "ноя. 2026",
-          "failedAttempt": "2026-12-14"
+          "snapshotLabel": "ноя. 2026"
         },
         {
           "shop": "Wildberries",
@@ -4292,8 +4245,7 @@
         "connection": "Беспроводное",
         "poll": "До 8 000 Гц",
         "encoder": "TTC Gold Dustproof",
-        "click": "0,35 мс",
-        "grip": "малая ладонь: когтевой/пальцевый; средняя ладонь: когтевой/пальцевый; большая ладонь: пальцевый"
+        "click": "0,35 мс"
       },
       "offers": [
         {
@@ -4370,13 +4322,12 @@
         {
           "shop": "Ozon",
           "condition": "new",
-          "status": "missing",
-          "amount": null,
-          "checkedAt": null,
+          "status": "available",
+          "amount": 3625,
+          "checkedAt": "2026-12-15",
           "url": "https://www.ozon.ru/product/naushniki-truthear-gate-black-1623032414/",
           "snapshot": 3538,
-          "snapshotLabel": "конец ноя. 2026",
-          "failedAttempt": "2026-12-14"
+          "snapshotLabel": "конец ноя. 2026"
         },
         {
           "shop": "Wildberries",
@@ -4435,7 +4386,6 @@
       "params": {
         "sensor": "PixArt PAW3395",
         "shape": "Эргономичная",
-        "grip": "Ладонь",
         "weight": "65 г",
         "poll": "До 4 000 Гц",
         "connection": "Беспроводное",
@@ -4677,13 +4627,12 @@
         {
           "shop": "Ozon",
           "condition": "new",
-          "status": "missing",
-          "amount": null,
-          "checkedAt": null,
+          "status": "available",
+          "amount": 4979,
+          "checkedAt": "2026-12-15",
           "url": "https://www.ozon.ru/product/fiio-snowsky-retro-nano-portativnyy-besprovodnoy-bluetooth-dekodiruyushchiy-usilitel-dlya-3057253365/",
           "snapshot": 4798,
-          "snapshotLabel": "конец ноя. 2026",
-          "failedAttempt": "2026-12-14"
+          "snapshotLabel": "конец ноя. 2026"
         },
         {
           "shop": "Wildberries",
@@ -4747,8 +4696,7 @@
         "poll": "До 8 000 Гц",
         "connection": "Беспроводное",
         "encoder": "TTC Silver Dustproof",
-        "click": "0,56 мс",
-        "grip": "малая ладонь: когтевой/пальцевый; средняя ладонь: когтевой/пальцевый; большая ладонь: пальцевый"
+        "click": "0,56 мс"
       },
       "offers": [
         {
@@ -4821,8 +4769,7 @@
         "poll": "До 8 000 Гц",
         "connection": "Беспроводное",
         "encoder": "TTC Silver Dustproof",
-        "click": "0,69 мс",
-        "grip": "малая ладонь: когтевой; средняя ладонь: когтевой; большая ладонь: когтевой"
+        "click": "0,69 мс"
       },
       "offers": [
         {
@@ -4894,8 +4841,7 @@
         "switch": "Huano Ice Berry Pink Dot",
         "connection": "Беспроводное",
         "encoder": "F-Switch E10",
-        "click": "1,82 мс",
-        "grip": "малая ладонь: когтевой; средняя ладонь: когтевой; большая ладонь: пальцевый/когтевой"
+        "click": "1,82 мс"
       },
       "offers": [
         {
@@ -5174,8 +5120,7 @@
         "poll": "До 8 000 Гц",
         "connection": "Беспроводное",
         "encoder": "TTC Silver Dustproof",
-        "click": "0,67 мс",
-        "grip": "малая ладонь: ладонный; средняя ладонь: когтевой/ладонный; большая ладонь: когтевой/ладонный"
+        "click": "0,67 мс"
       },
       "offers": [
         {
@@ -5246,8 +5191,7 @@
         "switch": "Huano Blue Shell Pink Dot",
         "connection": "Беспроводное",
         "encoder": "TTC Silver Dustproof",
-        "click": "0,83 мс",
-        "grip": "малая ладонь: когтевой/пальцевый; средняя ладонь: когтевой/пальцевый; большая ладонь: пальцевый"
+        "click": "0,83 мс"
       },
       "offers": [
         {
@@ -5318,8 +5262,7 @@
         "switch": "Kailh GE Black",
         "connection": "Беспроводное",
         "encoder": "TTC Silver Dustproof",
-        "click": "0,4 мс",
-        "grip": "малая ладонь: когтевой/пальцевый; средняя ладонь: когтевой/пальцевый; большая ладонь: пальцевый"
+        "click": "0,4 мс"
       },
       "offers": [
         {
@@ -5389,8 +5332,7 @@
         "shape": "Симметричная",
         "switch": "Huano Blue Glow V2",
         "connection": "Беспроводное",
-        "encoder": "F-Switch E10",
-        "grip": "малая ладонь: когтевой; средняя ладонь: когтевой; большая ладонь: пальцевый/когтевой"
+        "encoder": "F-Switch E10"
       },
       "offers": [
         {
@@ -5461,8 +5403,7 @@
         "switch": "Omron Optical",
         "connection": "Беспроводное",
         "encoder": "TTC Gold Dustproof",
-        "click": "0,5 мс",
-        "grip": "малая ладонь: когтевой; средняя ладонь: когтевой; большая ладонь: когтевой"
+        "click": "0,5 мс"
       },
       "offers": [
         {
@@ -5803,7 +5744,6 @@
         "switch": "Omron Optical",
         "encoder": "TTC Silver Dustproof",
         "click": "0,4 мс",
-        "grip": "Когтевой; когтевой/пальцевый для средней и большой кисти",
         "case": "Магниевый сплав",
         "connection": "Беспроводное"
       },
@@ -5876,7 +5816,6 @@
         "switch": "Omron Optical",
         "encoder": "TTC Silver Dustproof",
         "click": "0,4 мс",
-        "grip": "Когтевой/пальцевый для маленькой и средней кисти, пальцевый для большой",
         "case": "Магниевый сплав",
         "connection": "Беспроводное"
       },
@@ -5949,7 +5888,6 @@
         "switch": "Omron Optical",
         "encoder": "TTC Silver Dustproof",
         "click": "0,4 мс",
-        "grip": "Ладонный для маленькой и средней кисти, когтевой/ладонный для большой",
         "case": "Магниевый сплав",
         "connection": "Беспроводное"
       },
@@ -6022,7 +5960,6 @@
         "switch": "Omron Optical",
         "encoder": "TTC Silver Dustproof",
         "click": "0,4 мс",
-        "grip": "Когтевой для маленькой и средней кисти, пальцевый/когтевой для большой",
         "case": "Магниевый сплав",
         "connection": "Беспроводное"
       },
@@ -6095,7 +6032,6 @@
         "switch": "Omron Optical",
         "encoder": "TTC Silver Dustproof",
         "click": "0,65 мс",
-        "grip": "Когтевой для маленькой и средней кисти, пальцевый/когтевой для большой",
         "case": "Магниевый сплав",
         "connection": "Беспроводное"
       },
@@ -6168,7 +6104,6 @@
         "switch": "Omron Optical",
         "encoder": "TTC Silver Dustproof",
         "click": "0,34 мс",
-        "grip": "Пальцевый для любой кисти",
         "case": "Магниевый сплав",
         "connection": "Беспроводное"
       },
@@ -6241,7 +6176,6 @@
         "switch": "Omron Optical",
         "encoder": "TTC Silver Dustproof",
         "click": "0,4 мс",
-        "grip": "Когтевой; когтевой/пальцевый для средней и большой кисти",
         "case": "Кованый карбон",
         "connection": "Беспроводное"
       },
@@ -6314,7 +6248,6 @@
         "switch": "Omron Optical",
         "encoder": "TTC Gold Dustproof",
         "click": "0,5 мс",
-        "grip": "Когтевой/пальцевый для маленькой и средней кисти, пальцевый для большой",
         "connection": "Беспроводное"
       },
       "offers": [
@@ -7650,6 +7583,896 @@
         "label": "04.2026 · модель",
         "cell": "B30"
       }
+    },
+    {
+      "id": "razer-viper-v3-pro-black",
+      "name": "Razer Viper V3 Pro",
+      "category": "mice",
+      "subtype": "mouse",
+      "revision": "Black · RZ01-05120100-R3G1",
+      "demo": false,
+      "image": "art/razer-viper-v3-pro-black.webp",
+      "tier": "S",
+      "tierNote": "SAYO · май 2026",
+      "params": {
+        "weight": "54г",
+        "sensor": "Focus Pro 35K",
+        "switch": "Razer Optical Gen-3",
+        "encoder": "TTC Gold Dustproof",
+        "click": "0,78 мс",
+        "shape": "Мыльница",
+        "connection": "Беспроводное",
+        "poll": "До 8 000 Гц"
+      },
+      "offers": [
+        {
+          "shop": "Ozon",
+          "condition": "new",
+          "status": "available",
+          "amount": 10990,
+          "checkedAt": "2026-12-15",
+          "url": "https://www.ozon.ru/product/mysh-besprovodnaya-razer-viper-v3-pro-rz01-05120100-r3g1-chernaya-5837531268/"
+        }
+      ],
+      "pros": "Классика и база; надёжная форма, сенсор Focus Pro 35K и оптические свитчи Razer.",
+      "cons": "В гиде отмечен оверпрайс; на фоне новых моделей немного устарела.",
+      "defects": null,
+      "warning": null,
+      "editor": false,
+      "sources": [
+        "Device buying guide",
+        "SAYO RU Community"
+      ],
+      "checkedAt": "2026-12-15",
+      "reviewAuthor": "SAYO RU Community",
+      "photoCredit": "Ozon · карточка товара",
+      "productUrl": "https://www.ozon.ru/product/mysh-besprovodnaya-razer-viper-v3-pro-rz01-05120100-r3g1-chernaya-5837531268/",
+      "photoUrl": "https://www.ozon.ru/product/mysh-besprovodnaya-razer-viper-v3-pro-rz01-05120100-r3g1-chernaya-5837531268/",
+      "guidePick": null,
+      "guidePrice": {
+        "amount": 15500,
+        "label": "05.2026 · модель",
+        "cell": "C31"
+      }
+    },
+    {
+      "id": "vgn-f2-ultra-white",
+      "name": "VGN F2 Ultra",
+      "category": "mice",
+      "subtype": "mouse",
+      "revision": "White",
+      "demo": false,
+      "image": "art/vgn-f2-ultra-white.webp",
+      "tier": "S",
+      "tierNote": "SAYO · май 2026",
+      "params": {
+        "weight": "51г",
+        "sensor": "PAW3950",
+        "switch": "Kailh GE Black",
+        "encoder": "TTC Silver Dustproof",
+        "click": "0,4 мс",
+        "shape": "Мыльница",
+        "connection": "Беспроводное",
+        "poll": "До 8 000 Гц"
+      },
+      "offers": [
+        {
+          "shop": "Ozon",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null,
+          "url": "https://www.ozon.ru/product/besprovodnaya-legkaya-igrovaya-mysh-vgn-dragonfly-f2-ultra-lightweight-8k-wireless-mouse-white-3693646204/"
+        }
+      ],
+      "pros": "Лёгкая (51 г), сенсор PAW3950, 8K-опрос; в гиде — подарок за такую цену.",
+      "cons": "В гиде отмечены проблемы с кнопками.",
+      "defects": "Нарекания к кнопкам (по гиду).",
+      "warning": null,
+      "editor": false,
+      "sources": [
+        "Device buying guide",
+        "SAYO RU Community"
+      ],
+      "checkedAt": "2026-12-15",
+      "reviewAuthor": "SAYO RU Community",
+      "photoCredit": "Ozon · карточка товара",
+      "productUrl": "https://www.ozon.ru/product/besprovodnaya-legkaya-igrovaya-mysh-vgn-dragonfly-f2-ultra-lightweight-8k-wireless-mouse-white-3693646204/",
+      "photoUrl": "https://www.ozon.ru/product/besprovodnaya-legkaya-igrovaya-mysh-vgn-dragonfly-f2-ultra-lightweight-8k-wireless-mouse-white-3693646204/",
+      "guidePick": "SAYO · май 2026",
+      "guidePrice": {
+        "amount": 3700,
+        "label": "05.2026 · модель",
+        "cell": "C51"
+      }
+    },
+    {
+      "id": "atk-a9-ultimate-black",
+      "name": "ATK A9 Ultimate",
+      "category": "mice",
+      "subtype": "mouse",
+      "revision": "Black",
+      "demo": false,
+      "image": "art/atk-a9-ultimate-black.webp",
+      "tier": "S",
+      "tierNote": "SAYO · май 2026",
+      "params": {
+        "weight": "53г",
+        "sensor": "PAW3950",
+        "switch": "Omron Optical",
+        "encoder": "TTC Gold Dustproof",
+        "shape": "Мыльница",
+        "connection": "Беспроводное",
+        "poll": "До 8 000 Гц"
+      },
+      "offers": [
+        {
+          "shop": "Ozon",
+          "condition": "new",
+          "status": "available",
+          "amount": 4514,
+          "checkedAt": "2026-12-15",
+          "url": "https://www.ozon.ru/product/atk-igrovaya-mysh-besprovodnaya-a9-ultimate-chernyy-chernyy-matovyy-5700757944/"
+        }
+      ],
+      "pros": "Клон Superlight 2: 53 г, сенсор PAW3950, дешевле оригинала.",
+      "cons": "Проблемы с контролем качества у ATK по оценке гида.",
+      "defects": "В гиде отмечены проблемы с контролем качества.",
+      "warning": null,
+      "editor": false,
+      "sources": [
+        "Device buying guide",
+        "SAYO RU Community"
+      ],
+      "checkedAt": "2026-12-15",
+      "reviewAuthor": "SAYO RU Community",
+      "photoCredit": "Ozon · карточка товара",
+      "productUrl": "https://www.ozon.ru/product/atk-igrovaya-mysh-besprovodnaya-a9-ultimate-chernyy-chernyy-matovyy-5700757944/",
+      "photoUrl": "https://www.ozon.ru/product/atk-igrovaya-mysh-besprovodnaya-a9-ultimate-chernyy-chernyy-matovyy-5700757944/",
+      "guidePick": null,
+      "guidePrice": {
+        "amount": 4700,
+        "label": "05.2026 · модель",
+        "cell": "C56"
+      }
+    },
+    {
+      "id": "incott-g23-v2-blue",
+      "name": "Incott G23 v2",
+      "category": "mice",
+      "subtype": "mouse",
+      "revision": "Blue",
+      "demo": false,
+      "image": "art/incott-g23-v2-blue.webp",
+      "tier": "S",
+      "tierNote": "SAYO · май 2026",
+      "params": {
+        "weight": "47г",
+        "sensor": "PAW3950",
+        "switch": "Omron Optical",
+        "encoder": "TTC Gold Dustproof",
+        "shape": "Мыльница",
+        "connection": "Беспроводное",
+        "poll": "До 8 000 Гц"
+      },
+      "offers": [
+        {
+          "shop": "Ozon",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null,
+          "url": "https://www.ozon.ru/product/igrovaya-mysh-besprovodnaya-incott-g23v2-mysh-besprovodnaya-8k-igrovaya-mysh-ergonomichnost-siniy-4236240667/"
+        }
+      ],
+      "pros": "Самый крутой клон Superlight за 4 тысячи по оценке гида: 47 г, PAW3950.",
+      "cons": "Существенных минусов по оценке гида не отмечено.",
+      "defects": null,
+      "warning": null,
+      "editor": false,
+      "sources": [
+        "Device buying guide",
+        "SAYO RU Community"
+      ],
+      "checkedAt": "2026-12-15",
+      "reviewAuthor": "SAYO RU Community",
+      "photoCredit": "Ozon · карточка товара",
+      "productUrl": "https://www.ozon.ru/product/igrovaya-mysh-besprovodnaya-incott-g23v2-mysh-besprovodnaya-8k-igrovaya-mysh-ergonomichnost-siniy-4236240667/",
+      "photoUrl": "https://www.ozon.ru/product/igrovaya-mysh-besprovodnaya-incott-g23v2-mysh-besprovodnaya-8k-igrovaya-mysh-ergonomichnost-siniy-4236240667/",
+      "guidePick": "SAYO · май 2026",
+      "guidePrice": {
+        "amount": 4000,
+        "label": "05.2026 · модель",
+        "cell": "C65"
+      }
+    },
+    {
+      "id": "pulsar-x2-crazylight-black",
+      "name": "Pulsar X2 Crazylight",
+      "category": "mice",
+      "subtype": "mouse",
+      "revision": "Medium · Jet Black",
+      "demo": false,
+      "image": "art/pulsar-x2-crazylight-black.webp",
+      "tier": "S",
+      "tierNote": "SAYO · май 2026",
+      "params": {
+        "weight": "35-39г",
+        "sensor": "Pulsar XS-1",
+        "switch": "Pulsar Optical",
+        "encoder": "Pulsar Blue",
+        "click": "0,5 мс",
+        "shape": "Мыльница",
+        "connection": "Беспроводное",
+        "poll": "До 8 000 Гц"
+      },
+      "offers": [
+        {
+          "shop": "Ozon",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null,
+          "url": "https://www.ozon.ru/product/besprovodnaya-igrovaya-mysh-pulsar-x2-crazylight-medium-jet-black-3693656124/"
+        }
+      ],
+      "pros": "Очень лёгкая (35–39 г), хорошие сборка и покрытие, сенсор Pulsar XS-1.",
+      "cons": "Проблемы с контролем качества у Pulsar по оценке гида.",
+      "defects": "В гиде отмечены проблемы с контролем качества.",
+      "warning": null,
+      "editor": false,
+      "sources": [
+        "Device buying guide",
+        "SAYO RU Community"
+      ],
+      "checkedAt": "2026-12-15",
+      "reviewAuthor": "SAYO RU Community",
+      "photoCredit": "Ozon · карточка товара",
+      "productUrl": "https://www.ozon.ru/product/besprovodnaya-igrovaya-mysh-pulsar-x2-crazylight-medium-jet-black-3693656124/",
+      "photoUrl": "https://www.ozon.ru/product/besprovodnaya-igrovaya-mysh-pulsar-x2-crazylight-medium-jet-black-3693656124/",
+      "guidePick": null,
+      "guidePrice": {
+        "amount": 10000,
+        "label": "05.2026 · модель",
+        "cell": "C66"
+      }
+    },
+    {
+      "id": "vxe-r1-s-black",
+      "name": "VXE R1 S",
+      "category": "mice",
+      "subtype": "mouse",
+      "revision": "Black",
+      "demo": false,
+      "image": "art/vxe-r1-s-black.webp",
+      "tier": "B",
+      "tierNote": "SAYO · май 2026",
+      "params": {
+        "weight": "55г",
+        "sensor": "XHero AI",
+        "switch": "Huano Blue Shell White Dot",
+        "encoder": "F-Switch E10",
+        "shape": "Мыльница",
+        "connection": "Беспроводное",
+        "poll": "До 1 000 Гц"
+      },
+      "offers": [
+        {
+          "shop": "Ozon",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null,
+          "url": "https://www.ozon.ru/product/vxe-igrovaya-mysh-besprovodnaya-vxe-dragonfly-r1-s-chernyy-matovyy-3417404532/"
+        }
+      ],
+      "pros": "Та же R1 SE+, но ещё дешевле; 55 г, сенсор XHero AI.",
+      "cons": "В гиде отмечены проблемы с QC; по оценке гида не для серьёзных игр.",
+      "defects": "В гиде отмечены проблемы с контролем качества.",
+      "warning": null,
+      "editor": false,
+      "sources": [
+        "Device buying guide",
+        "SAYO RU Community"
+      ],
+      "checkedAt": "2026-12-15",
+      "reviewAuthor": "SAYO RU Community",
+      "photoCredit": "Ozon · карточка товара",
+      "productUrl": "https://www.ozon.ru/product/vxe-igrovaya-mysh-besprovodnaya-vxe-dragonfly-r1-s-chernyy-matovyy-3417404532/",
+      "photoUrl": "https://www.ozon.ru/product/vxe-igrovaya-mysh-besprovodnaya-vxe-dragonfly-r1-s-chernyy-matovyy-3417404532/",
+      "guidePick": "SAYO · май 2026",
+      "guidePrice": {
+        "amount": 900,
+        "label": "05.2026 · модель",
+        "cell": "C120"
+      }
+    },
+    {
+      "id": "vaxee-xe-v2",
+      "name": "Vaxee XE-V2",
+      "category": "mice",
+      "subtype": "mouse",
+      "revision": "Ivory",
+      "demo": false,
+      "image": "art/vaxee-xe-v2.webp",
+      "tier": "SS",
+      "tierNote": "SAYO · май 2026",
+      "params": {
+        "weight": "59г",
+        "sensor": "PAW3950",
+        "switch": "Huano Blue Shell Pink Dot",
+        "encoder": "TTC Gold Dustproof",
+        "shape": "Мыльница",
+        "connection": "Беспроводное",
+        "poll": "До 4 000 Гц"
+      },
+      "offers": [
+        {
+          "shop": "Ozon",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null,
+          "url": "https://www.ozon.ru/product/vaxee-igrovaya-mysh-besprovodnaya-vaxee-mysh-besprovodnaya-legkaya-igrovaya-mysh-vaxee-xe-v2-5831079080/"
+        }
+      ],
+      "pros": "Собрана как танк, отличная начинка; 59 г, сенсор PAW3950.",
+      "cons": "Дикий оверпрайс для рынка СНГ по оценке гида.",
+      "defects": null,
+      "warning": null,
+      "editor": false,
+      "sources": [
+        "Device buying guide",
+        "SAYO RU Community"
+      ],
+      "checkedAt": "2026-12-15",
+      "reviewAuthor": "SAYO RU Community",
+      "photoCredit": "Ozon · карточка товара",
+      "productUrl": "https://www.ozon.ru/product/vaxee-igrovaya-mysh-besprovodnaya-vaxee-mysh-besprovodnaya-legkaya-igrovaya-mysh-vaxee-xe-v2-5831079080/",
+      "photoUrl": "https://www.ozon.ru/product/vaxee-igrovaya-mysh-besprovodnaya-vaxee-mysh-besprovodnaya-legkaya-igrovaya-mysh-vaxee-xe-v2-5831079080/",
+      "guidePick": null,
+      "guidePrice": {
+        "amount": 24600,
+        "label": "05.2026 · модель",
+        "cell": "C11"
+      }
+    },
+    {
+      "id": "gwolves-hts-ultra-black",
+      "name": "G-Wolves HTS Ultra",
+      "category": "mice",
+      "subtype": "mouse",
+      "revision": "Black · Standard Edition",
+      "demo": false,
+      "image": "art/gwolves-hts-ultra-black.webp",
+      "tier": "SS",
+      "tierNote": "SAYO · май 2026",
+      "params": {
+        "weight": "32г",
+        "sensor": "PAW3950",
+        "switch": "Huano Blue Shell Pink Dot",
+        "encoder": "TTC Gold Dustproof",
+        "click": "0,29 мс",
+        "shape": "Мыльница",
+        "connection": "Беспроводное",
+        "poll": "До 8 000 Гц"
+      },
+      "offers": [
+        {
+          "shop": "Ozon",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null,
+          "url": "https://www.ozon.ru/product/besprovodnaya-legkaya-igrovaya-mysh-g-wolves-hts-ultra-8k-wireless-gaming-mouse-paw-3950-black-3693694042/"
+        }
+      ],
+      "pros": "Отличная форма, 32 грамма; подойдёт под пальцевый и когтевой хват.",
+      "cons": "Существенных минусов по оценке гида не отмечено.",
+      "defects": null,
+      "warning": null,
+      "editor": false,
+      "sources": [
+        "Device buying guide",
+        "SAYO RU Community"
+      ],
+      "checkedAt": "2026-12-15",
+      "reviewAuthor": "SAYO RU Community",
+      "photoCredit": "Ozon · карточка товара",
+      "productUrl": "https://www.ozon.ru/product/besprovodnaya-legkaya-igrovaya-mysh-g-wolves-hts-ultra-8k-wireless-gaming-mouse-paw-3950-black-3693694042/",
+      "photoUrl": "https://www.ozon.ru/product/besprovodnaya-legkaya-igrovaya-mysh-g-wolves-hts-ultra-8k-wireless-gaming-mouse-paw-3950-black-3693694042/",
+      "guidePick": null,
+      "guidePrice": {
+        "amount": 10000,
+        "label": "05.2026 · модель",
+        "cell": "C13"
+      }
+    },
+    {
+      "id": "logitech-g304-x-black",
+      "name": "Logitech G304 X",
+      "category": "mice",
+      "subtype": "mouse",
+      "revision": "Black",
+      "demo": false,
+      "image": "art/logitech-g304-x-black.webp",
+      "tier": "A",
+      "tierNote": "SAYO · май 2026",
+      "params": {
+        "weight": "57г",
+        "sensor": "HERO 25K",
+        "switch": "Omron D2FC-F-7N",
+        "encoder": "Kailh Black",
+        "click": "3,84 мс",
+        "shape": "Мыльница",
+        "connection": "Беспроводное",
+        "poll": "До 1 000 Гц"
+      },
+      "offers": [
+        {
+          "shop": "Ozon",
+          "condition": "new",
+          "status": "available",
+          "amount": 2569,
+          "checkedAt": "2026-12-15",
+          "url": "https://www.ozon.ru/product/logitech-mysh-besprovodnaya-g304-x-chernyy-4242491169/"
+        }
+      ],
+      "pros": "Форма G102/G305 в беспроводном корпусе; 57 г, HERO 25K.",
+      "cons": "Существенных минусов по оценке гида не отмечено.",
+      "defects": null,
+      "warning": null,
+      "editor": false,
+      "sources": [
+        "Device buying guide",
+        "SAYO RU Community"
+      ],
+      "checkedAt": "2026-12-15",
+      "reviewAuthor": "SAYO RU Community",
+      "photoCredit": "Ozon · карточка товара",
+      "productUrl": "https://www.ozon.ru/product/logitech-mysh-besprovodnaya-g304-x-chernyy-4242491169/",
+      "photoUrl": "https://www.ozon.ru/product/logitech-mysh-besprovodnaya-g304-x-chernyy-4242491169/",
+      "guidePick": null,
+      "guidePrice": {
+        "amount": 3400,
+        "label": "05.2026 · модель",
+        "cell": "C116"
+      }
+    },
+    {
+      "id": "zaopin-z1-pro-max-black",
+      "name": "Zaopin Z1 Pro Max",
+      "category": "mice",
+      "subtype": "mouse",
+      "revision": "Black",
+      "demo": false,
+      "image": "art/zaopin-z1-pro-max-black.webp",
+      "tier": "A",
+      "tierNote": "DPQP · базовая Z1 Pro — A; Pro Max отдельно не оценена",
+      "params": {
+        "weight": "52 г",
+        "sensor": "PAW3950",
+        "poll": "До 8 000 Гц",
+        "connection": "Беспроводное",
+        "shape": "Мыльница"
+      },
+      "offers": [
+        {
+          "shop": "Ozon",
+          "condition": "new",
+          "status": "available",
+          "amount": 6814,
+          "checkedAt": "2026-12-15",
+          "url": "https://www.ozon.ru/product/zaopin-z1-pro-max-8k-chernyy-mysh-igrovaya-besprovodnaya-2917056260/"
+        }
+      ],
+      "pros": "PAW3950, 8K, 52 г; форма Orochi V2 — главный фаворит подборки G102.",
+      "cons": "Короче G102 примерно на 7 мм.",
+      "defects": null,
+      "warning": null,
+      "editor": false,
+      "sources": [
+        "DPQP",
+        "EloShapes"
+      ],
+      "checkedAt": "2026-12-15",
+      "reviewAuthor": "DPQP",
+      "photoCredit": "Ozon · карточка товара",
+      "productUrl": "https://www.ozon.ru/product/zaopin-z1-pro-max-8k-chernyy-mysh-igrovaya-besprovodnaya-2917056260/",
+      "photoUrl": "https://www.ozon.ru/product/zaopin-z1-pro-max-8k-chernyy-mysh-igrovaya-besprovodnaya-2917056260/",
+      "guidePick": null,
+      "guidePrice": {
+        "amount": 5100,
+        "label": "подборка G102 · 12.2026",
+        "cell": null
+      }
+    },
+    {
+      "id": "fantech-aria-ii-pro-black",
+      "name": "Fantech Aria II Pro",
+      "category": "mice",
+      "subtype": "mouse",
+      "revision": "Black",
+      "demo": false,
+      "image": "art/fantech-aria-ii-pro-black.webp",
+      "tier": "B",
+      "tierNote": "DPQP · Aria XD7 — B; Aria II Pro отдельно не оценена",
+      "params": {
+        "weight": "53 г",
+        "sensor": "PAW3395",
+        "poll": "До 8 000 Гц",
+        "connection": "Беспроводное",
+        "shape": "Мыльница"
+      },
+      "offers": [
+        {
+          "shop": "Ozon",
+          "condition": "new",
+          "status": "available",
+          "amount": 8210,
+          "checkedAt": "2026-12-15",
+          "url": "https://www.ozon.ru/product/fantech-igrovaya-mysh-besprovodnaya-igrovaya-myshka-aria-ii-pro-xd7v2p-chernyy-chernyy-3229615907/"
+        }
+      ],
+      "pros": "PAW3395, 8K-донгл, 53 г; EloShapes хвалит монолитную сборку и покрытие.",
+      "cons": "Форма шире G102 — увеличенная Orochi V2.",
+      "defects": null,
+      "warning": null,
+      "editor": false,
+      "sources": [
+        "DPQP",
+        "EloShapes"
+      ],
+      "checkedAt": "2026-12-15",
+      "reviewAuthor": "EloShapes",
+      "photoCredit": "Ozon · карточка товара",
+      "productUrl": "https://www.ozon.ru/product/fantech-igrovaya-mysh-besprovodnaya-igrovaya-myshka-aria-ii-pro-xd7v2p-chernyy-chernyy-3229615907/",
+      "photoUrl": "https://www.ozon.ru/product/fantech-igrovaya-mysh-besprovodnaya-igrovaya-myshka-aria-ii-pro-xd7v2p-chernyy-chernyy-3229615907/",
+      "guidePick": null,
+      "guidePrice": {
+        "amount": 6130,
+        "label": "подборка G102 · 12.2026",
+        "cell": null
+      }
+    },
+    {
+      "id": "vxe-v3-pro-black",
+      "name": "VXE Dragonfly V3 Pro",
+      "category": "mice",
+      "subtype": "mouse",
+      "revision": "Lilac",
+      "demo": false,
+      "image": "art/vxe-v3-pro-black.webp",
+      "tier": "A",
+      "tierNote": "notsonabil · A TIER (задержка), сентябрь 2026",
+      "params": {
+        "weight": "49 г",
+        "sensor": "PAW3395 SE",
+        "switch": "Huano Blue Glow Pink Dot V2",
+        "poll": "До 1 000 Гц",
+        "connection": "Беспроводное",
+        "shape": "Мыльница"
+      },
+      "offers": [
+        {
+          "shop": "Ozon",
+          "condition": "new",
+          "status": "available",
+          "amount": 1396,
+          "checkedAt": "2026-12-15",
+          "url": "https://www.ozon.ru/product/vxe-igrovaya-mysh-besprovodnaya-vxe-mysh-besprovodnaya-dragonfly-v3-pro-legkaya-3-rezhima-3719255425/"
+        }
+      ],
+      "pros": "Самый лёгкий клон G102: 49 г, сенсор PAW3395 SE, три режима подключения.",
+      "cons": "1000 Гц; оценка notsonabil относится к задержке, а не к качеству/выгоде.",
+      "defects": null,
+      "warning": null,
+      "editor": false,
+      "sources": [
+        "DPQP",
+        "notsonabil"
+      ],
+      "checkedAt": "2026-12-15",
+      "reviewAuthor": "notsonabil",
+      "photoCredit": "Ozon · карточка товара",
+      "productUrl": "https://www.ozon.ru/product/vxe-igrovaya-mysh-besprovodnaya-vxe-mysh-besprovodnaya-dragonfly-v3-pro-legkaya-3-rezhima-3719255425/",
+      "photoUrl": "https://www.ozon.ru/product/vxe-igrovaya-mysh-besprovodnaya-vxe-mysh-besprovodnaya-dragonfly-v3-pro-legkaya-3-rezhima-3719255425/",
+      "guidePick": null,
+      "guidePrice": {
+        "amount": 2090,
+        "label": "подборка G102 · 12.2026",
+        "cell": null
+      }
+    },
+    {
+      "id": "zen65rt",
+      "name": "Zen65RT",
+      "category": "keys",
+      "subtype": "he",
+      "revision": "Silver",
+      "demo": false,
+      "image": "art/zen65rt.webp",
+      "tier": "A+",
+      "tierNote": "SAYO · июль 2026",
+      "params": {
+        "format": "65%",
+        "switch": "TTC KOM RGB     TTC KOM POM",
+        "mode": "Магнитные переключатели",
+        "connection": "Проводное",
+        "layout": "ANSI"
+      },
+      "offers": [
+        {
+          "shop": "Ozon",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null,
+          "url": "https://www.ozon.ru/product/igrovaya-klaviatura-provodnaya-zen65-rt-angliyskaya-raskladka-serebristyy-4666181712/"
+        }
+      ],
+      "pros": "Отличный пребилд за свою цену, лучше Rainy75RT почти во всём.",
+      "cons": "Существенных минусов по оценке гида не отмечено.",
+      "defects": null,
+      "warning": null,
+      "editor": false,
+      "sources": [
+        "Device buying guide",
+        "SAYO RU Community"
+      ],
+      "checkedAt": "2026-12-15",
+      "reviewAuthor": "SAYO RU Community",
+      "photoCredit": "Ozon · карточка товара",
+      "productUrl": "https://www.ozon.ru/product/igrovaya-klaviatura-provodnaya-zen65-rt-angliyskaya-raskladka-serebristyy-4666181712/",
+      "photoUrl": "https://www.ozon.ru/product/igrovaya-klaviatura-provodnaya-zen65-rt-angliyskaya-raskladka-serebristyy-4666181712/",
+      "guidePick": null,
+      "guidePrice": {
+        "amount": 9000,
+        "label": "07.2026 · модель",
+        "cell": "D12"
+      }
+    },
+    {
+      "id": "everglide-ae68-pro",
+      "name": "Everglide AE68 Pro",
+      "category": "keys",
+      "subtype": "he",
+      "revision": "White",
+      "demo": false,
+      "image": "art/everglide-ae68-pro.webp",
+      "tier": "A",
+      "tierNote": "SAYO · июль 2026",
+      "params": {
+        "format": "65%",
+        "switch": "Siren v3",
+        "mode": "Магнитные переключатели",
+        "connection": "Проводное",
+        "layout": "ANSI"
+      },
+      "offers": [
+        {
+          "shop": "Ozon",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null,
+          "url": "https://www.ozon.ru/product/everglide-igrovaya-klaviatura-provodnaya-ae68-pro-angliyskaya-raskladka-belyy-5118080319/"
+        }
+      ],
+      "pros": "Самый бюджетный борд с минимальным латенси.",
+      "cons": "Посредственные кейкапы по качеству.",
+      "defects": null,
+      "warning": null,
+      "editor": false,
+      "sources": [
+        "Device buying guide",
+        "SAYO RU Community"
+      ],
+      "checkedAt": "2026-12-15",
+      "reviewAuthor": "SAYO RU Community",
+      "photoCredit": "Ozon · карточка товара",
+      "productUrl": "https://www.ozon.ru/product/everglide-igrovaya-klaviatura-provodnaya-ae68-pro-angliyskaya-raskladka-belyy-5118080319/",
+      "photoUrl": "https://www.ozon.ru/product/everglide-igrovaya-klaviatura-provodnaya-ae68-pro-angliyskaya-raskladka-belyy-5118080319/",
+      "guidePick": null,
+      "guidePrice": {
+        "amount": 4400,
+        "label": "07.2026 · модель",
+        "cell": "D24"
+      }
+    },
+    {
+      "id": "irok-mg75-pro",
+      "name": "Irok MG75 Pro",
+      "category": "keys",
+      "subtype": "he",
+      "revision": "Silver",
+      "demo": false,
+      "image": "art/irok-mg75-pro.webp",
+      "tier": "A-",
+      "tierNote": "SAYO · июль 2026",
+      "params": {
+        "format": "75%",
+        "switch": "OKT Purple star",
+        "mode": "Магнитные переключатели",
+        "connection": "Проводное",
+        "layout": "ANSI"
+      },
+      "offers": [
+        {
+          "shop": "Ozon",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null,
+          "url": "https://www.ozon.ru/product/irok-igrovaya-klaviatura-provodnaya-irok-mg75-pro-angliyskaya-raskladka-serebristyy-2223287913/"
+        }
+      ],
+      "pros": "Алюминиевый корпус за копейки.",
+      "cons": "Существенных минусов по оценке гида не отмечено.",
+      "defects": null,
+      "warning": null,
+      "editor": false,
+      "sources": [
+        "Device buying guide",
+        "SAYO RU Community"
+      ],
+      "checkedAt": "2026-12-15",
+      "reviewAuthor": "SAYO RU Community",
+      "photoCredit": "Ozon · карточка товара",
+      "productUrl": "https://www.ozon.ru/product/irok-igrovaya-klaviatura-provodnaya-irok-mg75-pro-angliyskaya-raskladka-serebristyy-2223287913/",
+      "photoUrl": "https://www.ozon.ru/product/irok-igrovaya-klaviatura-provodnaya-irok-mg75-pro-angliyskaya-raskladka-serebristyy-2223287913/",
+      "guidePick": null,
+      "guidePrice": {
+        "amount": 5500,
+        "label": "07.2026 · модель",
+        "cell": "D36"
+      }
+    },
+    {
+      "id": "atk-rs6-air",
+      "name": "ATK RS6Air",
+      "category": "keys",
+      "subtype": "he",
+      "revision": "Black",
+      "demo": false,
+      "image": "art/atk-rs6-air.webp",
+      "tier": "B-",
+      "tierNote": "SAYO · июль 2026",
+      "params": {
+        "format": "65%",
+        "switch": "Клоны Unionwell",
+        "mode": "Магнитные переключатели",
+        "connection": "Проводное",
+        "layout": "ANSI"
+      },
+      "offers": [
+        {
+          "shop": "Ozon",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null,
+          "url": "https://www.ozon.ru/product/atkgear-igrovaya-klaviatura-atk-rs6air-iceblade-switch-angliyskaya-raskladka-chernyy-3061808501/"
+        }
+      ],
+      "pros": "Приемлемый борд за свою цену.",
+      "cons": "Проблемы с QC у ATK, риск брака и нулевая поддержка бренда.",
+      "defects": "В гиде отмечены проблемы с контролем качества.",
+      "warning": null,
+      "editor": false,
+      "sources": [
+        "Device buying guide",
+        "SAYO RU Community"
+      ],
+      "checkedAt": "2026-12-15",
+      "reviewAuthor": "SAYO RU Community",
+      "photoCredit": "Ozon · карточка товара",
+      "productUrl": "https://www.ozon.ru/product/atkgear-igrovaya-klaviatura-atk-rs6air-iceblade-switch-angliyskaya-raskladka-chernyy-3061808501/",
+      "photoUrl": "https://www.ozon.ru/product/atkgear-igrovaya-klaviatura-atk-rs6air-iceblade-switch-angliyskaya-raskladka-chernyy-3061808501/",
+      "guidePick": null,
+      "guidePrice": {
+        "amount": 5500,
+        "label": "07.2026 · модель",
+        "cell": "D60"
+      }
+    },
+    {
+      "category": "keys",
+      "subtype": "he",
+      "demo": false,
+      "tierNote": "SAYO · июль 2026",
+      "checkedAt": "2026-12-15",
+      "reviewAuthor": "SAYO RU Community",
+      "sources": [
+        "Device buying guide",
+        "SAYO RU Community"
+      ],
+      "status": "candidate",
+      "warning": null,
+      "editor": false,
+      "guidePick": null,
+      "defects": null,
+      "photoCredit": null,
+      "photoLicense": null,
+      "id": "everglide-su75-pro",
+      "name": "Everglide SU75 Pro",
+      "revision": "Black",
+      "tier": "A",
+      "params": {
+        "format": "75%",
+        "switch": "Siren v3",
+        "mode": "Магнитные переключатели",
+        "connection": "Проводное",
+        "layout": "ANSI"
+      },
+      "pros": "Отличный 75% пребилд: хорошие стабы, достойная начинка и приятная цена.",
+      "cons": "Существенных минусов по оценке гида не отмечено.",
+      "guidePrice": {
+        "amount": 8800,
+        "label": "07.2026 · модель",
+        "cell": "D20"
+      },
+      "productUrl": "https://www.ozon.ru/product/everglide-igrovaya-klaviatura-provodnaya-su75-pro-dxy-angliyskaya-raskladka-chernyy-chernyy-matovyy-3763339342/",
+      "photoUrl": "https://www.ozon.ru/product/everglide-igrovaya-klaviatura-provodnaya-su75-pro-dxy-angliyskaya-raskladka-chernyy-chernyy-matovyy-3763339342/",
+      "offers": [
+        {
+          "shop": "Ozon",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null,
+          "url": "https://www.ozon.ru/product/everglide-igrovaya-klaviatura-provodnaya-su75-pro-dxy-angliyskaya-raskladka-chernyy-chernyy-matovyy-3763339342/"
+        }
+      ]
+    },
+    {
+      "category": "keys",
+      "subtype": "he",
+      "demo": false,
+      "tierNote": "SAYO · июль 2026",
+      "checkedAt": "2026-12-15",
+      "reviewAuthor": "SAYO RU Community",
+      "sources": [
+        "Device buying guide",
+        "SAYO RU Community"
+      ],
+      "status": "candidate",
+      "warning": null,
+      "editor": false,
+      "guidePick": null,
+      "defects": null,
+      "photoCredit": null,
+      "photoLicense": null,
+      "id": "nuphy-halo65-he",
+      "name": "NuPhy Halo65 HE",
+      "revision": "Black",
+      "tier": "C",
+      "params": {
+        "format": "65%",
+        "switch": "Gateron Jade PRO",
+        "mode": "Магнитные переключатели",
+        "connection": "Проводное",
+        "layout": "ANSI"
+      },
+      "pros": "Существенных плюсов по оценке гида не отмечено.",
+      "cons": "Ощутимо медленная и чересчур дорогая по оценке гида.",
+      "guidePrice": {
+        "amount": 11300,
+        "label": "07.2026 · модель",
+        "cell": "D64"
+      },
+      "productUrl": "https://www.ozon.ru/product/igrovaya-klaviatra-na-magnitnyh-pereklyuchatelyah-nuphy-halo65-he-magnetic-coral-switch-3280759947/",
+      "photoUrl": "https://www.ozon.ru/product/igrovaya-klaviatra-na-magnitnyh-pereklyuchatelyah-nuphy-halo65-he-magnetic-coral-switch-3280759947/",
+      "offers": [
+        {
+          "shop": "Ozon",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null,
+          "url": "https://www.ozon.ru/product/igrovaya-klaviatra-na-magnitnyh-pereklyuchatelyah-nuphy-halo65-he-magnetic-coral-switch-3280759947/"
+        }
+      ]
     }
   ]
 }
