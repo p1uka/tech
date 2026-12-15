@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "categories": {
     "mice": {
       "label": "Мыши",
@@ -64,10 +64,13 @@
   "tiers": [
     "SS",
     "S",
+    "S-",
     "A+",
     "A",
     "A-",
+    "B+",
     "B",
+    "B-",
     "C",
     "D"
   ],
@@ -94,7 +97,13 @@
       "tierNote": "SAYO · май 2026",
       "params": {
         "sensor": "PixArt PAW3950",
-        "connection": "Беспроводное"
+        "connection": "Беспроводное",
+        "weight": "40г",
+        "switch": "Omron Optical",
+        "encoder": "F-Switch",
+        "shape": "Симметричная",
+        "click": "0,5 мс",
+        "grip": "малая ладонь: когтевой/пальцевый; средняя ладонь: когтевой/пальцевый; большая ладонь: пальцевый"
       },
       "offers": [
         {
@@ -105,7 +114,8 @@
           "checkedAt": null,
           "url": "https://www.ozon.ru/product/igrovaya-besprovodnaya-myshka-scyrox-v6-blue-3437056232/",
           "snapshot": 7211,
-          "snapshotLabel": "конец ноября 2026"
+          "snapshotLabel": "конец ноября 2026",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Wildberries",
@@ -129,8 +139,8 @@
           "checkedAt": null
         }
       ],
-      "pros": null,
-      "cons": null,
+      "pros": "Прекрасная форма в духе HTS, лёгкая и качественная; в гиде — лучшая мышь до 5к.",
+      "cons": "Существенных минусов по оценке гида SAYO не отмечено.",
       "defects": null,
       "warning": null,
       "editor": false,
@@ -158,11 +168,13 @@
       "revision": "Японская раскладка · бело-розовая",
       "demo": false,
       "image": "art/aula-hero68-jis.webp",
-      "tier": null,
-      "tierNote": null,
+      "tier": "C",
+      "tierNote": "SAYO · июль 2026 · оценка линейки HERO68/84HE",
       "params": {
         "layout": "Японская JIS",
-        "mode": "Магнитные переключатели"
+        "mode": "Магнитные переключатели",
+        "format": "65/75%",
+        "switch": "jade emperor"
       },
       "offers": [
         {
@@ -194,8 +206,8 @@
           "checkedAt": null
         }
       ],
-      "pros": null,
-      "cons": null,
+      "pros": "Особых проблем с контролем качества по гиду нет.",
+      "cons": "Собрана дёшево; типичная бюджетная магнитка.",
       "defects": null,
       "warning": null,
       "editor": false,
@@ -231,7 +243,9 @@
         "shape": "Симметричная",
         "grip": "Ладонь",
         "switch": "Индуктивные HITS",
-        "connection": "LIGHTSPEED"
+        "connection": "LIGHTSPEED",
+        "encoder": "TTC Dustproof",
+        "click": "Настраивается"
       },
       "offers": [
         {
@@ -242,7 +256,8 @@
           "checkedAt": null,
           "url": "https://www.ozon.ru/product/igrovaya-mysh-besprovodnaya-logitech-g-pro-x2-superstrike-belaya-5186621312/",
           "snapshot": 19999,
-          "snapshotLabel": "09.12.2026"
+          "snapshotLabel": "09.12.2026",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Wildberries",
@@ -264,6 +279,14 @@
           "status": "missing",
           "amount": null,
           "checkedAt": null
+        },
+        {
+          "shop": "SkillUp",
+          "condition": "new",
+          "status": "available",
+          "amount": 15598.0,
+          "checkedAt": "2026-12-15",
+          "url": "https://skillup.market/catalog/kompyuternaya-tekhnika/manipulyatory/myshi/991600/"
         }
       ],
       "pros": "Можно задать точку срабатывания и обратную связь для двух основных кнопок.",
@@ -297,9 +320,9 @@
         {
           "shop": "SkillUp",
           "condition": "new",
-          "status": "missing",
-          "amount": null,
-          "checkedAt": null,
+          "status": "available",
+          "amount": 15598.0,
+          "checkedAt": "2026-12-15",
           "url": "https://skillup.market/catalog/kompyuternaya-tekhnika/manipulyatory/myshi/991600/",
           "snapshot": 15598,
           "snapshotLabel": "13.12.2026"
@@ -314,12 +337,14 @@
       "revision": "Открытая модель · чёрная",
       "demo": false,
       "image": "art/hifiman-sundara-open.webp",
-      "tier": null,
-      "tierNote": null,
+      "tier": "B",
+      "tierNote": "SAYO · апрель 2026 · 🌟",
       "params": {
         "case": "Открытая конструкция",
         "driver": "Планарный",
-        "connection": "Проводное"
+        "connection": "Проводное",
+        "impedance": "37 Ом",
+        "weight": "372 г"
       },
       "offers": [
         {
@@ -330,7 +355,8 @@
           "checkedAt": null,
           "url": "https://www.ozon.ru/product/naushniki-hifiman-sundara-1416987993/",
           "snapshot": 31336,
-          "snapshotLabel": "ноя. 2026"
+          "snapshotLabel": "ноя. 2026",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Wildberries",
@@ -340,7 +366,8 @@
           "checkedAt": null,
           "url": "https://www.wildberries.ru/catalog/280518041/detail.aspx",
           "snapshot": 32282,
-          "snapshotLabel": "найден 13.12.2026 · дата цены неизвестна"
+          "snapshotLabel": "найден 13.12.2026 · дата цены неизвестна",
+          "failedAttempt": "2026-12-15"
         },
         {
           "shop": "DNS",
@@ -355,6 +382,14 @@
           "status": "missing",
           "amount": null,
           "checkedAt": null
+        },
+        {
+          "shop": "Dr.Head",
+          "condition": "new",
+          "status": "available",
+          "amount": 22990.0,
+          "checkedAt": "2026-12-14",
+          "url": "https://doctorhead.ru/product/hifiman_sundara/"
         }
       ],
       "pros": "Автор гида отмечает результат после эквализации.",
@@ -368,7 +403,7 @@
       ],
       "checkedAt": "2026-12-13",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "Andrew / iFixit",
+      "photoCredit": "Andrew / iFixit · фон вырезан",
       "productUrl": "https://www.hifiman.com/products/detail/286",
       "photoUrl": "https://www.ifixit.com/Guide/HIFIMAN+Sundara+Headstrap+Replacement/145546",
       "guidePick": null,
@@ -386,9 +421,9 @@
         {
           "shop": "Dr.Head",
           "condition": "new",
-          "status": "missing",
-          "amount": null,
-          "checkedAt": null,
+          "status": "available",
+          "amount": 22990.0,
+          "checkedAt": "2026-12-14",
           "url": "https://doctorhead.ru/product/hifiman_sundara/",
           "snapshot": 22990,
           "snapshotLabel": "13.12.2026"
@@ -403,15 +438,18 @@
       "revision": "Fnatic Special Edition · оранжевая · MS0005-002",
       "demo": false,
       "image": "art/lamzu-maya-x-fnatic.webp",
-      "tier": null,
-      "tierNote": null,
+      "tier": "SS",
+      "tierNote": "SAYO · май 2026 · оценка базовой Maya X",
       "params": {
         "weight": "47 г",
         "shape": "Симметричная",
         "sensor": "PixArt PAW3950",
         "switch": "Оптические Omron",
         "poll": "До 8000 Гц",
-        "connection": "USB и 2,4 ГГц"
+        "connection": "USB и 2,4 ГГц",
+        "encoder": "TTC Silver Dustproof",
+        "click": "0,67 мс",
+        "grip": "малая ладонь: ладонный; средняя ладонь: когтевой/ладонный; большая ладонь: когтевой/ладонный"
       },
       "offers": [
         {
@@ -444,7 +482,7 @@
         }
       ],
       "pros": "Приёмник для режима 8000 Гц входит в комплект.",
-      "cons": null,
+      "cons": "Существенных минусов по оценке гида SAYO не отмечено.",
       "defects": null,
       "warning": null,
       "editor": false,
@@ -474,7 +512,13 @@
       "tierNote": "SAYO · май 2026",
       "params": {
         "shape": "Для правой руки",
-        "connection": "Беспроводное"
+        "connection": "Беспроводное",
+        "weight": "63г",
+        "sensor": "Focus Pro 30K",
+        "switch": "Razer Optical Gen-3",
+        "encoder": "TTC Gold Dustproof",
+        "click": "0,7 мс",
+        "grip": "малая ладонь: ладонный; средняя ладонь: ладонный; большая ладонь: когтевой/ладонный"
       },
       "offers": [
         {
@@ -485,7 +529,8 @@
           "checkedAt": null,
           "url": "https://www.ozon.ru/product/razer-deathadder-v3-pro-besprovodnaya-mysh-chernaya-1502540530/",
           "snapshot": 7970,
-          "snapshotLabel": "дек. 2026"
+          "snapshotLabel": "дек. 2026",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Wildberries",
@@ -509,8 +554,8 @@
           "checkedAt": null
         }
       ],
-      "pros": null,
-      "cons": null,
+      "pros": "На Авито её легко взять за 4–5 тыс. ₽.",
+      "cons": "Дорого в DNS.",
       "defects": null,
       "warning": null,
       "editor": false,
@@ -543,11 +588,12 @@
       "revision": "Black · WH-1000XM6",
       "demo": false,
       "image": "art/sony-wh1000xm6-black.webp",
-      "tier": null,
-      "tierNote": null,
+      "tier": "B",
+      "tierNote": "SAYO · апрель 2026 · 🌟",
       "params": {
         "mode": "Активное шумоподавление",
-        "connection": "Bluetooth"
+        "connection": "Bluetooth",
+        "case": "Закрытая конструкция"
       },
       "offers": [
         {
@@ -558,7 +604,8 @@
           "checkedAt": null,
           "url": "https://www.ozon.ru/product/naushniki-sony-wh-1000xm6-chernyy-2207359674/",
           "snapshot": 32999,
-          "snapshotLabel": "10.12.2026"
+          "snapshotLabel": "10.12.2026",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Wildberries",
@@ -580,10 +627,18 @@
           "status": "missing",
           "amount": null,
           "checkedAt": null
+        },
+        {
+          "shop": "Dr.Head",
+          "condition": "new",
+          "status": "available",
+          "amount": 36490.0,
+          "checkedAt": "2026-12-15",
+          "url": "https://doctorhead.ru/product/sony_wh1000xm6_black/"
         }
       ],
-      "pros": null,
-      "cons": null,
+      "pros": "Отличный шумодав по оценке гида.",
+      "cons": "Звук требует коррекции эквалайзером; по цене гид советует Bose.",
       "defects": null,
       "warning": null,
       "editor": false,
@@ -593,7 +648,7 @@
       ],
       "checkedAt": "2026-12-13",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "Сообщество iFixit",
+      "photoCredit": "Сообщество iFixit · фон вырезан",
       "productUrl": "https://electronics.sony.com/audio/headphones/headband/p/wh1000xm6-b",
       "photoUrl": "https://www.ifixit.com/Device/Sony_WH-1000XM6",
       "guidePick": "SAYO · апрель 2026",
@@ -611,9 +666,9 @@
         {
           "shop": "Dr.Head",
           "condition": "new",
-          "status": "missing",
-          "amount": null,
-          "checkedAt": null,
+          "status": "available",
+          "amount": 36490.0,
+          "checkedAt": "2026-12-15",
           "url": "https://doctorhead.ru/product/sony_wh1000xm6_black/",
           "snapshot": 36490,
           "snapshotLabel": "13.12.2026"
@@ -632,7 +687,13 @@
       "tierNote": "SAYO · май 2026",
       "params": {
         "sensor": "PixArt PAW3950",
-        "connection": "Беспроводное"
+        "connection": "Беспроводное",
+        "weight": "36г",
+        "switch": "Omron Optical",
+        "encoder": "F-Switch",
+        "shape": "Симметричная",
+        "click": "0,5 мс",
+        "grip": "малая ладонь: когтевой; средняя ладонь: когтевой; большая ладонь: пальцевый/когтевой"
       },
       "offers": [
         {
@@ -643,7 +704,8 @@
           "checkedAt": null,
           "url": "https://www.ozon.ru/product/igrovaya-besprovodnaya-myshka-scyrox-v8-black-3436566442/",
           "snapshot": 7211,
-          "snapshotLabel": "конец ноября 2026"
+          "snapshotLabel": "конец ноября 2026",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Wildberries",
@@ -667,8 +729,8 @@
           "checkedAt": null
         }
       ],
-      "pros": null,
-      "cons": null,
+      "pros": "Клон Pulsar за полцены.",
+      "cons": "Вобблинг основных кнопок.",
       "defects": null,
       "warning": null,
       "editor": false,
@@ -696,11 +758,12 @@
       "revision": "Midnight Black · WS Poseidon · английская раскладка · 6978750202224",
       "demo": false,
       "image": "art/chilkey-sf60-black.webp",
-      "tier": null,
-      "tierNote": null,
+      "tier": "S-",
+      "tierNote": "SAYO · июль 2026",
       "params": {
         "format": "60%",
-        "switch": "WS Poseidon"
+        "switch": "WS Poseidon",
+        "mode": "Магнитные переключатели"
       },
       "offers": [
         {
@@ -711,7 +774,8 @@
           "checkedAt": null,
           "url": "https://www.ozon.ru/product/magnitnaya-klaviatura-chilkey-sf60-ws-poseidon-black-angliyskaya-raskladka-4703136729/",
           "snapshot": 16658,
-          "snapshotLabel": "ноя. 2026"
+          "snapshotLabel": "ноя. 2026",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Wildberries",
@@ -735,8 +799,8 @@
           "checkedAt": null
         }
       ],
-      "pros": null,
-      "cons": null,
+      "pros": "Лучший пребилд этого года по оценке гида: хорошие стоковые свитчи и алюминиевые кейкапы.",
+      "cons": "Существенных минусов по оценке гида SAYO не отмечено.",
       "defects": null,
       "warning": null,
       "editor": false,
@@ -746,7 +810,7 @@
       ],
       "checkedAt": "2026-12-13",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "Chilkey · вариант Midnight Black",
+      "photoCredit": "Chilkey · вариант Midnight Black · фон вырезан",
       "productUrl": "https://chilkey.com/products/sf-60-he-keyboard?variant=52115230064920",
       "photoUrl": "https://chilkey.com/products/sf-60-he-keyboard?variant=52115230064920",
       "guidePick": "SAYO · июль 2026",
@@ -768,7 +832,11 @@
       "tierNote": "SAYO · май 2026",
       "params": {
         "sensor": "PixArt PAW3395",
-        "weight": "48 г"
+        "weight": "48 г",
+        "switch": "Huano Ice Berry Pink Dot",
+        "encoder": "F-Switch E10",
+        "shape": "Симметричная",
+        "grip": "малая ладонь: когтевой; средняя ладонь: когтевой; большая ладонь: пальцевый/когтевой"
       },
       "offers": [
         {
@@ -779,7 +847,8 @@
           "checkedAt": null,
           "url": "https://www.ozon.ru/product/vxe-igrovaya-mysh-besprovodnaya-dragonfly-r1-pro-1k-2-4ghz-i-4k-provodnaya-chernyy-matovyy-1960130348/",
           "snapshot": 3876,
-          "snapshotLabel": "13.12.2026"
+          "snapshotLabel": "13.12.2026",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Wildberries",
@@ -803,8 +872,8 @@
           "checkedAt": null
         }
       ],
-      "pros": null,
-      "cons": null,
+      "pros": "За 2000 ₽ — шикарно по оценке гида.",
+      "cons": "Существенных минусов по оценке гида SAYO не отмечено.",
       "defects": null,
       "warning": null,
       "editor": false,
@@ -814,7 +883,7 @@
       ],
       "checkedAt": "2026-12-13",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "ATK · VXE R1 Pro Black",
+      "photoCredit": "ATK · VXE R1 Pro Black · фон вырезан",
       "productUrl": "https://www.atk.store/products/vxe-dragonfly-r1-series-wireless-mouse?variant=44857375523034",
       "photoUrl": "https://www.atk.store/products/vxe-dragonfly-r1-series-wireless-mouse?variant=44857375523034",
       "guidePick": "SAYO · май 2026",
@@ -832,8 +901,8 @@
       "revision": "Pro · открытая модель · Black",
       "demo": false,
       "image": "art/fiio-ft1-pro-black.webp",
-      "tier": null,
-      "tierNote": null,
+      "tier": "C",
+      "tierNote": "SAYO · апрель 2026 · ➖",
       "params": {
         "case": "Открытая конструкция",
         "driver": "Планарный",
@@ -848,7 +917,8 @@
           "checkedAt": null,
           "url": "https://www.ozon.ru/product/naushniki-fiio-ft1-pro-black-1787166114/",
           "snapshot": 22844,
-          "snapshotLabel": "ноя. 2026"
+          "snapshotLabel": "ноя. 2026",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Wildberries",
@@ -870,10 +940,18 @@
           "status": "missing",
           "amount": null,
           "checkedAt": null
+        },
+        {
+          "shop": "Dr.Head",
+          "condition": "new",
+          "status": "available",
+          "amount": 20560.0,
+          "checkedAt": "2026-12-15",
+          "url": "https://doctorhead.ru/product/fiio_ft1_pro_black/"
         }
       ],
-      "pros": null,
-      "cons": null,
+      "pros": "Открытая планарная конструкция.",
+      "cons": "Проблемы с мембраной и клиппинг на низких частотах; в гиде не рекомендуют без коррекции.",
       "defects": null,
       "warning": null,
       "editor": false,
@@ -896,9 +974,9 @@
         {
           "shop": "Dr.Head",
           "condition": "new",
-          "status": "missing",
-          "amount": null,
-          "checkedAt": null,
+          "status": "available",
+          "amount": 20560.0,
+          "checkedAt": "2026-12-15",
           "url": "https://doctorhead.ru/product/fiio_ft1_pro_black/",
           "snapshot": 20560,
           "snapshotLabel": "13.12.2026"
@@ -917,7 +995,12 @@
       "tierNote": "SAYO · май 2026",
       "params": {
         "case": "Магниевый сплав",
-        "sensor": "PixArt PAW3950"
+        "sensor": "PixArt PAW3950",
+        "weight": "53г",
+        "switch": "Omron Optical",
+        "encoder": "TTC Gold Dustproof",
+        "shape": "Симметричная",
+        "grip": "малая ладонь: ладонный; средняя ладонь: когтевой/ладонный; большая ладонь: когтевой/ладонный"
       },
       "offers": [
         {
@@ -928,7 +1011,8 @@
           "checkedAt": null,
           "url": "https://www.ozon.ru/product/igrovaya-mysh-besprovodnaya-mchose-a7x-ultra-trehrezhimnoe-podklyuchenie-500-mach-razreshenie-42000-4131878438/",
           "snapshot": 7947,
-          "snapshotLabel": "ноя. 2026"
+          "snapshotLabel": "ноя. 2026",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Wildberries",
@@ -952,8 +1036,8 @@
           "checkedAt": null
         }
       ],
-      "pros": null,
-      "cons": null,
+      "pros": "По сути магниевый Superlight; в гиде оценена положительно.",
+      "cons": "Существенных минусов по оценке гида SAYO не отмечено.",
       "defects": null,
       "warning": null,
       "editor": false,
@@ -963,7 +1047,7 @@
       ],
       "checkedAt": "2026-12-13",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "MCHOSE · Rose Red",
+      "photoCredit": "MCHOSE · Rose Red · фон вырезан",
       "productUrl": "https://www.mchose.store/products/mchose-a7x-ultra-magnesium-alloy-wireless-gaming-mouse?variant=50369890058535",
       "photoUrl": "https://www.mchose.store/products/mchose-a7x-ultra-magnesium-alloy-wireless-gaming-mouse?variant=50369890058535",
       "guidePick": "SAYO · май 2026",
@@ -981,12 +1065,14 @@
       "revision": "Чёрные · стандартная комплектация",
       "demo": false,
       "image": "art/sennheiser-momentum4-black.webp",
-      "tier": null,
-      "tierNote": null,
+      "tier": "SS",
+      "tierNote": "SAYO · апрель 2026 · 👑👑👑",
       "params": {
         "connection": "Bluetooth",
         "mode": "Адаптивное шумоподавление",
-        "driver": "Динамический, 42 мм"
+        "driver": "Динамический, 42 мм",
+        "weight": "293 г",
+        "codec": "aptX Adaptive, AAC, SBC"
       },
       "offers": [
         {
@@ -997,7 +1083,8 @@
           "checkedAt": null,
           "url": "https://www.ozon.ru/product/sennheiser-naushniki-besprovodnye-s-mikrofonom-sennheiser-momentum-4-wireless-3-5-mm-usb-type-1223030216/",
           "snapshot": 16086,
-          "snapshotLabel": "ноя. 2026"
+          "snapshotLabel": "ноя. 2026",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Wildberries",
@@ -1019,10 +1106,18 @@
           "status": "missing",
           "amount": null,
           "checkedAt": null
+        },
+        {
+          "shop": "Dr.Head",
+          "condition": "new",
+          "status": "available",
+          "amount": 24990.0,
+          "checkedAt": "2026-12-15",
+          "url": "https://doctorhead.ru/product/sennheiser_momentum_4_black/"
         }
       ],
       "pros": "В гиде положительно отмечены шумоподавление и эквалайзер в приложении.",
-      "cons": null,
+      "cons": "Для настройки звука и шумодава нужно фирменное приложение.",
       "defects": null,
       "warning": null,
       "editor": false,
@@ -1045,9 +1140,9 @@
         {
           "shop": "Dr.Head",
           "condition": "new",
-          "status": "missing",
-          "amount": null,
-          "checkedAt": null,
+          "status": "available",
+          "amount": 24990.0,
+          "checkedAt": "2026-12-15",
           "url": "https://doctorhead.ru/product/sennheiser_momentum_4_black/",
           "snapshot": 24990,
           "snapshotLabel": "13.12.2026"
@@ -1068,7 +1163,8 @@
         "format": "60%",
         "switch": "GravaStar UFO",
         "connection": "USB-C",
-        "case": "Алюминиевый"
+        "case": "Алюминиевый",
+        "mode": "Магнитные переключатели"
       },
       "offers": [
         {
@@ -1077,7 +1173,8 @@
           "status": "missing",
           "amount": null,
           "checkedAt": null,
-          "url": "https://www.ozon.ru/product/magnitnaya-klaviatura-gravastar-mercury-v60-pro-gun-metal-gaming-he-keyboard-angliyskaya-raskladka-4009863415/"
+          "url": "https://www.ozon.ru/product/magnitnaya-klaviatura-gravastar-mercury-v60-pro-gun-metal-gaming-he-keyboard-angliyskaya-raskladka-4009863415/",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Wildberries",
@@ -1128,12 +1225,13 @@
       "revision": "Тёмная версия · на фото три штатные расцветки",
       "demo": false,
       "image": "art/haylou-s35-anc.webp",
-      "tier": null,
-      "tierNote": null,
+      "tier": "C",
+      "tierNote": "SAYO · апрель 2026 · ➖",
       "params": {
         "case": "Полноразмерная конструкция",
         "driver": "Динамический, 40 мм",
-        "mode": "Активное шумоподавление"
+        "mode": "Активное шумоподавление",
+        "connection": "Bluetooth"
       },
       "offers": [
         {
@@ -1144,7 +1242,8 @@
           "checkedAt": null,
           "url": "https://www.ozon.ru/product/naushniki-besprovodnye-nakladnye-haylou-s35-anc-s-aktivnym-shumopodavleniem-do-42-db-3327290691/",
           "snapshot": 4550,
-          "snapshotLabel": "ноя. 2026"
+          "snapshotLabel": "ноя. 2026",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Wildberries",
@@ -1159,7 +1258,8 @@
           "status": "missing",
           "amount": null,
           "checkedAt": null,
-          "url": "https://www.dns-shop.ru/product/4f0db362963b2ccf/besprovodnyeprovodnye-nausniki-haylou-s35-cernyj-2023/"
+          "url": "https://www.dns-shop.ru/product/4f0db362963b2ccf/besprovodnyeprovodnye-nausniki-haylou-s35-cernyj-2023/",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Авито",
@@ -1169,7 +1269,7 @@
           "checkedAt": null
         }
       ],
-      "pros": null,
+      "pros": "За 3000 ₽ — неплохой минимум с Bluetooth.",
       "cons": "По оценке автора гида, это базовый вариант среди беспроводных моделей.",
       "defects": null,
       "warning": null,
@@ -1205,7 +1305,10 @@
         "shape": "Симметричная",
         "grip": "Коготь",
         "connection": "USB, 2,4 ГГц и Bluetooth",
-        "poll": "До 8000 Гц"
+        "poll": "До 8000 Гц",
+        "weight": "59г",
+        "switch": "Omron Optical",
+        "encoder": "TTC Gold Dustproof"
       },
       "offers": [
         {
@@ -1223,7 +1326,8 @@
           "checkedAt": null,
           "url": "https://www.wildberries.ru/catalog/1602039230/detail.aspx",
           "snapshot": 8053,
-          "snapshotLabel": "дек. 2026"
+          "snapshotLabel": "дек. 2026",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "DNS",
@@ -1251,7 +1355,7 @@
       ],
       "checkedAt": "2026-12-12",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "MCHOSE · White Gold",
+      "photoCredit": "MCHOSE · White Gold · фон вырезан",
       "productUrl": "https://www.mchose.store/products/mchose-k7-ultra-lightweight-wireless-gaming-mouse",
       "photoUrl": "https://www.mchose.store/cdn/shop/files/mchose-official-mouse-white-gold-mchose-k7-ultra-lightweight-wireless-gaming-mouse-1182572690.png?v=1796957370&width=2048",
       "guidePick": "SAYO · май 2026",
@@ -1269,8 +1373,8 @@
       "revision": "Light Green · полноразмерные беспроводные",
       "demo": false,
       "image": "art/cmf-headphone-pro-green.webp",
-      "tier": null,
-      "tierNote": null,
+      "tier": "S",
+      "tierNote": "SAYO · апрель 2026 · 🌟🌟🌟",
       "params": {
         "driver": "Динамический, 40 мм",
         "connection": "Bluetooth",
@@ -1283,7 +1387,8 @@
           "status": "missing",
           "amount": null,
           "checkedAt": null,
-          "url": "https://www.ozon.ru/product/3166987294/"
+          "url": "https://www.ozon.ru/product/3166987294/",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Wildberries",
@@ -1308,7 +1413,7 @@
         }
       ],
       "pros": "Автор гида выделяет пресет Vocal и работу шумоподавления.",
-      "cons": null,
+      "cons": "Для лучшего звука гид советует пресет Vocal в приложении.",
       "defects": null,
       "warning": null,
       "editor": false,
@@ -1336,8 +1441,8 @@
       "revision": "Isle Blue · наушники с зарядным футляром",
       "demo": false,
       "image": "art/huawei-freebuds-5i-isle-blue.webp",
-      "tier": null,
-      "tierNote": null,
+      "tier": "B",
+      "tierNote": "SAYO · апрель 2026 · 🌟❌🌟",
       "params": {
         "driver": "Динамический, 10 мм",
         "connection": "Bluetooth",
@@ -1353,7 +1458,8 @@
           "checkedAt": null,
           "url": "https://www.ozon.ru/product/huawei-naushniki-besprovodnye-s-mikrofonom-huawei-freebuds-5i-bluetooth-usb-type-c-siniy-5749795920/",
           "snapshot": 4808,
-          "snapshotLabel": "ноя. 2026"
+          "snapshotLabel": "ноя. 2026",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Wildberries",
@@ -1404,11 +1510,14 @@
       "revision": "Американский чёрный орех · проводная версия",
       "demo": false,
       "image": "art/fiio-ft1-walnut.webp",
-      "tier": null,
-      "tierNote": null,
+      "tier": "A",
+      "tierNote": "SAYO · апрель 2026 · 🌟🌟",
       "params": {
         "case": "Закрытая конструкция",
-        "driver": "Динамический, 60 мм"
+        "driver": "Динамический, 60 мм",
+        "connection": "Проводное",
+        "impedance": "32 Ом",
+        "weight": "320 г"
       },
       "offers": [
         {
@@ -1419,7 +1528,8 @@
           "checkedAt": null,
           "url": "https://www.ozon.ru/product/1726125794/",
           "snapshot": 17766,
-          "snapshotLabel": "ноя. 2026"
+          "snapshotLabel": "ноя. 2026",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Wildberries",
@@ -1441,6 +1551,14 @@
           "status": "missing",
           "amount": null,
           "checkedAt": null
+        },
+        {
+          "shop": "Dr.Head",
+          "condition": "new",
+          "status": "available",
+          "amount": 15470.0,
+          "checkedAt": "2026-12-14",
+          "url": "https://doctorhead.ru/product/fiio_ft1_black_walnut/"
         }
       ],
       "pros": "Автор гида положительно оценивает звучание закрытой модели.",
@@ -1467,9 +1585,9 @@
         {
           "shop": "Dr.Head",
           "condition": "new",
-          "status": "missing",
-          "amount": null,
-          "checkedAt": null,
+          "status": "available",
+          "amount": 15470.0,
+          "checkedAt": "2026-12-14",
           "url": "https://doctorhead.ru/product/fiio_ft1_black_walnut/",
           "snapshot": 15470,
           "snapshotLabel": "13.12.2026"
@@ -1502,7 +1620,8 @@
           "checkedAt": null,
           "url": "https://www.ozon.ru/product/mchose-igrovaya-klaviatura-provodnaya-ace68-turbo-mount-tai-magnetic-switch-gt-taishan-magnetic-4981492855/",
           "snapshot": 9587,
-          "snapshotLabel": "дек. 2026"
+          "snapshotLabel": "дек. 2026",
+          "failedAttempt": "2026-12-15"
         },
         {
           "shop": "Wildberries",
@@ -1537,7 +1656,7 @@
       ],
       "checkedAt": "2026-12-12",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "MCHOSE · Cyber Black",
+      "photoCredit": "MCHOSE · Cyber Black · фон вырезан",
       "productUrl": "https://www.mchose.store/products/mchose-ace-68-turbo-full-aluminum-esports-hall-effect-keyboard?variant=50704768074023",
       "photoUrl": "https://cdn.shopify.com/s/files/1/0846/5727/5175/files/mchose-official-cyber-black-mount-tai-magnetic-switches-gt-mchose-ace-68-turbo-full-aluminum-esports-hall-effect-keyboard-1208801351.jpg?v=1776838323",
       "guidePrice": {
@@ -1554,8 +1673,8 @@
       "revision": "JadeAudio JT1 · проводной комплект с микрофоном",
       "demo": false,
       "image": "art/fiio-jt1-wired.webp",
-      "tier": null,
-      "tierNote": null,
+      "tier": "B",
+      "tierNote": "SAYO · апрель 2026 · 🌟",
       "params": {
         "driver": "Динамический, 50 мм",
         "case": "Закрытая конструкция",
@@ -1571,7 +1690,8 @@
           "checkedAt": null,
           "url": "https://www.ozon.ru/product/naushniki-provodnye-jade-audio-jt1-5278012613/",
           "snapshot": 7497,
-          "snapshotLabel": "07.12.2026"
+          "snapshotLabel": "07.12.2026",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Wildberries",
@@ -1586,7 +1706,8 @@
           "status": "missing",
           "amount": null,
           "checkedAt": null,
-          "url": "https://www.dns-shop.ru/product/b5a51e8be09e10fa/provodnye-nausniki-fiio-jt1-cernyj/"
+          "url": "https://www.dns-shop.ru/product/b5a51e8be09e10fa/provodnye-nausniki-fiio-jt1-cernyj/",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Авито",
@@ -1594,6 +1715,14 @@
           "status": "missing",
           "amount": null,
           "checkedAt": null
+        },
+        {
+          "shop": "Dr.Head",
+          "condition": "new",
+          "status": "available",
+          "amount": 5760.0,
+          "checkedAt": "2026-12-14",
+          "url": "https://doctorhead.ru/product/jade_audio_jt1_black/"
         }
       ],
       "pros": "Автор аудиолиста SAYO положительно оценивает высокие частоты.",
@@ -1607,7 +1736,7 @@
       ],
       "checkedAt": "2026-12-12",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "FiiO · JT1",
+      "photoCredit": "FiiO · JT1 · фон вырезан",
       "productUrl": "https://www.fiio.com/newsinfo/877750.html",
       "photoUrl": "https://www.fiio.audio/products/fiio-jt1",
       "guidePick": "SAYO · апрель 2026",
@@ -1620,9 +1749,9 @@
         {
           "shop": "Dr.Head",
           "condition": "new",
-          "status": "missing",
-          "amount": null,
-          "checkedAt": null,
+          "status": "available",
+          "amount": 5760.0,
+          "checkedAt": "2026-12-14",
           "url": "https://doctorhead.ru/product/jade_audio_jt1_black/",
           "snapshot": 5760,
           "snapshotLabel": "13.12.2026"
@@ -1637,8 +1766,8 @@
       "revision": "EDC Pro · проводная версия с разъёмом 3,5 мм",
       "demo": false,
       "image": "art/kz-edc-pro-35.webp",
-      "tier": null,
-      "tierNote": null,
+      "tier": "SS",
+      "tierNote": "SAYO · апрель 2026 · 🌟👑🌟",
       "params": {
         "driver": "Динамический",
         "socket": "3,5 мм",
@@ -1654,7 +1783,8 @@
           "checkedAt": null,
           "url": "https://www.ozon.ru/product/kz-naushniki-provodnye-s-mikrofonom-3-5-mm-seryy-1673219990/",
           "snapshot": 464,
-          "snapshotLabel": "ноя. 2026"
+          "snapshotLabel": "ноя. 2026",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Wildberries",
@@ -1689,7 +1819,7 @@
       ],
       "checkedAt": "2026-12-12",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "KZ · EDC Pro",
+      "photoCredit": "KZ · EDC Pro · фон вырезан",
       "productUrl": "https://kz-audio.com/kz-edc-pro.html",
       "photoUrl": "https://kz-audio.com/images/kz-edc-pro-photo1.webp",
       "guidePick": "SAYO · апрель 2026",
@@ -1707,8 +1837,8 @@
       "revision": "80HE первого поколения · PCR Black · ANSI · чёрные колпачки",
       "demo": false,
       "image": "art/wooting-80he-pcr-ansi-black-l60v2.webp",
-      "tier": null,
-      "tierNote": null,
+      "tier": "B+",
+      "tierNote": "SAYO · июль 2026 · оценка с Lekker Tikken",
       "params": {
         "format": "80HE · без цифрового блока",
         "layout": "ANSI",
@@ -1746,7 +1876,8 @@
           "status": "missing",
           "amount": null,
           "checkedAt": null,
-          "url": "https://www.avito.ru/sergiev_posad/tovary_dlya_kompyutera/klaviatura_wooting_80he_v_nalichii_7239827140"
+          "url": "https://www.avito.ru/sergiev_posad/tovary_dlya_kompyutera/klaviatura_wooting_80he_v_nalichii_7239827140",
+          "failedAttempt": "2026-12-15"
         }
       ],
       "pros": "Точку срабатывания можно настроить отдельно для каждой клавиши.",
@@ -1760,7 +1891,7 @@
       ],
       "checkedAt": "2026-12-12",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "Wooting · 80HE PCR Black",
+      "photoCredit": "Wooting · 80HE PCR Black · фон вырезан",
       "productUrl": "https://wooting.io/wooting-80he",
       "photoUrl": "https://wooting.io/wooting-80he",
       "guidePrice": {
@@ -1785,7 +1916,9 @@
         "shape": "Эргономичная",
         "grip": "Ладонь",
         "switch": "LIGHTFORCE",
-        "connection": "LIGHTSPEED"
+        "connection": "LIGHTSPEED",
+        "encoder": "TTC Silver Dustproof",
+        "click": "0,79 мс"
       },
       "offers": [
         {
@@ -1796,7 +1929,8 @@
           "checkedAt": null,
           "url": "https://www.ozon.ru/product/logitech-g-pro-x-superlight-2-dex-besprovodnaya-igrovaya-mysh-chernaya-1767697372/",
           "snapshot": 10580,
-          "snapshotLabel": "ноя. 2026"
+          "snapshotLabel": "ноя. 2026",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Wildberries",
@@ -1850,7 +1984,8 @@
       "image": "art/buds3-pro-silver.png",
       "params": {
         "connection": "Bluetooth 5.4",
-        "weight": "5,4 г / наушник"
+        "weight": "5,4 г / наушник",
+        "mode": "Активное шумоподавление"
       },
       "offers": [
         {
@@ -1873,7 +2008,8 @@
           "amount": null,
           "status": "missing",
           "checkedAt": "2026-12-12",
-          "url": "https://www.dns-shop.ru/product/eb4b21e23385d9cb/nausniki-tws-samsung-galaxy-buds-3-pro-seryj-2024/"
+          "url": "https://www.dns-shop.ru/product/eb4b21e23385d9cb/nausniki-tws-samsung-galaxy-buds-3-pro-seryj-2024/",
+          "failedAttempt": "2026-12-15"
         },
         {
           "shop": "Авито",
@@ -1897,13 +2033,14 @@
       "reviewAuthor": "Игорь Бойцов",
       "photoCredit": "Samsung Newsroom",
       "status": "candidate",
-      "tier": null,
+      "tier": "C",
       "productUrl": "https://www.samsung.com/ru/audio-sound/galaxy-buds/galaxy-buds3-pro-silver-sm-r630nzaacis/",
       "guidePrice": {
         "amount": 15000,
         "label": "04.2026 · семейство Buds3 Pro",
         "cell": "B51"
-      }
+      },
+      "tierNote": "SAYO · апрель 2026 · ➖"
     },
     {
       "id": "rme-adi-2-dac-fs-2019",
@@ -1913,11 +2050,12 @@
       "revision": "Обновление 2019 года · чёрный корпус",
       "demo": false,
       "image": "art/rme-adi-2-dac-fs-2019.webp",
-      "tier": null,
-      "tierNote": null,
+      "tier": "A",
+      "tierNote": "SAYO · апрель 2026 · 🌟🌟",
       "params": {
         "inputs": "USB, коаксиальный и оптический S/PDIF",
-        "outputs": "XLR, RCA, 6,35 мм и 3,5 мм"
+        "outputs": "XLR, RCA, 6,35 мм и 3,5 мм",
+        "connection": "USB"
       },
       "offers": [
         {
@@ -1926,7 +2064,8 @@
           "status": "missing",
           "amount": null,
           "checkedAt": null,
-          "url": "https://www.ozon.ru/product/1781131875/"
+          "url": "https://www.ozon.ru/product/1781131875/",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Wildberries",
@@ -1984,7 +2123,12 @@
         "case": "Магниевый сплав",
         "weight": "46 г по данным производителя",
         "connection": "USB, 2,4 ГГц и Bluetooth",
-        "poll": "До 8000 Гц по радио"
+        "poll": "До 8000 Гц по радио",
+        "switch": "Kailh GM 8.0",
+        "encoder": "TTC Gold Dustproof",
+        "shape": "Симметричная",
+        "click": "2,73 мс",
+        "grip": "малая ладонь: когтевой/пальцевый; средняя ладонь: когтевой/пальцевый; большая ладонь: пальцевый"
       },
       "offers": [
         {
@@ -1995,7 +2139,8 @@
           "checkedAt": null,
           "url": "https://www.ozon.ru/product/mysh-attack-shark-r3-cosmic-black-paw3395-web-cnc-besprovodnaya-1613759472/",
           "snapshot": 9141,
-          "snapshotLabel": "ноя. 2026"
+          "snapshotLabel": "ноя. 2026",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Wildberries",
@@ -2005,7 +2150,8 @@
           "checkedAt": null,
           "url": "https://www.wildberries.ru/catalog/572608283/detail.aspx",
           "snapshot": 6658,
-          "snapshotLabel": "найден 13.12.2026 · дата цены неизвестна"
+          "snapshotLabel": "найден 13.12.2026 · дата цены неизвестна",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "DNS",
@@ -2022,9 +2168,9 @@
           "checkedAt": null
         }
       ],
-      "pros": null,
+      "pros": "Существенных плюсов по оценке гида SAYO не отмечено.",
       "cons": "В таблице SAYO есть замечания к контролю качества. Частота поломок не указана.",
-      "defects": null,
+      "defects": "В гиде отмечены проблемы с контролем качества.",
       "warning": "SAYO отмечает проблемы с контролем качества.",
       "editor": false,
       "sources": [
@@ -2033,7 +2179,7 @@
       ],
       "checkedAt": "2026-12-12",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "Attack Shark · R3 Black",
+      "photoCredit": "Attack Shark · R3 Black · фон вырезан",
       "productUrl": "https://attackshark.com/products/attack-shark-r3-magnesium-alloy-wireless-gaming-mouse?variant=48284976513322",
       "photoUrl": "https://cdn.shopify.com/s/files/1/0823/5050/6282/files/R3_6.png?v=1777361721",
       "guidePrice": {
@@ -2050,8 +2196,8 @@
       "revision": "Steel Black · HW-V9-2",
       "demo": false,
       "image": "art/mchose-v9-pro-steel-black.webp",
-      "tier": null,
-      "tierNote": null,
+      "tier": "D",
+      "tierNote": "SAYO · апрель 2026 · 🤡🤡🤡",
       "params": {
         "driver": "53 мм, биодиафрагма",
         "connection": "USB-C, 2,4 ГГц и Bluetooth 5.3",
@@ -2067,7 +2213,8 @@
           "checkedAt": null,
           "url": "https://www.ozon.ru/product/naushniki-igrovye-besprovodnye-mchose-v9-pro-c-mikrofonom-chernaya-stal-3385656853/",
           "snapshot": 4490,
-          "snapshotLabel": "ноя. 2026"
+          "snapshotLabel": "ноя. 2026",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Wildberries",
@@ -2091,7 +2238,7 @@
           "checkedAt": null
         }
       ],
-      "pros": null,
+      "pros": "Существенных плюсов по оценке гида SAYO не отмечено.",
       "cons": "Автор аудиолиста SAYO отрицательно оценил звучание этой модели.",
       "defects": null,
       "warning": "Автор аудиолиста SAYO не рекомендует модель из-за звучания.",
@@ -2102,7 +2249,7 @@
       ],
       "checkedAt": "2026-12-13",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "MCHOSE · V9 Pro Steel Black",
+      "photoCredit": "MCHOSE · V9 Pro Steel Black · фон вырезан",
       "productUrl": "https://www.mchose.store/products/mchose-v9-series-wireless-gaming-headset?variant=49495156752679",
       "photoUrl": "https://cdn.shopify.com/s/files/1/0846/5727/5175/files/mchose-official-headphones-v9-pro-steel-black-mchose-v9-series-wireless-gaming-headset-1166639654.jpg",
       "guidePrice": {
@@ -2119,12 +2266,13 @@
       "revision": "Версия 350 Ом · чёрная",
       "demo": false,
       "image": "art/fiio-ft3-350.webp",
-      "tier": null,
-      "tierNote": null,
+      "tier": "A",
+      "tierNote": "SAYO · апрель 2026 · 🌟🌟",
       "params": {
         "case": "Открытая конструкция",
         "impedance": "350 Ом",
-        "connection": "Проводное"
+        "connection": "Проводное",
+        "driver": "Динамический, 60 мм"
       },
       "offers": [
         {
@@ -2133,7 +2281,8 @@
           "status": "missing",
           "amount": null,
           "checkedAt": null,
-          "url": "https://www.ozon.ru/product/2540908478/"
+          "url": "https://www.ozon.ru/product/2540908478/",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Wildberries",
@@ -2158,7 +2307,7 @@
         }
       ],
       "pros": "Автор гида рекомендует именно версию на 350 Ом.",
-      "cons": null,
+      "cons": "Из-за 350 Ом нужен мощный усилитель.",
       "defects": null,
       "warning": null,
       "editor": false,
@@ -2186,12 +2335,14 @@
       "revision": "Версия Stealth Magnets",
       "demo": false,
       "image": "art/hifiman-he400se-stealth.webp",
-      "tier": null,
-      "tierNote": null,
+      "tier": "A",
+      "tierNote": "SAYO · апрель 2026 · 🌟🌟",
       "params": {
         "case": "Открытая конструкция",
         "driver": "Планарный",
-        "connection": "Проводное"
+        "connection": "Проводное",
+        "impedance": "25 Ом",
+        "weight": "390 г"
       },
       "offers": [
         {
@@ -2202,7 +2353,8 @@
           "checkedAt": null,
           "url": "https://www.ozon.ru/product/hifiman-he-400se-v2-stealth-magnet-naushniki-provodnye-3337795576/",
           "snapshot": 11795,
-          "snapshotLabel": "09.12.2026"
+          "snapshotLabel": "09.12.2026",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Wildberries",
@@ -2255,12 +2407,14 @@
       "revision": "Открытые полноразмерные наушники",
       "demo": false,
       "image": "art/sennheiser-hd600.webp",
-      "tier": null,
-      "tierNote": null,
+      "tier": "SS",
+      "tierNote": "SAYO · апрель 2026 · 🌟👑🌟",
       "params": {
         "case": "Открытая конструкция",
         "connection": "Проводное",
-        "impedance": "300 Ом"
+        "impedance": "300 Ом",
+        "driver": "Динамический, 38 мм",
+        "weight": "260 г"
       },
       "offers": [
         {
@@ -2271,7 +2425,8 @@
           "checkedAt": null,
           "url": "https://www.ozon.ru/product/sennheiser-naushniki-provodnye-sennheiser-hd-600-3-5-mm-6-3-mm-chernyy-chernyy-matovyy-2083748295/",
           "snapshot": 23946,
-          "snapshotLabel": "ноя. 2026"
+          "snapshotLabel": "ноя. 2026",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Wildberries",
@@ -2293,6 +2448,14 @@
           "status": "missing",
           "amount": null,
           "checkedAt": null
+        },
+        {
+          "shop": "Dr.Head",
+          "condition": "new",
+          "status": "available",
+          "amount": 29990.0,
+          "checkedAt": "2026-12-14",
+          "url": "https://doctorhead.ru/product/sennheiser_hd_600/"
         }
       ],
       "pros": "Автор гида положительно оценивает заводскую настройку.",
@@ -2306,7 +2469,7 @@
       ],
       "checkedAt": "2026-12-13",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "Sennheiser · HD 600",
+      "photoCredit": "Sennheiser · HD 600 · фон вырезан",
       "productUrl": "https://global.sennheiser-hearing.com/products/hd-600",
       "photoUrl": "https://global.sennheiser-hearing.com/products/hd-600",
       "guidePick": null,
@@ -2319,9 +2482,9 @@
         {
           "shop": "Dr.Head",
           "condition": "new",
-          "status": "missing",
-          "amount": null,
-          "checkedAt": null,
+          "status": "available",
+          "amount": 29990.0,
+          "checkedAt": "2026-12-14",
           "url": "https://doctorhead.ru/product/sennheiser_hd_600/",
           "snapshot": 29990,
           "snapshotLabel": "13.12.2026"
@@ -2340,7 +2503,12 @@
       "tierNote": "SAYO · май 2026",
       "params": {
         "sensor": "PixArt PAW3950",
-        "connection": "Беспроводное"
+        "connection": "Беспроводное",
+        "weight": "49г",
+        "switch": "Omron Optical",
+        "encoder": "F Switch",
+        "shape": "Симметричная",
+        "grip": "малая ладонь: когтевой/пальцевый; средняя ладонь: когтевой/пальцевый; большая ладонь: пальцевый"
       },
       "offers": [
         {
@@ -2351,7 +2519,8 @@
           "checkedAt": null,
           "url": "https://www.ozon.ru/product/igrovaya-mysh-besprovodnaya-mysh-attack-shark-x3-max-cherno-seryy-1762218339/",
           "snapshot": 2645,
-          "snapshotLabel": "ноя. 2026"
+          "snapshotLabel": "ноя. 2026",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Wildberries",
@@ -2375,9 +2544,9 @@
           "checkedAt": null
         }
       ],
-      "pros": null,
-      "cons": null,
-      "defects": null,
+      "pros": "Свежая начинка по оценке гида.",
+      "cons": "Существенных минусов по оценке гида SAYO не отмечено.",
+      "defects": "В гиде отмечены проблемы с контролем качества.",
       "warning": "В майской подборке SAYO отмечен нестабильный контроль качества.",
       "editor": false,
       "sources": [
@@ -2386,7 +2555,7 @@
       ],
       "checkedAt": "2026-12-13",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "Attack Shark · X3 MAX Black",
+      "photoCredit": "Attack Shark · X3 MAX Black · фон вырезан",
       "productUrl": "https://attackshark.com/products/attack-shark-x3max?variant=49089145307434",
       "photoUrl": "https://attackshark.com/products/attack-shark-x3max?variant=49089145307434",
       "guidePick": null,
@@ -2408,7 +2577,13 @@
       "tierNote": "SAYO · май 2026",
       "params": {
         "weight": "60 г",
-        "connection": "LIGHTSPEED / USB"
+        "connection": "LIGHTSPEED / USB",
+        "sensor": "HERO 2",
+        "switch": "LIGHTFORCE Hybrid",
+        "encoder": "TTC Silver Dustproof",
+        "shape": "Симметричная",
+        "click": "0,78 мс",
+        "grip": "малая ладонь: ладонный; средняя ладонь: когтевой/ладонный; большая ладонь: когтевой/ладонный"
       },
       "offers": [
         {
@@ -2419,7 +2594,8 @@
           "checkedAt": null,
           "url": "https://www.ozon.ru/product/mysh-besprovodnaya-logitech-g-pro-h-superlight-2-wireless-gaming-black-retail-910-006630-chernyy-3799288472/",
           "snapshot": 11997,
-          "snapshotLabel": "ноя. 2026"
+          "snapshotLabel": "ноя. 2026",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Wildberries",
@@ -2443,8 +2619,8 @@
           "checkedAt": null
         }
       ],
-      "pros": null,
-      "cons": null,
+      "pros": "Отличная форма, подходит почти каждому, кто её пробовал.",
+      "cons": "Существенных минусов по оценке гида SAYO не отмечено.",
       "defects": null,
       "warning": "SAYO счёл цену высокой в майском выпуске гида.",
       "editor": false,
@@ -2454,7 +2630,7 @@
       ],
       "checkedAt": "2026-12-13",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "Сообщество iFixit",
+      "photoCredit": "Сообщество iFixit · фон вырезан",
       "productUrl": "https://www.logitechg.com/en-eu/shop/p/pro-x2-superlight-wireless-mouse.910-006630",
       "photoUrl": "https://www.ifixit.com/Device/Logitech_G_Pro_X_Superlight_2",
       "guidePick": null,
@@ -2481,7 +2657,8 @@
       "tierNote": "SAYO · июль 2026",
       "params": {
         "format": "65%",
-        "switch": "Gateron Magnetic Jade Pro"
+        "switch": "Gateron Magnetic Jade Pro",
+        "mode": "Магнитные переключатели"
       },
       "offers": [
         {
@@ -2492,7 +2669,8 @@
           "checkedAt": null,
           "url": "https://www.ozon.ru/product/nuphy-igrovaya-klaviatura-provodnaya-bh65-magnetic-jade-pro-gateron-magnetic-jade-pro-linear-6075960930/",
           "snapshot": 6195,
-          "snapshotLabel": "дек. 2026"
+          "snapshotLabel": "дек. 2026",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Wildberries",
@@ -2516,8 +2694,8 @@
           "checkedAt": null
         }
       ],
-      "pros": null,
-      "cons": null,
+      "pros": "Существенных плюсов по оценке гида SAYO не отмечено.",
+      "cons": "Посредственная сборка, плохие стабилизаторы; уступает более дешёвым конкурентам.",
       "defects": null,
       "warning": "В июльской подборке SAYO отмечены недостатки стабилизаторов.",
       "editor": false,
@@ -2545,12 +2723,13 @@
       "revision": "Чёрная · ANSI · Ice Blade · 11070527",
       "demo": false,
       "image": "art/atk-rs7-air-black.webp",
-      "tier": null,
-      "tierNote": null,
+      "tier": "B-",
+      "tierNote": "SAYO · июль 2026",
       "params": {
         "format": "75%",
         "switch": "ATK Ice Blade",
-        "layout": "ANSI"
+        "layout": "ANSI",
+        "mode": "Магнитные переключатели"
       },
       "offers": [
         {
@@ -2582,8 +2761,8 @@
           "checkedAt": null
         }
       ],
-      "pros": null,
-      "cons": null,
+      "pros": "Приемлемый борд за свою цену.",
+      "cons": "Проблемы с QC у ATK и нулевая поддержка бренда.",
       "defects": null,
       "warning": null,
       "editor": false,
@@ -2593,7 +2772,7 @@
       ],
       "checkedAt": "2026-12-13",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "ATK · RS7 Air Black",
+      "photoCredit": "ATK · RS7 Air Black · фон вырезан",
       "productUrl": "https://www.atk.store/products/atk-rs7-air-esports-hall-effect-keyboard?variant=47348992770266",
       "photoUrl": "https://www.atk.store/products/atk-rs7-air-esports-hall-effect-keyboard?variant=47348992770266",
       "guidePick": null,
@@ -2615,7 +2794,8 @@
       "tierNote": "SAYO · июль 2026",
       "params": {
         "format": "75%",
-        "switch": "Kailh Magnetic God"
+        "switch": "Kailh Magnetic God",
+        "mode": "Магнитные переключатели"
       },
       "offers": [
         {
@@ -2626,7 +2806,8 @@
           "checkedAt": null,
           "url": "https://www.ozon.ru/product/mchose-igrovaya-klaviatura-provodnaya-jet75-kailh-magnetic-god-switch-russkaya-raskladka-chernyy-4981541657/",
           "snapshot": 6303,
-          "snapshotLabel": "дек. 2026"
+          "snapshotLabel": "дек. 2026",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Wildberries",
@@ -2650,8 +2831,8 @@
           "checkedAt": null
         }
       ],
-      "pros": null,
-      "cons": null,
+      "pros": "Существенных плюсов по оценке гида SAYO не отмечено.",
+      "cons": "Плохой контроль качества и «кирпичный» софт.",
       "defects": null,
       "warning": "В июльском гиде SAYO отмечены проблемы со сборкой и ПО.",
       "editor": false,
@@ -2661,7 +2842,7 @@
       ],
       "checkedAt": "2026-12-13",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "MCHOSE · Jet 75 Black, Kailh Magnetic God",
+      "photoCredit": "MCHOSE · Jet 75 Black, Kailh Magnetic God · фон вырезан",
       "productUrl": "https://www.mchose.store/products/mchose-jet-75-hall-effect-magnetic-switch-gaming-keyboard?variant=50920726855975",
       "photoUrl": "https://www.mchose.store/products/mchose-jet-75-hall-effect-magnetic-switch-gaming-keyboard?variant=50920726855975",
       "guidePick": null,
@@ -2679,11 +2860,12 @@
       "revision": "Black · портативный USB-ЦАП",
       "demo": false,
       "image": "art/fiio-ka13-black.webp",
-      "tier": null,
-      "tierNote": null,
+      "tier": "A",
+      "tierNote": "SAYO · апрель 2026 · 🌟🌟",
       "params": {
         "inputs": "USB-C",
-        "outputs": "3,5 мм и 4,4 мм"
+        "outputs": "3,5 мм и 4,4 мм",
+        "connection": "USB-C"
       },
       "offers": [
         {
@@ -2694,7 +2876,8 @@
           "checkedAt": null,
           "url": "https://www.ozon.ru/product/portativnyy-usilitel-tsap-dlya-naushnikov-fiio-ka13-black-audio-usilitel-tsap-dlya-naushnikov-1313292240/",
           "snapshot": 9417,
-          "snapshotLabel": "10.12.2026"
+          "snapshotLabel": "10.12.2026",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Wildberries",
@@ -2716,10 +2899,18 @@
           "status": "missing",
           "amount": null,
           "checkedAt": null
+        },
+        {
+          "shop": "Dr.Head",
+          "condition": "new",
+          "status": "available",
+          "amount": 8090.0,
+          "checkedAt": "2026-12-15",
+          "url": "https://doctorhead.ru/product/fiio_ka13_black/"
         }
       ],
-      "pros": null,
-      "cons": null,
+      "pros": "Хорошая начинка, поддержка софта FiiO и встроенный эквалайзер.",
+      "cons": "Существенных минусов по оценке гида SAYO не отмечено.",
       "defects": null,
       "warning": null,
       "editor": false,
@@ -2729,7 +2920,7 @@
       ],
       "checkedAt": "2026-12-13",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "FiiO · KA13",
+      "photoCredit": "FiiO · KA13 · фон вырезан",
       "productUrl": "https://www.fiio.com/ka13",
       "photoUrl": "https://www.fiio.com/ka13",
       "guidePick": "SAYO · апрель 2026",
@@ -2742,9 +2933,9 @@
         {
           "shop": "Dr.Head",
           "condition": "new",
-          "status": "missing",
-          "amount": null,
-          "checkedAt": null,
+          "status": "available",
+          "amount": 8090.0,
+          "checkedAt": "2026-12-15",
           "url": "https://doctorhead.ru/product/fiio_ka13_black/",
           "snapshot": 8090,
           "snapshotLabel": "13.12.2026"
@@ -2759,11 +2950,12 @@
       "revision": "Black Red · беспроводная гарнитура · MC-S9-5",
       "demo": false,
       "image": "art/mchose-s9pro-black-red.webp",
-      "tier": null,
-      "tierNote": null,
+      "tier": "D",
+      "tierNote": "SAYO · апрель 2026 · ❌",
       "params": {
         "driver": "50 мм",
-        "connection": "Беспроводное и проводное"
+        "connection": "Беспроводное и проводное",
+        "mode": "Беспроводная игровая гарнитура"
       },
       "offers": [
         {
@@ -2774,7 +2966,8 @@
           "checkedAt": null,
           "url": "https://www.ozon.ru/product/mchose-naushniki-s-mikrofonom-mchose-s9-pro-bluetooth-radiokanal-3-5-mm-usb-type-c-chernyy-krasnyy-2107947686/",
           "snapshot": 3231,
-          "snapshotLabel": "ноя. 2026"
+          "snapshotLabel": "ноя. 2026",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Wildberries",
@@ -2798,8 +2991,8 @@
           "checkedAt": null
         }
       ],
-      "pros": null,
-      "cons": null,
+      "pros": "Существенных плюсов по оценке гида SAYO не отмечено.",
+      "cons": "Плохой звук и баланс каналов; в гиде не рекомендуют.",
       "defects": null,
       "warning": "В апрельском гиде SAYO отмечены замечания к звуку и балансу каналов.",
       "editor": false,
@@ -2809,7 +3002,7 @@
       ],
       "checkedAt": "2026-12-13",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "MCHOSE · S9 Pro Black Red",
+      "photoCredit": "MCHOSE · S9 Pro Black Red · фон вырезан",
       "productUrl": "https://www.mchose.store/products/mchose-s9-pro-wireless-gaming-headset?variant=49161833054503",
       "photoUrl": "https://www.mchose.store/products/mchose-s9-pro-wireless-gaming-headset?variant=49161833054503",
       "guidePick": null,
@@ -2827,11 +3020,13 @@
       "revision": "Аналоговая версия с разъёмом 3,5 мм",
       "demo": false,
       "image": "art/moondrop-chu2-35.webp",
-      "tier": null,
-      "tierNote": null,
+      "tier": "D",
+      "tierNote": "SAYO · апрель 2026 · ❌",
       "params": {
         "connection": "Проводное",
-        "socket": "3,5 мм"
+        "socket": "3,5 мм",
+        "driver": "Динамический, 10 мм",
+        "impedance": "18 Ом"
       },
       "offers": [
         {
@@ -2842,7 +3037,8 @@
           "checkedAt": null,
           "url": "https://www.ozon.ru/product/naushniki-provodnye-moondrop-chu-2-vnutrikanalnye-bez-mikrofona-3-5-mm-1849317726/",
           "snapshot": 3094,
-          "snapshotLabel": "13.12.2026"
+          "snapshotLabel": "13.12.2026",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Wildberries",
@@ -2864,10 +3060,18 @@
           "status": "missing",
           "amount": null,
           "checkedAt": null
+        },
+        {
+          "shop": "Dr.Head",
+          "condition": "new",
+          "status": "available",
+          "amount": 2190.0,
+          "checkedAt": "2026-12-15",
+          "url": "https://doctorhead.ru/product/moondrop_chu_2_black/"
         }
       ],
-      "pros": null,
-      "cons": null,
+      "pros": "Неплохой звук по оценке гида.",
+      "cons": "Пик на высоких, нарекания к контролю качества и ржавеющая сетка.",
       "defects": null,
       "warning": "В апрельской подборке SAYO отмечены замечания к фильтрам и контролю качества.",
       "editor": false,
@@ -2877,7 +3081,7 @@
       ],
       "checkedAt": "2026-12-13",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "Сообщество iFixit",
+      "photoCredit": "Сообщество iFixit · фон вырезан",
       "productUrl": "https://moondroplab.com/en/products/chu-ii",
       "photoUrl": "https://www.ifixit.com/Device/Moondrop_Chu_II",
       "guidePick": null,
@@ -2895,9 +3099,9 @@
         {
           "shop": "Dr.Head",
           "condition": "new",
-          "status": "missing",
-          "amount": null,
-          "checkedAt": null,
+          "status": "available",
+          "amount": 2190.0,
+          "checkedAt": "2026-12-15",
           "url": "https://doctorhead.ru/product/moondrop_chu_2_black/",
           "snapshot": 2190,
           "snapshotLabel": "13.12.2026"
@@ -2912,11 +3116,14 @@
       "revision": "SHP9500/00 · чёрные",
       "demo": false,
       "image": "art/philips-shp9500.webp",
-      "tier": null,
-      "tierNote": null,
+      "tier": "SS",
+      "tierNote": "SAYO · апрель 2026 · 👑👑👑",
       "params": {
         "case": "Открытая конструкция",
-        "connection": "Проводное"
+        "connection": "Проводное",
+        "driver": "Динамический, 50 мм",
+        "impedance": "32 Ом",
+        "weight": "320 г"
       },
       "offers": [
         {
@@ -2948,8 +3155,8 @@
           "checkedAt": null
         }
       ],
-      "pros": null,
-      "cons": null,
+      "pros": "Очень удобные, хорошо поддаются эквализации.",
+      "cons": "Очень мало баса без коррекции.",
       "defects": null,
       "warning": null,
       "editor": false,
@@ -2959,7 +3166,7 @@
       ],
       "checkedAt": "2026-12-13",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "Philips · SHP9500 (фрагмент официального изображения)",
+      "photoCredit": "Philips · SHP9500 (фрагмент официального изображения) · фон вырезан",
       "productUrl": "https://www.usa.philips.com/c-p/SHP9500_00/fidelity-headphones",
       "photoUrl": "https://www.usa.philips.com/c-p/SHP9500_00/fidelity-headphones",
       "guidePick": "SAYO · апрель 2026",
@@ -2977,11 +3184,14 @@
       "revision": "Открытые полноразмерные наушники · чёрные",
       "demo": false,
       "image": "art/sennheiser-hd560s.webp",
-      "tier": null,
-      "tierNote": null,
+      "tier": "S",
+      "tierNote": "SAYO · апрель 2026 · 🌟🌟🌟",
       "params": {
         "case": "Открытая конструкция",
-        "connection": "Проводное"
+        "connection": "Проводное",
+        "driver": "Динамический, 38 мм",
+        "impedance": "120 Ом",
+        "weight": "240 г"
       },
       "offers": [
         {
@@ -2992,7 +3202,8 @@
           "checkedAt": null,
           "url": "https://www.ozon.ru/product/sennheiser-naushniki-provodnye-sennheiser-hd-560s-3-5-mm-6-3-mm-chernyy-cherno-seryy-1967272179/",
           "snapshot": 12559,
-          "snapshotLabel": "12.12.2026"
+          "snapshotLabel": "12.12.2026",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Wildberries",
@@ -3016,8 +3227,8 @@
           "checkedAt": null
         }
       ],
-      "pros": null,
-      "cons": null,
+      "pros": "Удобные, хорошо звучат и отлично поддаются эквализации.",
+      "cons": "В стоке не хватает баса.",
       "defects": null,
       "warning": null,
       "editor": false,
@@ -3027,7 +3238,7 @@
       ],
       "checkedAt": "2026-12-13",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "Sennheiser · HD 560S",
+      "photoCredit": "Sennheiser · HD 560S · фон вырезан",
       "productUrl": "https://us.sennheiser-hearing.com/products/hd-560s",
       "photoUrl": "https://us.sennheiser-hearing.com/products/hd-560s",
       "guidePick": "SAYO · апрель 2026",
@@ -3045,11 +3256,14 @@
       "revision": "Стандартная чёрная версия",
       "demo": false,
       "image": "art/sennheiser-hd800s.webp",
-      "tier": null,
-      "tierNote": null,
+      "tier": "B",
+      "tierNote": "SAYO · апрель 2026 · 🌟",
       "params": {
         "case": "Открытая конструкция",
-        "connection": "Проводное"
+        "connection": "Проводное",
+        "driver": "Динамический, 56 мм",
+        "impedance": "300 Ом",
+        "weight": "330 г"
       },
       "offers": [
         {
@@ -3079,10 +3293,18 @@
           "status": "missing",
           "amount": null,
           "checkedAt": null
+        },
+        {
+          "shop": "Dr.Head",
+          "condition": "new",
+          "status": "available",
+          "amount": 179990.0,
+          "checkedAt": "2026-12-15",
+          "url": "https://doctorhead.ru/product/sennheiser_hd800s/"
         }
       ],
-      "pros": null,
-      "cons": null,
+      "pros": "Очень удобные, качественные материалы, отличный звук после коррекции.",
+      "cons": "Цена по оценке гида завышена.",
       "defects": null,
       "warning": null,
       "editor": false,
@@ -3092,7 +3314,7 @@
       ],
       "checkedAt": "2026-12-13",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "Сообщество iFixit",
+      "photoCredit": "Сообщество iFixit · фон вырезан",
       "productUrl": "https://global.sennheiser-hearing.com/products/hd-800-s",
       "photoUrl": "https://www.ifixit.com/Device/Sennheiser_HD800_S",
       "guidePick": "SAYO · апрель 2026",
@@ -3110,9 +3332,9 @@
         {
           "shop": "Dr.Head",
           "condition": "new",
-          "status": "missing",
-          "amount": null,
-          "checkedAt": null,
+          "status": "available",
+          "amount": 179990.0,
+          "checkedAt": "2026-12-15",
           "url": "https://doctorhead.ru/product/sennheiser_hd800s/",
           "snapshot": 179990,
           "snapshotLabel": "13.12.2026"
@@ -3127,14 +3349,17 @@
       "revision": "Special Edition · MS0004-001 · 5056276033803",
       "demo": false,
       "image": "art/lamzu-thorn-4k-fnatic.webp",
-      "tier": null,
-      "tierNote": null,
+      "tier": "A",
+      "tierNote": "SAYO · май 2026 · оценка базовой Thorn",
       "params": {
         "sensor": "PixArt PAW3395",
         "weight": "52 г",
         "shape": "Эргономичная",
         "connection": "Беспроводное",
-        "poll": "До 4 000 Гц"
+        "poll": "До 4 000 Гц",
+        "switch": "RAESHA Optical",
+        "encoder": "TTC Gold Dustproof",
+        "grip": "малая ладонь: ладонный; средняя ладонь: ладонный; большая ладонь: когтевой/ладонный"
       },
       "offers": [
         {
@@ -3167,7 +3392,7 @@
         }
       ],
       "pros": "В комплекте есть приёмник 4K.",
-      "cons": null,
+      "cons": "Существенных минусов по оценке гида SAYO не отмечено.",
       "defects": null,
       "warning": null,
       "editor": false,
@@ -3197,8 +3422,8 @@
       "revision": "Белые · стандартная версия",
       "demo": false,
       "image": "art/tanchjim-rita-white.webp",
-      "tier": null,
-      "tierNote": null,
+      "tier": "B",
+      "tierNote": "SAYO · апрель 2026 · 🌟",
       "params": {
         "driver": "Динамический, 40 мм",
         "connection": "Bluetooth 6.0",
@@ -3215,7 +3440,8 @@
           "checkedAt": null,
           "url": "https://www.ozon.ru/product/tanchjim-naushniki-s-mikrofonom-rita-bluetooth-3-5-mm-usb-type-c-belyy-3418908940/",
           "snapshot": 5434,
-          "snapshotLabel": "ноя. 2026"
+          "snapshotLabel": "ноя. 2026",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Wildberries",
@@ -3240,7 +3466,7 @@
         }
       ],
       "pros": "Параметрический эквалайзер позволяет настроить звучание под себя.",
-      "cons": null,
+      "cons": "Для максимума нужен эквалайзер по оценке гида.",
       "defects": null,
       "warning": null,
       "editor": false,
@@ -3308,7 +3534,7 @@
         }
       ],
       "pros": "В гиде SAYO отмечено соотношение оснащения и цены готовой сборки.",
-      "cons": null,
+      "cons": "Существенных минусов по оценке гида SAYO не отмечено.",
       "defects": null,
       "warning": null,
       "editor": false,
@@ -3345,7 +3571,9 @@
         "shape": "Симметричная",
         "grip": "Коготь",
         "poll": "До 8 000 Гц",
-        "connection": "Беспроводное"
+        "connection": "Беспроводное",
+        "switch": "Omron Optical",
+        "encoder": "F-Switch E10"
       },
       "offers": [
         {
@@ -3356,7 +3584,8 @@
           "checkedAt": null,
           "url": "https://www.ozon.ru/product/vxe-igrovaya-mysh-mad-r-major-dvuhrezhimnyy-8k-u00g-chernyy-2060292930/",
           "snapshot": 5513,
-          "snapshotLabel": "ноя. 2026"
+          "snapshotLabel": "ноя. 2026",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Wildberries",
@@ -3381,7 +3610,7 @@
         }
       ],
       "pros": "Редакторы SAYO выделили малую массу и форму для когтевого хвата.",
-      "cons": null,
+      "cons": "Существенных минусов по оценке гида SAYO не отмечено.",
       "defects": "В гиде SAYO есть замечание к контролю качества. Частота дефектов не указана.",
       "warning": null,
       "editor": false,
@@ -3392,7 +3621,7 @@
       ],
       "checkedAt": "2026-12-14",
       "reviewAuthor": "SAYO RU Community · EloShapes",
-      "photoCredit": "ATK · VXE MAD R Major Black",
+      "photoCredit": "ATK · VXE MAD R Major Black · фон вырезан",
       "productUrl": "https://www.atk.store/en-de/products/vxe-mad-r-series-wireless-mouse?variant=45944994824410",
       "photoUrl": "https://www.atk.store/en-de/products/vxe-mad-r-series-wireless-mouse?variant=45944994824410",
       "guidePick": null,
@@ -3411,12 +3640,15 @@
       "revision": "Чёрные · стандартная комплектация PRO без Plus",
       "demo": false,
       "image": "art/sennheiser-hd490-pro.webp",
-      "tier": null,
-      "tierNote": null,
+      "tier": "SS",
+      "tierNote": "SAYO · апрель 2026 · 👑👑👑",
       "params": {
         "connection": "Проводное",
         "case": "Открытая конструкция",
-        "tips": "Две пары для сведения и продакшена"
+        "tips": "Две пары для сведения и продакшена",
+        "driver": "Динамический, 38 мм",
+        "impedance": "130 Ом",
+        "weight": "260 г"
       },
       "offers": [
         {
@@ -3427,7 +3659,8 @@
           "checkedAt": null,
           "url": "https://www.ozon.ru/product/naushniki-sennheiser-hd-490-pro-1770678092/",
           "snapshot": 51692,
-          "snapshotLabel": "конец ноя. 2026"
+          "snapshotLabel": "конец ноя. 2026",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Wildberries",
@@ -3449,10 +3682,18 @@
           "status": "missing",
           "amount": null,
           "checkedAt": null
+        },
+        {
+          "shop": "Dr.Head",
+          "condition": "new",
+          "status": "available",
+          "amount": 43890.0,
+          "checkedAt": "2026-12-14",
+          "url": "https://doctorhead.ru/product/sennheiser_hd_490_pro_black/"
         }
       ],
       "pros": "В комплекте два вида амбушюров с разным влиянием на звучание.",
-      "cons": null,
+      "cons": "Высокая цена; для максимума гид советует эквалайзер.",
       "defects": null,
       "warning": null,
       "editor": false,
@@ -3462,7 +3703,7 @@
       ],
       "checkedAt": "2026-12-14",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "Sennheiser · HD 490 PRO Product Shot",
+      "photoCredit": "Sennheiser · HD 490 PRO Product Shot · фон вырезан",
       "productUrl": "https://newsroom.sennheiser.com/built-to-handle-the-complexities-of-todays-music-production-l5auxs",
       "photoUrl": "https://newsroom.sennheiser.com/built-to-handle-the-complexities-of-todays-music-production-l5auxs",
       "guidePick": null,
@@ -3476,12 +3717,13 @@
         {
           "shop": "Dr.Head",
           "condition": "new",
-          "status": "missing",
-          "amount": null,
-          "checkedAt": null,
+          "status": "available",
+          "amount": 43890.0,
+          "checkedAt": "2026-12-14",
           "url": "https://doctorhead.ru/product/sennheiser_hd_490_pro_black/",
           "snapshot": 43890,
-          "snapshotLabel": "14.12.2026"
+          "snapshotLabel": "14.12.2026",
+          "failedAttempt": "2026-12-15"
         }
       ]
     },
@@ -3500,7 +3742,9 @@
         "weight": "54 г",
         "shape": "Симметричная",
         "connection": "Беспроводное",
-        "switch": "Omron D2FC-F-K (60M)"
+        "switch": "Omron D2FC-F-K (60M)",
+        "encoder": "TTC Gold Dustproof",
+        "grip": "малая ладонь: когтевой/пальцевый; средняя ладонь: когтевой/пальцевый; большая ладонь: пальцевый"
       },
       "offers": [
         {
@@ -3532,8 +3776,8 @@
           "checkedAt": null
         }
       ],
-      "pros": null,
-      "cons": null,
+      "pros": "Один из ранних клонов формы Superlight 2c от MCHOSE.",
+      "cons": "Существенных минусов по оценке гида SAYO не отмечено.",
       "defects": null,
       "warning": null,
       "editor": false,
@@ -3544,7 +3788,7 @@
       ],
       "checkedAt": "2026-12-14",
       "reviewAuthor": "SAYO RU Community · EloShapes",
-      "photoCredit": "Kaspi.kz · карточка MCHOSE A5 V2 Ultra",
+      "photoCredit": "Kaspi.kz · карточка MCHOSE A5 V2 Ultra · фон вырезан",
       "productUrl": "https://support.mchose.store/hc/en-us/articles/49393904517012-How-Do-I-Update-the-Firmware-for-A5-V2-Ultra",
       "photoUrl": "https://kaspi.kz/shop/p/mchose-a5-v2-ultra-krasnyi-152235625/",
       "guidePick": null,
@@ -3641,14 +3885,18 @@
       "revision": "Special Edition · MS0005-001 · 5056276034473 · версия без X",
       "demo": false,
       "image": "art/lamzu-maya-8k-fnatic.webp",
-      "tier": null,
-      "tierNote": null,
+      "tier": "S",
+      "tierNote": "SAYO · май 2026 · оценка базовой Maya",
       "params": {
         "sensor": "PixArt PAW3950",
         "weight": "45 г",
         "shape": "Симметричная",
         "connection": "USB-C и беспроводное",
-        "poll": "До 8 000 Гц"
+        "poll": "До 8 000 Гц",
+        "switch": "Huano Blue Shell Pink Dot",
+        "encoder": "TTC Silver Dustproof",
+        "click": "0,83 мс",
+        "grip": "малая ладонь: когтевой/пальцевый; средняя ладонь: когтевой/пальцевый; большая ладонь: пальцевый"
       },
       "offers": [
         {
@@ -3680,8 +3928,8 @@
           "checkedAt": null
         }
       ],
-      "pros": null,
-      "cons": null,
+      "pros": "Форма Maya и версия Fnatic; оценка гида — для базовой модели.",
+      "cons": "Существенных минусов по оценке гида SAYO не отмечено.",
       "defects": null,
       "warning": null,
       "editor": false,
@@ -3692,7 +3940,7 @@
       ],
       "checkedAt": "2026-12-14",
       "reviewAuthor": "SAYO RU Community · EloShapes",
-      "photoCredit": "Fnatic Gear / ASK",
+      "photoCredit": "Fnatic Gear / ASK · фон вырезан",
       "productUrl": "https://fnatic.com/products/maya-lamzu-x-fnatic-gaming-mouse",
       "photoUrl": "https://fnatic.com/products/maya-lamzu-x-fnatic-gaming-mouse",
       "guidePick": null,
@@ -3711,8 +3959,8 @@
       "revision": "Black · A59YZAA",
       "demo": false,
       "image": "art/hyperx-cloud-iii-s-wireless-black.webp",
-      "tier": null,
-      "tierNote": null,
+      "tier": "SS",
+      "tierNote": "SAYO · апрель 2026 · 👑👑👑",
       "params": {
         "connection": "Радиоканал 2,4 ГГц и Bluetooth",
         "driver": "53 мм",
@@ -3749,7 +3997,7 @@
         }
       ],
       "pros": "В гиде SAYO отмечены удобная посадка и автономность.",
-      "cons": null,
+      "cons": "Существенных минусов по оценке гида SAYO не отмечено.",
       "defects": null,
       "warning": null,
       "editor": false,
@@ -3759,7 +4007,7 @@
       ],
       "checkedAt": "2026-12-14",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "HyperX · Cloud III S Wireless Black",
+      "photoCredit": "HyperX · Cloud III S Wireless Black · фон вырезан",
       "productUrl": "https://hyperx.com/products/hyperx-cloud-iii-s-wireless-gaming-headset?variant=46760503967901",
       "photoUrl": "https://hyperx.com/products/hyperx-cloud-iii-s-wireless-gaming-headset?variant=46760503967901",
       "guidePick": null,
@@ -3785,7 +4033,11 @@
         "shape": "Симметричная",
         "grip": "Коготь",
         "connection": "Беспроводное",
-        "poll": "До 4 000 Гц"
+        "poll": "До 4 000 Гц",
+        "weight": "46г",
+        "switch": "Huano Blue Shell Pink Dot",
+        "encoder": "TTC Gold Dustproof",
+        "click": "3,27 мс"
       },
       "offers": [
         {
@@ -3796,7 +4048,8 @@
           "checkedAt": null,
           "url": "https://www.ozon.ru/product/zaopin-z1-pro-4k-chernyy-mysh-igrovaya-besprovodnaya-1917303375/",
           "snapshot": 5124,
-          "snapshotLabel": "ноя. 2026"
+          "snapshotLabel": "ноя. 2026",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Wildberries",
@@ -3821,7 +4074,7 @@
         }
       ],
       "pros": "Компактный корпус длиной 109,5 мм по данным EloShapes.",
-      "cons": null,
+      "cons": "Существенных минусов по оценке гида SAYO не отмечено.",
       "defects": null,
       "warning": null,
       "editor": false,
@@ -3832,7 +4085,7 @@
       ],
       "checkedAt": "2026-12-14",
       "reviewAuthor": "SAYO RU Community · EloShapes",
-      "photoCredit": "EloShapes · Zaopin Z1 Pro",
+      "photoCredit": "EloShapes · Zaopin Z1 Pro · фон вырезан",
       "productUrl": "https://www.zaopinworld.com/article_78069.html",
       "photoUrl": "https://www.eloshapes.com/mouse/compare?p=zaopin-z1-pro",
       "guidePick": null,
@@ -3918,11 +4171,12 @@
       "revision": "CN · чёрные · базовая версия",
       "demo": false,
       "image": "art/vivo-tws5-cn-black.webp",
-      "tier": null,
-      "tierNote": null,
+      "tier": "S",
+      "tierNote": "SAYO · апрель 2026 · 🌟🌟🌟",
       "params": {
-        "connection": "Bluetooth",
-        "mode": "Активное шумоподавление"
+        "connection": "Bluetooth 5.4",
+        "mode": "Активное шумоподавление",
+        "codec": "LC3 (LE Audio)"
       },
       "offers": [
         {
@@ -3933,7 +4187,8 @@
           "checkedAt": null,
           "url": "https://www.ozon.ru/product/vivo-naushniki-besprovodnye-s-mikrofonom-vivo-tws-5-bluetooth-usb-type-c-chernyy-2977583179/",
           "snapshot": 4648,
-          "snapshotLabel": "ноя. 2026"
+          "snapshotLabel": "ноя. 2026",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Wildberries",
@@ -3958,7 +4213,7 @@
         }
       ],
       "pros": "Гид SAYO высоко оценил шумоподавление и звучание без настройки эквалайзера.",
-      "cons": null,
+      "cons": "Существенных минусов по оценке гида SAYO не отмечено.",
       "defects": null,
       "warning": null,
       "editor": false,
@@ -3995,7 +4250,10 @@
         "shape": "Симметричная",
         "switch": "ATK Optical",
         "connection": "Беспроводное",
-        "poll": "До 8 000 Гц"
+        "poll": "До 8 000 Гц",
+        "encoder": "TTC Gold Dustproof",
+        "click": "0,35 мс",
+        "grip": "малая ладонь: когтевой/пальцевый; средняя ладонь: когтевой/пальцевый; большая ладонь: пальцевый"
       },
       "offers": [
         {
@@ -4030,7 +4288,7 @@
           "checkedAt": null
         }
       ],
-      "pros": null,
+      "pros": "Отличная форма и клон Hitscan Hyperlight по оценке гида.",
       "cons": "В майском гиде отмечены проблемы с драйверами.",
       "defects": "В гиде SAYO есть замечание к контролю качества. Частота дефектов не указана.",
       "warning": null,
@@ -4042,7 +4300,7 @@
       ],
       "checkedAt": "2026-12-14",
       "reviewAuthor": "SAYO RU Community · EloShapes",
-      "photoCredit": "ATK · серия F1 V2, чёрный корпус",
+      "photoCredit": "ATK · серия F1 V2, чёрный корпус · фон вырезан",
       "productUrl": "https://www.atk.store/products/atk-blazing-sky-f1-v2-series-esports-wireless-mouse",
       "photoUrl": "https://www.atk.store/products/atk-blazing-sky-f1-v2-series-esports-wireless-mouse",
       "guidePick": null,
@@ -4061,8 +4319,8 @@
       "revision": "Black · кабель без микрофона",
       "demo": false,
       "image": "art/truthear-gate-black-no-mic.webp",
-      "tier": null,
-      "tierNote": null,
+      "tier": "A",
+      "tierNote": "SAYO · апрель 2026 · 🌟🌟",
       "params": {
         "driver": "Динамический, 10 мм",
         "impedance": "28 Ом",
@@ -4077,7 +4335,8 @@
           "checkedAt": null,
           "url": "https://www.ozon.ru/product/naushniki-truthear-gate-black-1623032414/",
           "snapshot": 3538,
-          "snapshotLabel": "конец ноя. 2026"
+          "snapshotLabel": "конец ноя. 2026",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Wildberries",
@@ -4102,7 +4361,7 @@
         }
       ],
       "pros": "В гиде SAYO отдельно отмечено качество комплектного кабеля.",
-      "cons": null,
+      "cons": "Для лучшего звука гид советует эквалайзер.",
       "defects": null,
       "warning": null,
       "editor": false,
@@ -4112,7 +4371,7 @@
       ],
       "checkedAt": "2026-12-14",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "TRUTHEAR · GATE",
+      "photoCredit": "TRUTHEAR · GATE · фон вырезан",
       "productUrl": "https://truthear.com/products/gate",
       "photoUrl": "https://truthear.com/products/gate",
       "guidePick": null,
@@ -4139,7 +4398,10 @@
         "grip": "Ладонь",
         "weight": "65 г",
         "poll": "До 4 000 Гц",
-        "connection": "Беспроводное"
+        "connection": "Беспроводное",
+        "switch": "TTC Gold 60M",
+        "encoder": "TTC Gold Dustproof",
+        "click": "0,91 мс"
       },
       "offers": [
         {
@@ -4150,7 +4412,8 @@
           "checkedAt": null,
           "url": "https://www.ozon.ru/product/zaopin-z2-4k-seryy-mysh-igrovaya-besprovodnaya-2240896563/",
           "snapshot": 6716,
-          "snapshotLabel": "конец ноя. 2026"
+          "snapshotLabel": "конец ноя. 2026",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Wildberries",
@@ -4175,7 +4438,7 @@
         }
       ],
       "pros": "Основные переключатели можно заменить без пайки.",
-      "cons": null,
+      "cons": "Существенных минусов по оценке гида SAYO не отмечено.",
       "defects": null,
       "warning": null,
       "editor": false,
@@ -4186,7 +4449,7 @@
       ],
       "checkedAt": "2026-12-14",
       "reviewAuthor": "SAYO RU Community · EloShapes",
-      "photoCredit": "Zaopin Z2 · карточка Amazon",
+      "photoCredit": "Zaopin Z2 · карточка Amazon · фон вырезан",
       "productUrl": "https://www.zaopinworld.com/product_367867.html",
       "photoUrl": "https://www.amazon.com/dp/B0D83VZD3K",
       "guidePick": null,
@@ -4205,8 +4468,8 @@
       "revision": "Зелёные · стандартная версия Air 7",
       "demo": false,
       "image": "art/realme-buds-air7-green.webp",
-      "tier": null,
-      "tierNote": null,
+      "tier": "B",
+      "tierNote": "SAYO · апрель 2026 · 🌟",
       "params": {
         "connection": "Bluetooth",
         "mode": "Активное шумоподавление"
@@ -4220,7 +4483,8 @@
           "checkedAt": null,
           "url": "https://www.ozon.ru/product/realme-naushniki-besprovodnye-s-mikrofonom-realme-buds-air-7-bluetooth-usb-type-c-zelenyy-2966988741/",
           "snapshot": 3260,
-          "snapshotLabel": "ноя. 2026"
+          "snapshotLabel": "ноя. 2026",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Wildberries",
@@ -4255,7 +4519,7 @@
       ],
       "checkedAt": "2026-12-14",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "Vijay Sales · фото realme Buds Air7 Moss Green",
+      "photoCredit": "Vijay Sales · фото realme Buds Air7 Moss Green · фон вырезан",
       "productUrl": "https://www.realme.com/global/more-products/realme-buds-air-7",
       "photoUrl": "https://www.vijaysales.com/p/P239430/239430/realme-buds-air7-earbuds-with-12-4-mm-deep-bass-driver-6-mics-52-db-smart-anc-up-to-52-hrs-playback-45ms-low-latency-360-degree-spatial-audio-moss-green",
       "guidePick": null,
@@ -4274,8 +4538,8 @@
       "revision": "Black · Bluetooth и USB",
       "demo": false,
       "image": "art/fiio-btr13-black.webp",
-      "tier": null,
-      "tierNote": null,
+      "tier": "A",
+      "tierNote": "SAYO · апрель 2026 · 🌟🌟",
       "params": {
         "chip": "2 × CS43131, QCC5125",
         "connection": "USB и Bluetooth",
@@ -4310,6 +4574,14 @@
           "status": "missing",
           "amount": null,
           "checkedAt": null
+        },
+        {
+          "shop": "Dr.Head",
+          "condition": "new",
+          "status": "available",
+          "amount": 7990.0,
+          "checkedAt": "2026-12-14",
+          "url": "https://doctorhead.ru/product/fiio_btr13_black/"
         }
       ],
       "pros": "Поддерживает подключение к смартфону по USB и Bluetooth.",
@@ -4337,9 +4609,9 @@
         {
           "shop": "Dr.Head",
           "condition": "new",
-          "status": "missing",
-          "amount": null,
-          "checkedAt": null,
+          "status": "available",
+          "amount": 7990.0,
+          "checkedAt": "2026-12-14",
           "url": "https://doctorhead.ru/product/fiio_btr13_black/",
           "snapshot": 7990,
           "snapshotLabel": "14.12.2026"
@@ -4354,8 +4626,8 @@
       "revision": "White · портативный ЦАП с усилителем",
       "demo": false,
       "image": "art/snowsky-retro-nano-white.webp",
-      "tier": null,
-      "tierNote": null,
+      "tier": "SS",
+      "tierNote": "SAYO · апрель 2026 · 👑👑👑",
       "params": {
         "chip": "2 × CS43131, QCC5125",
         "outputs": "3,5 мм и 4,4 мм",
@@ -4370,7 +4642,8 @@
           "checkedAt": null,
           "url": "https://www.ozon.ru/product/fiio-snowsky-retro-nano-portativnyy-besprovodnoy-bluetooth-dekodiruyushchiy-usilitel-dlya-3057253365/",
           "snapshot": 4798,
-          "snapshotLabel": "конец ноя. 2026"
+          "snapshotLabel": "конец ноя. 2026",
+          "failedAttempt": "2026-12-14"
         },
         {
           "shop": "Wildberries",
@@ -4395,7 +4668,7 @@
         }
       ],
       "pros": "Сменный аккумулятор и управление через FiiO Control.",
-      "cons": null,
+      "cons": "Существенных минусов по оценке гида SAYO не отмечено.",
       "defects": null,
       "warning": null,
       "editor": false,
@@ -4405,7 +4678,7 @@
       ],
       "checkedAt": "2026-12-14",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "FiiO / Snowsky · RETRO NANO White",
+      "photoCredit": "FiiO / Snowsky · RETRO NANO White · фон вырезан",
       "productUrl": "https://www.fiio.com/newsinfo/990685.html",
       "photoUrl": "https://www.fiio.com.tw/zh-hant/products/retronano",
       "guidePick": null,
@@ -4432,7 +4705,10 @@
         "shape": "Симметричная",
         "switch": "Omron Optical",
         "poll": "До 8 000 Гц",
-        "connection": "Беспроводное"
+        "connection": "Беспроводное",
+        "encoder": "TTC Silver Dustproof",
+        "click": "0,56 мс",
+        "grip": "малая ладонь: когтевой/пальцевый; средняя ладонь: когтевой/пальцевый; большая ладонь: пальцевый"
       },
       "offers": [
         {
@@ -4466,7 +4742,7 @@
         }
       ],
       "pros": "В майском гиде SAYO отмечена как лучшая мышь Lamzu, особенно для маленьких и средних рук.",
-      "cons": null,
+      "cons": "Существенных минусов по оценке гида SAYO не отмечено.",
       "defects": null,
       "warning": null,
       "editor": false,
@@ -4503,7 +4779,10 @@
         "shape": "Симметричная",
         "switch": "Omron Optical",
         "poll": "До 8 000 Гц",
-        "connection": "Беспроводное"
+        "connection": "Беспроводное",
+        "encoder": "TTC Silver Dustproof",
+        "click": "0,69 мс",
+        "grip": "малая ладонь: когтевой; средняя ладонь: когтевой; большая ладонь: когтевой"
       },
       "offers": [
         {
@@ -4537,7 +4816,7 @@
         }
       ],
       "pros": "В майском гиде SAYO описана как удачный клон формы ZA13: 40 г без отверстий в корпусе при сильной начинке.",
-      "cons": null,
+      "cons": "Существенных минусов по оценке гида SAYO не отмечено.",
       "defects": null,
       "warning": null,
       "editor": false,
@@ -4573,7 +4852,10 @@
         "weight": "54 г",
         "shape": "Симметричная",
         "switch": "Huano Ice Berry Pink Dot",
-        "connection": "Беспроводное"
+        "connection": "Беспроводное",
+        "encoder": "F-Switch E10",
+        "click": "1,82 мс",
+        "grip": "малая ладонь: когтевой; средняя ладонь: когтевой; большая ладонь: пальцевый/когтевой"
       },
       "offers": [
         {
@@ -4616,7 +4898,7 @@
       ],
       "checkedAt": "2026-12-14",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "ATK · серия VXE R1, чёрный корпус",
+      "photoCredit": "ATK · серия VXE R1, чёрный корпус · фон вырезан",
       "productUrl": "https://www.atk.store/products/vxe-dragonfly-r1-series-wireless-mouse?variant=44857375588570",
       "photoUrl": "https://www.atk.store/products/vxe-dragonfly-r1-series-wireless-mouse?variant=44857375588570",
       "guidePick": null,
@@ -4683,7 +4965,7 @@
       ],
       "checkedAt": "2026-12-14",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "Eweadn · X87HE Pro, Carbon Black",
+      "photoCredit": "Eweadn · X87HE Pro, Carbon Black · фон вырезан",
       "productUrl": "https://www.eweadn.com/products/eweadn-x87he-magnetic-switch-keyboard?variant=45787579941017",
       "photoUrl": "https://www.eweadn.com/products/eweadn-x87he-magnetic-switch-keyboard",
       "guidePick": null,
@@ -4754,7 +5036,7 @@
       ],
       "checkedAt": "2026-12-14",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "Wooting · 60HE v2, ANSI split, пластик",
+      "photoCredit": "Wooting · 60HE v2, ANSI split, пластик · фон вырезан",
       "productUrl": "https://wooting.io/wooting-60he-v2",
       "photoUrl": "https://wooting.io/wooting-60he-v2",
       "guidePick": null,
@@ -4773,8 +5055,8 @@
       "revision": "Black · 700445",
       "demo": false,
       "image": "art/sennheiser-hdb630-black.webp",
-      "tier": null,
-      "tierNote": null,
+      "tier": "SS",
+      "tierNote": "SAYO · апрель 2026 · 👑👑👑",
       "params": {
         "driver": "Динамический, 42 мм",
         "connection": "Bluetooth, USB-C, аналог",
@@ -4813,7 +5095,7 @@
         }
       ],
       "pros": "В гиде SAYO названа лучшей Bluetooth-полноразмерной моделью; поддерживается параметрическая эквализация в приложении.",
-      "cons": null,
+      "cons": "Существенных минусов по оценке гида SAYO не отмечено.",
       "defects": null,
       "warning": null,
       "editor": false,
@@ -4823,7 +5105,7 @@
       ],
       "checkedAt": "2026-12-14",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "Sennheiser · HDB 630, Black",
+      "photoCredit": "Sennheiser · HDB 630, Black · фон вырезан",
       "productUrl": "https://jp.sennheiser-hearing.com/products/hdb-630?variant=54116107714888",
       "photoUrl": "https://jp.sennheiser-hearing.com/products/hdb-630",
       "guidePick": null,
@@ -4850,7 +5132,10 @@
         "shape": "Симметричная",
         "switch": "Omron Optical",
         "poll": "До 8 000 Гц",
-        "connection": "Беспроводное"
+        "connection": "Беспроводное",
+        "encoder": "TTC Silver Dustproof",
+        "click": "0,67 мс",
+        "grip": "малая ладонь: ладонный; средняя ладонь: когтевой/ладонный; большая ладонь: когтевой/ладонный"
       },
       "offers": [
         {
@@ -4883,7 +5168,7 @@
         }
       ],
       "pros": "В майском гиде SAYO названа лучшей альтернативой Superlight до 10 тысяч.",
-      "cons": null,
+      "cons": "Существенных минусов по оценке гида SAYO не отмечено.",
       "defects": null,
       "warning": null,
       "editor": false,
@@ -4919,7 +5204,10 @@
         "weight": "45 г",
         "shape": "Симметричная",
         "switch": "Huano Blue Shell Pink Dot",
-        "connection": "Беспроводное"
+        "connection": "Беспроводное",
+        "encoder": "TTC Silver Dustproof",
+        "click": "0,83 мс",
+        "grip": "малая ладонь: когтевой/пальцевый; средняя ладонь: когтевой/пальцевый; большая ладонь: пальцевый"
       },
       "offers": [
         {
@@ -4962,7 +5250,7 @@
       ],
       "checkedAt": "2026-12-14",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "Lamzu · Maya, Charcoal Black",
+      "photoCredit": "Lamzu · Maya, Charcoal Black · фон вырезан",
       "productUrl": "https://lamzu.com/products/lamzu-maya-wireless-gaming-mouse",
       "photoUrl": "https://lamzu.com/products/lamzu-maya-wireless-gaming-mouse",
       "guidePick": null,
@@ -4988,7 +5276,10 @@
         "weight": "55 г",
         "shape": "Симметричная",
         "switch": "Kailh GE Black",
-        "connection": "Беспроводное"
+        "connection": "Беспроводное",
+        "encoder": "TTC Silver Dustproof",
+        "click": "0,4 мс",
+        "grip": "малая ладонь: когтевой/пальцевый; средняя ладонь: когтевой/пальцевый; большая ладонь: пальцевый"
       },
       "offers": [
         {
@@ -5021,7 +5312,7 @@
         }
       ],
       "pros": "В майском гиде названа шикарной бюджетной мышью за сумму ниже 3 000 ₽.",
-      "cons": null,
+      "cons": "Существенных минусов по оценке гида SAYO не отмечено.",
       "defects": null,
       "warning": null,
       "editor": false,
@@ -5031,7 +5322,7 @@
       ],
       "checkedAt": "2026-12-14",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "VGN · F2 Pro Max, чёрная",
+      "photoCredit": "VGN · F2 Pro Max, чёрная · фон вырезан",
       "productUrl": "https://vgnlab.com/products/vgn-dragonfly-f2-ultra-lightweight-wireless-mouse",
       "photoUrl": "https://vgnlab.com/products/vgn-dragonfly-f2-ultra-lightweight-wireless-mouse",
       "guidePick": null,
@@ -5057,7 +5348,9 @@
         "weight": "55 г",
         "shape": "Симметричная",
         "switch": "Huano Blue Glow V2",
-        "connection": "Беспроводное"
+        "connection": "Беспроводное",
+        "encoder": "F-Switch E10",
+        "grip": "малая ладонь: когтевой; средняя ладонь: когтевой; большая ладонь: пальцевый/когтевой"
       },
       "offers": [
         {
@@ -5100,7 +5393,7 @@
       ],
       "checkedAt": "2026-12-14",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "ATK · серия VXE R1, чёрный корпус",
+      "photoCredit": "ATK · серия VXE R1, чёрный корпус · фон вырезан",
       "productUrl": "https://www.atk.store/products/vxe-dragonfly-r1-series-wireless-mouse?variant=44857375391962",
       "photoUrl": "https://www.atk.store/products/vxe-dragonfly-r1-series-wireless-mouse",
       "guidePick": null,
@@ -5126,7 +5419,10 @@
         "weight": "44 г",
         "shape": "Симметричная",
         "switch": "Omron Optical",
-        "connection": "Беспроводное"
+        "connection": "Беспроводное",
+        "encoder": "TTC Gold Dustproof",
+        "click": "0,5 мс",
+        "grip": "малая ладонь: когтевой; средняя ладонь: когтевой; большая ладонь: когтевой"
       },
       "offers": [
         {
@@ -5169,7 +5465,7 @@
       ],
       "checkedAt": "2026-12-14",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "ATK · U2 Ultra, чёрная",
+      "photoCredit": "ATK · U2 Ultra, чёрная · фон вырезан",
       "productUrl": "https://www.atk.store/products/atk-blazing-sky-u2-series-wireless-mouse",
       "photoUrl": "https://www.atk.store/products/atk-blazing-sky-u2-series-wireless-mouse",
       "guidePick": null,
@@ -5237,7 +5533,7 @@
       ],
       "checkedAt": "2026-12-14",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "ATK · RS7 Turbo, Primordial / Black",
+      "photoCredit": "ATK · RS7 Turbo, Primordial / Black · фон вырезан",
       "productUrl": "https://www.atk.store/products/atk-rs7-turbo-semi-aluminum-esports-hall-effect-keyboard",
       "photoUrl": "https://www.atk.store/products/atk-rs7-turbo-semi-aluminum-esports-hall-effect-keyboard",
       "guidePick": null,
@@ -5256,11 +5552,12 @@
       "revision": "Black · SM-R640NZKACHC",
       "demo": false,
       "image": "art/samsung-galaxy-buds4-pro-black.webp",
-      "tier": null,
-      "tierNote": null,
+      "tier": "S",
+      "tierNote": "SAYO · апрель 2026 · 🌟🌟🌟",
       "params": {
         "connection": "Bluetooth",
-        "mode": "Активное шумоподавление"
+        "mode": "Активное шумоподавление",
+        "weight": "5,1 г / наушник"
       },
       "offers": [
         {
@@ -5293,7 +5590,7 @@
         }
       ],
       "pros": "В гиде SAYO названы эндгейм-TWS для телефонов Samsung: сильный стоковый звук и пространственное аудио.",
-      "cons": null,
+      "cons": "Существенных минусов по оценке гида SAYO не отмечено.",
       "defects": null,
       "warning": null,
       "editor": false,
@@ -5303,7 +5600,7 @@
       ],
       "checkedAt": "2026-12-14",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "Samsung · Galaxy Buds4 Pro, Black",
+      "photoCredit": "Samsung · Galaxy Buds4 Pro, Black · фон вырезан",
       "productUrl": "https://www.samsung.com.cn/audio-sound/galaxy-buds/galaxy-buds4-pro-black-sm-r640nzkachc/",
       "photoUrl": "https://www.samsung.com.cn/audio-sound/galaxy-buds/galaxy-buds4-pro-black-sm-r640nzkachc/",
       "guidePick": null,
@@ -5322,11 +5619,12 @@
       "revision": "Стандартная версия",
       "demo": false,
       "image": "art/truthear-nova.webp",
-      "tier": null,
-      "tierNote": null,
+      "tier": "S",
+      "tierNote": "SAYO · апрель 2026 · 🌟🌟🌟",
       "params": {
         "driver": "1 динамический + 4 арматурных (1DD+4BA)",
-        "connection": "Проводное"
+        "connection": "Проводное",
+        "socket": "0,78 мм, 2-pin"
       },
       "offers": [
         {
@@ -5369,7 +5667,7 @@
       ],
       "checkedAt": "2026-12-14",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "TRUTHEAR · NOVA",
+      "photoCredit": "TRUTHEAR · NOVA · фон вырезан",
       "productUrl": "https://truthear.com/products/nova",
       "photoUrl": "https://truthear.com/products/nova",
       "guidePick": null,
@@ -5388,10 +5686,13 @@
       "revision": "Стандартная версия",
       "demo": false,
       "image": "art/kz-dawn.webp",
-      "tier": null,
-      "tierNote": null,
+      "tier": "A",
+      "tierNote": "SAYO · апрель 2026 · 🌟🌟",
       "params": {
-        "connection": "Проводное"
+        "connection": "Проводное",
+        "driver": "Динамический, 10 мм",
+        "impedance": "23 Ом",
+        "socket": "3,5 мм"
       },
       "offers": [
         {
@@ -5434,7 +5735,7 @@
       ],
       "checkedAt": "2026-12-14",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "KZ · Dawn",
+      "photoCredit": "KZ · Dawn · фон вырезан",
       "productUrl": "https://kz-audio.com/kz-dawn.html",
       "photoUrl": "https://kz-audio.com/kz-dawn.html",
       "guidePick": null,
@@ -5507,7 +5808,7 @@
       ],
       "checkedAt": "2026-12-14",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "WLmouse · YingMG, Black",
+      "photoCredit": "WLmouse · YingMG, Black · фон вырезан",
       "productUrl": "https://www.wlmouse.com/products/yingmg",
       "photoUrl": "https://www.wlmouse.com/products/yingmg",
       "guidePick": null,
@@ -5580,7 +5881,7 @@
       ],
       "checkedAt": "2026-12-14",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "WLmouse · Huan, Black",
+      "photoCredit": "WLmouse · Huan, Black · фон вырезан",
       "productUrl": "https://www.wlmouse.com/products/huan",
       "photoUrl": "https://www.wlmouse.com/products/huan",
       "guidePick": null,
@@ -5653,7 +5954,7 @@
       ],
       "checkedAt": "2026-12-14",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "WLmouse · Sword X, Black",
+      "photoCredit": "WLmouse · Sword X, Black · фон вырезан",
       "productUrl": "https://www.wlmouse.com/products/sword-x-magnesium-gaming-mouse",
       "photoUrl": "https://www.wlmouse.com/products/sword-x-magnesium-gaming-mouse",
       "guidePick": null,
@@ -5726,7 +6027,7 @@
       ],
       "checkedAt": "2026-12-14",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "WLmouse · Strider, Black",
+      "photoCredit": "WLmouse · Strider, Black · фон вырезан",
       "productUrl": "https://www.wlmouse.com/products/strider",
       "photoUrl": "https://www.wlmouse.com/products/strider",
       "guidePick": null,
@@ -5799,7 +6100,7 @@
       ],
       "checkedAt": "2026-12-14",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "WLmouse · Beast X Max, Black, Solid Sides",
+      "photoCredit": "WLmouse · Beast X Max, Black, Solid Sides · фон вырезан",
       "productUrl": "https://www.wlmouse.com/products/beast-max",
       "photoUrl": "https://www.wlmouse.com/products/beast-max",
       "guidePick": null,
@@ -5872,7 +6173,7 @@
       ],
       "checkedAt": "2026-12-14",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "WLmouse · Miao, Black",
+      "photoCredit": "WLmouse · Miao, Black · фон вырезан",
       "productUrl": "https://www.wlmouse.com/products/miao",
       "photoUrl": "https://www.wlmouse.com/products/miao",
       "guidePick": null,
@@ -5934,7 +6235,7 @@
           "checkedAt": null
         }
       ],
-      "pros": null,
+      "pros": "Существенных плюсов по оценке гида SAYO не отмечено.",
       "cons": "В гиде отмечены оверпрайс и вопросы к качеству; магниевая версия YingMG предпочтительнее.",
       "defects": "Есть замечание к контролю качества; частота дефектов не указана.",
       "warning": "В майском гиде SAYO не рекомендует: переплата и вопросы к качеству; при наличии YingMG смысла нет.",
@@ -5945,7 +6246,7 @@
       ],
       "checkedAt": "2026-12-14",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "WLmouse · Ying, Forged Carbon, Black",
+      "photoCredit": "WLmouse · Ying, Forged Carbon, Black · фон вырезан",
       "productUrl": "https://www.wlmouse.com/products/ying-forged-carbon-fiber-gaming-mouse",
       "photoUrl": "https://www.wlmouse.com/products/ying-forged-carbon-fiber-gaming-mouse",
       "guidePick": null,
@@ -6007,7 +6308,7 @@
         }
       ],
       "pros": "В майском гиде SAYO названа одной из лучших маленьких мышей с прекрасной формой под пальцевый хват.",
-      "cons": null,
+      "cons": "Существенных минусов по оценке гида SAYO не отмечено.",
       "defects": null,
       "warning": null,
       "editor": false,
@@ -6017,7 +6318,7 @@
       ],
       "checkedAt": "2026-12-14",
       "reviewAuthor": "SAYO RU Community",
-      "photoCredit": "Hitscan · Hyperlight, Black",
+      "photoCredit": "Hitscan · Hyperlight, Black · фон вырезан",
       "productUrl": "https://hitscan.com/products/hyperlight",
       "photoUrl": "https://hitscan.com/products/hyperlight",
       "guidePick": null,

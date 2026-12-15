@@ -115,8 +115,9 @@ select { appearance:none; padding-right:40px; background-image:url("data:image/s
 [data-tier] { --accent:#b4b4bf }
 [data-tier="SS"] { --accent:#ed98ff }
 [data-tier="S"] { --accent:#b391ff }
+[data-tier="S-"] { --accent:#c7a4ff }
 :is([data-tier="A+"],[data-tier="A"],[data-tier="A-"]) { --accent:#71e4a6 }
-[data-tier="B"] { --accent:#ffda69 }
+:is([data-tier="B+"],[data-tier="B"],[data-tier="B-"]) { --accent:#ffda69 }
 [data-tier="C"] { --accent:#ffa365 }
 [data-tier="D"] { --accent:#ff818a }
 .tier { color:var(--accent); border-color:currentColor; background:color-mix(in srgb,var(--accent) 9%, transparent) }
@@ -357,6 +358,8 @@ td { overflow-wrap:anywhere }
 .market-mark.avito i:nth-child(2) { width:6px;height:6px;background:#ff4053;left:11px;top:4px }
 .market-mark.avito i:nth-child(3) { width:10px;height:10px;background:#00aaff;left:18px;top:3px }
 .market-mark.avito i:nth-child(4) { width:7px;height:7px;background:#965eeb;left:17px;top:14px }
+.market-mark.drhead { background:#242428; font-size:10px; letter-spacing:-.2px }
+.market-mark.skillup { background:#0ea56b; font-size:10px; letter-spacing:-.2px }
 .device-grid .actions { display:flex; justify-content:flex-start; width:100%; height:42px; margin:0; padding:4px 0 0; border-top:1px solid var(--soft-line); gap:5px }
 .device-grid .record .control { width:42px;height:38px; border-radius:10px }
 .device-grid .control.more { margin-left:auto }

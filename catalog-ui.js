@@ -33,7 +33,9 @@ const stores = {
   Ozon: {label:'Ozon', key:'ozon', mark:'OZON', search:'https://www.ozon.ru/search/?text='},
   Wildberries: {label:'Wildberries', key:'wb', mark:'WB', search:'https://www.wildberries.ru/catalog/0/search.aspx?search='},
   DNS: {label:'DNS', key:'dns', mark:'DNS', search:'https://www.dns-shop.ru/search/?q='},
-  Авито: {label:'Авито', key:'avito', mark:'<i></i><i></i><i></i><i></i>', search:'https://www.avito.ru/rossiya?q='}
+  Авито: {label:'Авито', key:'avito', mark:'<i></i><i></i><i></i><i></i>', search:'https://www.avito.ru/rossiya?q='},
+  'Dr.Head': {label:'Dr.Head', key:'drhead', mark:'DH', search:'https://doctorhead.ru/search/?q='},
+  SkillUp: {label:'SkillUp', key:'skillup', mark:'SU', search:'https://skillup.market/search/?q='}
 };
 function offerText(offer) {
   if (offer.status === 'unavailable') return 'Нет в наличии';
