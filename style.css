@@ -335,6 +335,17 @@ td { overflow-wrap:anywhere }
 .device-grid .photo-box:hover img { transform:scale(1.025) }
 .device-grid .official-photo { flex-direction:column; gap:10px; color:#d5c9d1 }
 .device-grid .official-photo span { font-size:.8rem; border:0; padding:0 }
+/* Если снимка ещё нет, параметры и источник заполняют место над названием. */
+.device-grid .audio-summary {
+  flex-direction:column; align-items:stretch; justify-content:space-between;
+  min-height:176px; height:auto; gap:9px; padding:15px;
+  background:linear-gradient(125deg,#352530,#212128 85%);
+}
+.audio-summary dl { display:grid; gap:10px; margin:0 }
+.audio-summary dt { color:#c8b7c1; font-size:.73rem }
+.audio-summary dd { margin:2px 0 0; font-size:.9rem; font-weight:550; line-height:1.28 }
+.audio-summary a { font-size:.8rem; text-decoration:none; align-self:flex-start }
+.audio-summary a:hover { text-decoration:underline }
 .device-grid .model-button { min-height:76px; align-items:flex-start; padding:15px 3px 8px; align-self:stretch }
 .device-grid .name-stack { padding:0 }
 .device-grid .name-stack strong { font-size:1.1875rem; line-height:1.18; letter-spacing:-.025em }

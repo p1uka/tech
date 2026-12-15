@@ -45,7 +45,21 @@
     "impedance": "Импеданс",
     "codec": "Аудиокодек",
     "click": "Задержка клика, мс",
-    "encoder": "Энкодер"
+    "encoder": "Энкодер",
+    "linkType": "Тип подключения",
+    "microphone": "Микрофон",
+    "micRange": "Диапазон микрофона",
+    "frequency": "Диапазон наушников",
+    "battery": "Аккумулятор",
+    "runtime": "Время работы по данным производителя",
+    "control": "Управление",
+    "lighting": "Подсветка",
+    "latency": "Заявленная задержка",
+    "sampling": "Частота дискретизации",
+    "charging": "Зарядка",
+    "platforms": "Платформы",
+    "cable": "Кабель",
+    "sensitivity": "Чувствительность"
   },
   "types": {
     "mouse": "Мышь",
@@ -53,13 +67,15 @@
     "iem": "Внутриканальные наушники",
     "mic": "Микрофон",
     "dac": "ЦАП",
-    "he": "Магнитная клавиатура"
+    "he": "Магнитная клавиатура",
+    "headset": "Гарнитура"
   },
   "audioTypes": {
     "over": "Полноразмерные",
     "iem": "Внутриканальные",
     "mic": "Микрофоны",
-    "dac": "ЦАПы"
+    "dac": "ЦАПы",
+    "headset": "Гарнитуры"
   },
   "tiers": [
     "SS",
@@ -2192,17 +2208,24 @@
       "id": "mchose-v9-pro-steel-black",
       "name": "MCHOSE V9 Pro",
       "category": "audio",
-      "subtype": "over",
+      "subtype": "headset",
       "revision": "Steel Black · HW-V9-2",
       "demo": false,
       "image": "art/mchose-v9-pro-steel-black.webp",
       "tier": "D",
       "tierNote": "SAYO · апрель 2026 · 🤡🤡🤡",
       "params": {
+        "linkType": "Беспроводная",
         "driver": "53 мм, биодиафрагма",
         "connection": "USB-C, 2,4 ГГц и Bluetooth 5.3",
         "weight": "Около 275 г без микрофона и приёмника",
-        "impedance": "32 Ом"
+        "impedance": "32 Ом",
+        "microphone": "Круговой захват, шумоподавление",
+        "frequency": "20 Гц – 20 кГц",
+        "battery": "2000 мА·ч",
+        "runtime": "До 250 ч по данным MCHOSE",
+        "chip": "C-Media",
+        "tips": "Пена с памятью и искусственная кожа"
       },
       "offers": [
         {
@@ -2245,9 +2268,10 @@
       "editor": false,
       "sources": [
         "Device buying guide",
-        "SAYO RU Community"
+        "SAYO RU Community",
+        "MCHOSE"
       ],
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-15",
       "reviewAuthor": "SAYO RU Community",
       "photoCredit": "MCHOSE · V9 Pro Steel Black · фон вырезан",
       "productUrl": "https://www.mchose.store/products/mchose-v9-series-wireless-gaming-headset?variant=49495156752679",
@@ -2946,16 +2970,22 @@
       "id": "mchose-s9pro-black-red",
       "name": "MCHOSE S9 Pro",
       "category": "audio",
-      "subtype": "over",
+      "subtype": "headset",
       "revision": "Black Red · беспроводная гарнитура · MC-S9-5",
       "demo": false,
       "image": "art/mchose-s9pro-black-red.webp",
       "tier": "D",
       "tierNote": "SAYO · апрель 2026 · ❌",
       "params": {
+        "linkType": "Беспроводная",
         "driver": "50 мм",
-        "connection": "Беспроводное и проводное",
-        "mode": "Беспроводная игровая гарнитура"
+        "connection": "2,4 ГГц, Bluetooth, провод",
+        "mode": "Беспроводная игровая гарнитура",
+        "microphone": "Съёмный, с шумоподавлением",
+        "battery": "1050 мА·ч",
+        "runtime": "До 55 ч",
+        "latency": "15 мс",
+        "platforms": "ПК, PlayStation, Switch, смартфоны"
       },
       "offers": [
         {
@@ -2998,9 +3028,10 @@
       "editor": false,
       "sources": [
         "Device buying guide",
-        "SAYO RU Community"
+        "SAYO RU Community",
+        "MCHOSE"
       ],
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-15",
       "reviewAuthor": "SAYO RU Community",
       "photoCredit": "MCHOSE · S9 Pro Black Red · фон вырезан",
       "productUrl": "https://www.mchose.store/products/mchose-s9-pro-wireless-gaming-headset?variant=49161833054503",
@@ -3955,16 +3986,24 @@
       "id": "hyperx-cloud-iii-s-wireless-black",
       "name": "HyperX Cloud III S Wireless",
       "category": "audio",
-      "subtype": "over",
+      "subtype": "headset",
       "revision": "Black · A59YZAA",
       "demo": false,
       "image": "art/hyperx-cloud-iii-s-wireless-black.webp",
       "tier": "SS",
       "tierNote": "SAYO · апрель 2026 · 👑👑👑",
       "params": {
+        "linkType": "Беспроводная",
         "connection": "Радиоканал 2,4 ГГц и Bluetooth",
         "driver": "53 мм",
-        "mode": "Беспроводная гарнитура"
+        "mode": "Беспроводная гарнитура",
+        "microphone": "Съёмный 10 мм и встроенный",
+        "pattern": "Однонаправленный на штанге",
+        "micRange": "100 Гц – 10 кГц на штанге",
+        "frequency": "20 Гц – 20 кГц",
+        "runtime": "До 120 ч по 2,4 ГГц, до 200 ч по Bluetooth",
+        "platforms": "ПК, Mac, PS5, мобильные устройства, Switch",
+        "tips": "Пена с памятью и искусственная кожа"
       },
       "offers": [
         {
@@ -4003,9 +4042,10 @@
       "editor": false,
       "sources": [
         "Device buying guide",
-        "SAYO RU Community"
+        "SAYO RU Community",
+        "HyperX"
       ],
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "reviewAuthor": "SAYO RU Community",
       "photoCredit": "HyperX · Cloud III S Wireless Black · фон вырезан",
       "productUrl": "https://hyperx.com/products/hyperx-cloud-iii-s-wireless-gaming-headset?variant=46760503967901",
@@ -6328,6 +6368,1288 @@
         "cell": "C12"
       },
       "status": "candidate"
+    },
+    {
+      "id": "fifine-h3-black",
+      "name": "FIFINE AmpliGame H3",
+      "category": "audio",
+      "subtype": "headset",
+      "revision": "H3 · Black · 3,5 мм",
+      "demo": false,
+      "image": null,
+      "tier": null,
+      "tierNote": null,
+      "params": {
+        "linkType": "Проводная",
+        "connection": "3,5 мм, USB для подсветки",
+        "driver": "50 мм, динамический",
+        "microphone": "Съёмный, всенаправленный",
+        "impedance": "32 Ом ±15%",
+        "frequency": "20 Гц – 20 кГц",
+        "control": "Регулировка громкости на кабеле",
+        "platforms": "ПК, Mac, PS4/5, Xbox, Switch"
+      },
+      "offers": [
+        {
+          "shop": "Ozon",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null,
+          "url": "https://www.ozon.ru/product/naushniki-igrovye-fifine-h3-gaming-headsets-black-3699469767/",
+          "snapshot": 2707,
+          "snapshotLabel": "дек. 2026"
+        },
+        {
+          "shop": "Wildberries",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        },
+        {
+          "shop": "DNS",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        },
+        {
+          "shop": "Авито",
+          "condition": "used",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        }
+      ],
+      "pros": "Микрофон можно снять. Звук работает без питания от USB.",
+      "cons": "Для подсветки нужен свободный USB-порт.",
+      "defects": null,
+      "warning": null,
+      "editor": false,
+      "sources": [
+        "FIFINE",
+        "Ozon"
+      ],
+      "checkedAt": "2026-12-15",
+      "reviewAuthor": null,
+      "productUrl": "https://fifinemicrophone.com/collections/headsets/products/fifine-technology-ampligame-h3",
+      "photoUrl": "https://fifinemicrophone.com/collections/headsets/products/fifine-technology-ampligame-h3",
+      "photoLabel": "Модель на сайте FIFINE",
+      "guidePick": null,
+      "status": "candidate"
+    },
+    {
+      "id": "fifine-h6-black",
+      "name": "FIFINE AmpliGame H6",
+      "category": "audio",
+      "subtype": "headset",
+      "revision": "H6 · Black · USB-A",
+      "demo": false,
+      "image": null,
+      "tier": null,
+      "tierNote": null,
+      "params": {
+        "linkType": "Проводная",
+        "connection": "USB-A",
+        "driver": "50 мм",
+        "microphone": "Съёмный конденсаторный",
+        "pattern": "Всенаправленный",
+        "frequency": "20 Гц – 20 кГц",
+        "sampling": "48 кГц",
+        "mode": "Виртуальный 7.1, три настройки эквалайзера",
+        "tips": "Ткань, пена с памятью"
+      },
+      "offers": [
+        {
+          "shop": "Ozon",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null,
+          "url": "https://www.ozon.ru/product/naushniki-igrovye-s-mikrofonom-fifine-h6-gaming-headsets-anc-chernye-igrovaya-akustika-576928347/",
+          "snapshot": 3686,
+          "snapshotLabel": "ноя. 2026"
+        },
+        {
+          "shop": "Wildberries",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        },
+        {
+          "shop": "DNS",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        },
+        {
+          "shop": "Авито",
+          "condition": "used",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        }
+      ],
+      "pros": "Режимы звука переключаются с пульта на кабеле.",
+      "cons": "Нет штекера 3,5 мм для подключения к геймпаду Xbox.",
+      "defects": null,
+      "warning": null,
+      "editor": false,
+      "sources": [
+        "FIFINE",
+        "Ozon"
+      ],
+      "checkedAt": "2026-12-15",
+      "reviewAuthor": null,
+      "productUrl": "https://fifinemicrophone.com/collections/headsets/products/fifine-ampligame-h6-headset",
+      "photoUrl": "https://fifinemicrophone.com/collections/headsets/products/fifine-ampligame-h6-headset",
+      "photoLabel": "Модель на сайте FIFINE",
+      "guidePick": null,
+      "status": "candidate"
+    },
+    {
+      "id": "fifine-h9-black",
+      "name": "FIFINE AmpliGame H9",
+      "category": "audio",
+      "subtype": "headset",
+      "revision": "H9 · Black · 3,5 мм и USB",
+      "demo": false,
+      "image": null,
+      "tier": null,
+      "tierNote": null,
+      "params": {
+        "linkType": "Проводная",
+        "connection": "3,5 мм или USB-A",
+        "driver": "50 мм",
+        "microphone": "Съёмный, всенаправленный",
+        "impedance": "32 Ом ±15%",
+        "frequency": "20 Гц – 20 кГц",
+        "sampling": "44,1 / 48 кГц",
+        "platforms": "ПК, PlayStation, Switch, Xbox через 3,5 мм",
+        "mode": "Виртуальный 7.1 через USB"
+      },
+      "offers": [
+        {
+          "shop": "Ozon",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null,
+          "url": "https://www.ozon.ru/product/igrovye-naushniki-fifine-h9-gaming-headsets-black-1291176010/",
+          "snapshot": 3787,
+          "snapshotLabel": "дек. 2026"
+        },
+        {
+          "shop": "Wildberries",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        },
+        {
+          "shop": "DNS",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        },
+        {
+          "shop": "Авито",
+          "condition": "used",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        }
+      ],
+      "pros": "Можно подключить к геймпаду через 3,5 мм, а к ПК через USB.",
+      "cons": "При подключении через 3,5 мм недоступен режим 7.1.",
+      "defects": null,
+      "warning": null,
+      "editor": false,
+      "sources": [
+        "FIFINE",
+        "Ozon"
+      ],
+      "checkedAt": "2026-12-15",
+      "reviewAuthor": null,
+      "productUrl": "https://fifinemicrophone.com/collections/headsets/products/fifine-ampligame-h9-headset",
+      "photoUrl": "https://fifinemicrophone.com/collections/headsets/products/fifine-ampligame-h9-headset",
+      "photoLabel": "Модель на сайте FIFINE",
+      "guidePick": null,
+      "status": "candidate"
+    },
+    {
+      "id": "fifine-h13-black",
+      "name": "FIFINE AmpliGame H13",
+      "category": "audio",
+      "subtype": "headset",
+      "revision": "H13 · Black · USB-A",
+      "demo": false,
+      "image": null,
+      "tier": null,
+      "tierNote": null,
+      "params": {
+        "linkType": "Проводная",
+        "connection": "USB-A",
+        "driver": "50 мм",
+        "microphone": "Конденсаторный",
+        "pattern": "Всенаправленный",
+        "frequency": "20 Гц – 20 кГц",
+        "sampling": "48 кГц",
+        "mode": "7.1, эквалайзер FIFINE Genie",
+        "lighting": "RGB, 11 режимов"
+      },
+      "offers": [
+        {
+          "shop": "Ozon",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null,
+          "url": "https://www.ozon.ru/product/naushniki-provodnye-fifine-h13-gaming-headsets-chernyy-bolshie-nakladnye-igrovye-dlya-pk-2155761592/",
+          "snapshot": 4187,
+          "snapshotLabel": "ноя. 2026"
+        },
+        {
+          "shop": "Wildberries",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        },
+        {
+          "shop": "DNS",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        },
+        {
+          "shop": "Авито",
+          "condition": "used",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        }
+      ],
+      "pros": "Можно настроить эквалайзер и микрофон через FIFINE Genie.",
+      "cons": "Для расширенной настройки нужна программа. Входа 3,5 мм нет.",
+      "defects": null,
+      "warning": null,
+      "editor": false,
+      "sources": [
+        "FIFINE",
+        "Ozon"
+      ],
+      "checkedAt": "2026-12-15",
+      "reviewAuthor": null,
+      "productUrl": "https://fifinemicrophone.com/collections/headsets/products/fifine-ampligame-h13-headset",
+      "photoUrl": "https://fifinemicrophone.com/collections/headsets/products/fifine-ampligame-h13-headset",
+      "photoLabel": "Модель на сайте FIFINE",
+      "guidePick": null,
+      "status": "candidate"
+    },
+    {
+      "id": "fifine-h19-black",
+      "name": "FIFINE AmpliGame H19",
+      "category": "audio",
+      "subtype": "headset",
+      "revision": "H19 · Black · открытая конструкция",
+      "demo": false,
+      "image": null,
+      "tier": null,
+      "tierNote": null,
+      "params": {
+        "linkType": "Проводная",
+        "connection": "USB",
+        "driver": "53 мм",
+        "microphone": "Съёмный, с подавлением шума",
+        "case": "Открытые чашки",
+        "mode": "Виртуальный 7.1, эквалайзер",
+        "control": "Кнопка шумоподавления на пульте",
+        "lighting": "RGB"
+      },
+      "offers": [
+        {
+          "shop": "Ozon",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null,
+          "url": "https://www.ozon.ru/product/igrovye-naushniki-fifine-h19-gaming-headsets-black-2903798886/",
+          "snapshot": 4988,
+          "snapshotLabel": "ноя.–дек. 2026"
+        },
+        {
+          "shop": "Wildberries",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        },
+        {
+          "shop": "DNS",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        },
+        {
+          "shop": "Авито",
+          "condition": "used",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        }
+      ],
+      "pros": "Микрофон снимается, подавление шума включается с пульта.",
+      "cons": "Через открытые чашки окружающим слышен звук.",
+      "defects": null,
+      "warning": null,
+      "editor": false,
+      "sources": [
+        "FIFINE",
+        "Ozon"
+      ],
+      "checkedAt": "2026-12-15",
+      "reviewAuthor": null,
+      "productUrl": "https://fifinemicrophone.com/collections/headsets/products/fifine-ampligame-h19-headset",
+      "photoUrl": "https://fifinemicrophone.com/collections/headsets/products/fifine-ampligame-h19-headset",
+      "photoLabel": "Модель на сайте FIFINE",
+      "guidePick": null,
+      "status": "candidate"
+    },
+    {
+      "id": "fifine-ht6-black",
+      "name": "FIFINE AmpliGame HT6",
+      "category": "audio",
+      "subtype": "headset",
+      "revision": "HT6 · Black · 1200 мА·ч",
+      "demo": false,
+      "image": null,
+      "tier": null,
+      "tierNote": null,
+      "params": {
+        "linkType": "Беспроводная",
+        "connection": "2,4 ГГц, Bluetooth, USB-C",
+        "driver": "53 мм",
+        "microphone": "Съёмный, всенаправленный",
+        "micRange": "100 Гц – 10 кГц",
+        "frequency": "20 Гц – 20 кГц",
+        "impedance": "32 Ом",
+        "battery": "1200 мА·ч",
+        "runtime": "До 150 ч",
+        "latency": "50 мс по 2,4 ГГц, 140 мс по Bluetooth",
+        "platforms": "Windows, macOS, Android, iOS, PS4/5"
+      },
+      "offers": [
+        {
+          "shop": "Ozon",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null,
+          "url": "https://www.ozon.ru/product/besprovodnaya-igrovaya-garnitura-fifine-ht6-gaming-headsets-black-5889734846/",
+          "snapshot": 5964,
+          "snapshotLabel": "ноя. 2026"
+        },
+        {
+          "shop": "Wildberries",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        },
+        {
+          "shop": "DNS",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        },
+        {
+          "shop": "Авито",
+          "condition": "used",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        }
+      ],
+      "pros": "Во время зарядки можно слушать по радиоканалу или Bluetooth.",
+      "cons": "По данным FIFINE, задержка по Bluetooth на 90 мс больше, чем по радиоканалу.",
+      "defects": null,
+      "warning": null,
+      "editor": false,
+      "sources": [
+        "FIFINE",
+        "Ozon"
+      ],
+      "checkedAt": "2026-12-15",
+      "reviewAuthor": null,
+      "productUrl": "https://fifinemicrophone.com/collections/headsets/products/fifine-ampligame-ht6-wireless-headset",
+      "photoUrl": "https://fifinemicrophone.com/collections/headsets/products/fifine-ampligame-ht6-wireless-headset",
+      "photoLabel": "Модель на сайте FIFINE",
+      "guidePick": null,
+      "status": "candidate"
+    },
+    {
+      "id": "edifier-g2-ii-black",
+      "name": "Edifier HECATE G2 II",
+      "category": "audio",
+      "subtype": "headset",
+      "revision": "G2 II · Black · USB",
+      "demo": false,
+      "image": null,
+      "tier": null,
+      "tierNote": null,
+      "params": {
+        "linkType": "Проводная",
+        "connection": "USB",
+        "driver": "50 мм, динамический",
+        "microphone": "Съёмный",
+        "frequency": "20 Гц – 20 кГц",
+        "impedance": "32 Ом",
+        "control": "Громкость, микрофон и подсветка на кабеле",
+        "mode": "Виртуальный 7.1 в Windows",
+        "lighting": "RGB"
+      },
+      "offers": [
+        {
+          "shop": "Ozon",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null,
+          "url": "https://www.ozon.ru/product/naushniki-edifier-g2-ii-chernyy-tsvet-2173498128/",
+          "snapshot": 5105,
+          "snapshotLabel": "ноя. 2026"
+        },
+        {
+          "shop": "Wildberries",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        },
+        {
+          "shop": "DNS",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        },
+        {
+          "shop": "Авито",
+          "condition": "used",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        }
+      ],
+      "pros": "С пульта можно отключить микрофон и подсветку.",
+      "cons": "В macOS фирменный режим 7.1 недоступен.",
+      "defects": null,
+      "warning": null,
+      "editor": false,
+      "sources": [
+        "Edifier",
+        "Ozon"
+      ],
+      "checkedAt": "2026-12-15",
+      "reviewAuthor": null,
+      "productUrl": "https://www.edifier.com/int/us/p/gaming-headphones/g2-ii",
+      "photoUrl": "https://www.edifier.com/int/us/p/gaming-headphones/g2-ii",
+      "photoLabel": "Модель на сайте Edifier",
+      "guidePick": null,
+      "status": "candidate"
+    },
+    {
+      "id": "edifier-g5bt",
+      "name": "Edifier HECATE G5BT",
+      "category": "audio",
+      "subtype": "headset",
+      "revision": "G5BT · базовая версия · цвет не указан",
+      "demo": false,
+      "image": null,
+      "tier": null,
+      "tierNote": null,
+      "params": {
+        "linkType": "Беспроводная",
+        "connection": "Bluetooth 5.2, 3,5 мм",
+        "driver": "40 мм, титановая мембрана",
+        "microphone": "Выдвижной, два микрофона с подавлением шума",
+        "frequency": "20 Гц – 40 кГц",
+        "battery": "800 мА·ч",
+        "runtime": "До 40 ч без подсветки, до 17 ч с ней",
+        "platforms": "ПК, телефон, планшет",
+        "lighting": "RGB"
+      },
+      "offers": [
+        {
+          "shop": "Ozon",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null,
+          "url": "https://www.ozon.ru/product/igrovye-naushniki-edifier-g5bt-4870342957/",
+          "snapshot": 4378,
+          "snapshotLabel": "ноя. 2026"
+        },
+        {
+          "shop": "Wildberries",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        },
+        {
+          "shop": "DNS",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        },
+        {
+          "shop": "Авито",
+          "condition": "used",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        }
+      ],
+      "pros": "Микрофон убирается в чашку. Есть аналоговый вход.",
+      "cons": "При включённой подсветке заявленное время работы сокращается больше чем вдвое.",
+      "defects": null,
+      "warning": null,
+      "editor": false,
+      "sources": [
+        "Edifier",
+        "Ozon"
+      ],
+      "checkedAt": "2026-12-15",
+      "reviewAuthor": null,
+      "productUrl": "https://www.edifier.com/us/p/gaming-headphones/g5bt",
+      "photoUrl": "https://www.edifier.com/us/p/gaming-headphones/g5bt",
+      "photoLabel": "Модель на сайте Edifier",
+      "guidePick": null,
+      "status": "candidate"
+    },
+    {
+      "id": "mchose-r9-black",
+      "name": "MCHOSE R9",
+      "category": "audio",
+      "subtype": "headset",
+      "revision": "R9 · Black · 1050 мА·ч",
+      "demo": false,
+      "image": null,
+      "tier": null,
+      "tierNote": null,
+      "params": {
+        "linkType": "Беспроводная",
+        "connection": "2,4 ГГц, Bluetooth 5.4, USB-C",
+        "driver": "53 мм, композитная мембрана",
+        "microphone": "Съёмный, круговой захват, шумоподавление",
+        "weight": "Около 235 г без микрофона",
+        "frequency": "20 Гц – 20 кГц",
+        "impedance": "32 Ом",
+        "battery": "1050 мА·ч",
+        "runtime": "Около 150 ч",
+        "mode": "THX Spatial Audio"
+      },
+      "offers": [
+        {
+          "shop": "Ozon",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null,
+          "url": "https://www.ozon.ru/product/mchose-naushniki-s-mikrofonom-mchose-naushniki-s-mikrofonom-r9-naushniki-igrovye-dlya-pk-telefona-5667573173/",
+          "snapshot": 3881,
+          "snapshotLabel": "ноя. 2026"
+        },
+        {
+          "shop": "Wildberries",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        },
+        {
+          "shop": "DNS",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        },
+        {
+          "shop": "Авито",
+          "condition": "used",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        }
+      ],
+      "pros": "Лёгкая конструкция с поворотными чашками и съёмной штангой.",
+      "cons": "Производитель не разделяет время работы по режимам связи.",
+      "defects": null,
+      "warning": null,
+      "editor": false,
+      "sources": [
+        "MCHOSE",
+        "Ozon"
+      ],
+      "checkedAt": "2026-12-15",
+      "reviewAuthor": null,
+      "productUrl": "https://www.mchose.store/products/mchose-r9-lightweight-gaming-headset",
+      "photoUrl": "https://www.mchose.store/products/mchose-r9-lightweight-gaming-headset",
+      "photoLabel": "Модель на сайте MCHOSE",
+      "guidePick": null,
+      "status": "candidate"
+    },
+    {
+      "id": "mchose-x9-black",
+      "name": "MCHOSE X9",
+      "category": "audio",
+      "subtype": "headset",
+      "revision": "X9 · Black · HW-X9-2",
+      "demo": false,
+      "image": null,
+      "tier": null,
+      "tierNote": null,
+      "params": {
+        "linkType": "Беспроводная",
+        "connection": "2,4 ГГц, Bluetooth 5.3, провод",
+        "driver": "53 мм, алюминиевое напыление",
+        "microphone": "Круговой захват, шумоподавление",
+        "micRange": "100 Гц – 8 кГц",
+        "weight": "Около 300 г без микрофона и приёмника",
+        "frequency": "20 Гц – 20 кГц",
+        "impedance": "32 Ом ±15%",
+        "battery": "2000 мА·ч",
+        "runtime": "До 130 ч по 2,4 ГГц, до 200 ч по Bluetooth",
+        "chip": "C-Media"
+      },
+      "offers": [
+        {
+          "shop": "Ozon",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null,
+          "url": "https://www.ozon.ru/product/mchose-naushniki-s-mikrofonom-mchose-x9-bluetooth-usb-type-c-chernyy-5774170698/",
+          "snapshot": 3938,
+          "snapshotLabel": "ноя. 2026"
+        },
+        {
+          "shop": "Wildberries",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        },
+        {
+          "shop": "DNS",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        },
+        {
+          "shop": "Авито",
+          "condition": "used",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        }
+      ],
+      "pros": "В комплекте есть сменные сетчатые амбушюры.",
+      "cons": "По радиоканалу заявлено на 70 ч меньше работы, чем по Bluetooth.",
+      "defects": null,
+      "warning": null,
+      "editor": false,
+      "sources": [
+        "MCHOSE",
+        "Ozon"
+      ],
+      "checkedAt": "2026-12-15",
+      "reviewAuthor": null,
+      "productUrl": "https://www.mchose.store/products/mchose-x9-wireless-gaming-headset",
+      "photoUrl": "https://www.mchose.store/products/mchose-x9-wireless-gaming-headset",
+      "photoLabel": "Модель на сайте MCHOSE",
+      "guidePick": null,
+      "status": "candidate"
+    },
+    {
+      "id": "mchose-v9-turbo-plus-black-gold",
+      "name": "MCHOSE V9 Turbo+",
+      "category": "audio",
+      "subtype": "headset",
+      "revision": "Turbo+ · Black Gold · магнитная станция",
+      "demo": false,
+      "image": null,
+      "tier": null,
+      "tierNote": null,
+      "params": {
+        "linkType": "Беспроводная",
+        "connection": "2,4 ГГц, Bluetooth, провод",
+        "driver": "60 мм, композитная мембрана",
+        "microphone": "Всенаправленный с шумоподавлением",
+        "weight": "Около 320 г без микрофона",
+        "frequency": "20 Гц – 20 кГц",
+        "impedance": "32 Ом ±15%",
+        "battery": "2000 мА·ч",
+        "runtime": "До 160 ч по 2,4 ГГц, до 200 ч по Bluetooth",
+        "charging": "Магнитная станция с RGB",
+        "platforms": "ПК, PS4/5, Switch, мобильные устройства"
+      },
+      "offers": [
+        {
+          "shop": "Ozon",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null,
+          "url": "https://www.ozon.ru/product/mchose-naushniki-s-mikrofonom-v9-turbo-s-mikrofonom-bluetooth-radiokanal-usb-type-c-bluetooth-6006794385/",
+          "snapshot": 6618,
+          "snapshotLabel": "ноя. 2026"
+        },
+        {
+          "shop": "Wildberries",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        },
+        {
+          "shop": "DNS",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        },
+        {
+          "shop": "Авито",
+          "condition": "used",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        }
+      ],
+      "pros": "Можно заряжать на подставке и контролировать свой голос в наушниках.",
+      "cons": "Даже без микрофона весит около 320 г.",
+      "defects": null,
+      "warning": null,
+      "editor": false,
+      "sources": [
+        "MCHOSE",
+        "Ozon"
+      ],
+      "checkedAt": "2026-12-15",
+      "reviewAuthor": null,
+      "productUrl": "https://www.mchose.store/products/mchose-v9-turbo-magnetic-wireless-gaming-headset",
+      "photoUrl": "https://www.mchose.store/products/mchose-v9-turbo-magnetic-wireless-gaming-headset",
+      "photoLabel": "Модель на сайте MCHOSE",
+      "guidePick": null,
+      "status": "candidate"
+    },
+    {
+      "id": "atk-n9-v2-ultimate-black",
+      "name": "ATK Neptune N9 V2 Ultimate",
+      "category": "audio",
+      "subtype": "headset",
+      "revision": "V2 Ultimate · Midnight Black",
+      "demo": false,
+      "image": null,
+      "tier": null,
+      "tierNote": null,
+      "params": {
+        "linkType": "Беспроводная",
+        "connection": "2,4 ГГц, Bluetooth 5.3, USB, 3,5 мм",
+        "driver": "53 мм, титановое напыление",
+        "microphone": "Съёмный, 10 мм, всенаправленный",
+        "weight": "Около 283 г",
+        "battery": "1500 мА·ч",
+        "runtime": "До 130 ч по Bluetooth при громкости 50%",
+        "tips": "Пена с памятью и искусственная кожа",
+        "platforms": "ПК, Android, iOS, Switch, PS4/5",
+        "mode": "Виртуальный 7.1, ATK HUB 3.0"
+      },
+      "offers": [
+        {
+          "shop": "Ozon",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null,
+          "url": "https://www.ozon.ru/product/atk-naushniki-s-mikrofonom-neptune-n9-v2-ultimate-bluetooth-radiokanal-usb-type-c-chernyy-6260881851/",
+          "snapshot": 4184,
+          "snapshotLabel": "ноя.–дек. 2026"
+        },
+        {
+          "shop": "Wildberries",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        },
+        {
+          "shop": "DNS",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        },
+        {
+          "shop": "Авито",
+          "condition": "used",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        }
+      ],
+      "pros": "Четыре способа подключения, включая проводной режим через 3,5 мм.",
+      "cons": "Заявленные 130 ч измерены по Bluetooth. Для режима 2,4 ГГц отдельной цифры нет.",
+      "defects": null,
+      "warning": null,
+      "editor": false,
+      "sources": [
+        "ATK",
+        "Ozon"
+      ],
+      "checkedAt": "2026-12-15",
+      "reviewAuthor": null,
+      "productUrl": "https://www.atk.store/products/atk-neptune-n9-v2-esports-gaming-wireless-headset/",
+      "photoUrl": "https://www.atk.store/products/atk-neptune-n9-v2-esports-gaming-wireless-headset/",
+      "photoLabel": "Модель на сайте ATK",
+      "guidePick": null,
+      "status": "candidate"
+    },
+    {
+      "id": "atk-neptune-n9-pro-black",
+      "name": "ATK Neptune N9 Pro",
+      "category": "audio",
+      "subtype": "headset",
+      "revision": "N9 Pro · первое поколение · Black",
+      "demo": false,
+      "image": null,
+      "tier": "D",
+      "tierNote": "SAYO · апрель 2026 · 💀💀💀",
+      "params": {
+        "linkType": "Беспроводная",
+        "connection": "2,4 ГГц, Bluetooth 5.3, USB-C, 3,5 мм",
+        "driver": "53 мм",
+        "microphone": "Съёмный, с подавлением шума",
+        "mode": "Пространственный звук",
+        "battery": "1500 мА·ч по данным серии N9"
+      },
+      "offers": [
+        {
+          "shop": "Ozon",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null,
+          "url": "https://www.ozon.ru/product/naushniki-igrovye-besprovodnye-atk-neptune-n9-pro-2-4g-bluetooth-5-3-usb-type-c-3-5-mm-semnyy-5863950418/",
+          "snapshot": 5355,
+          "snapshotLabel": "ноя. 2026"
+        },
+        {
+          "shop": "Wildberries",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        },
+        {
+          "shop": "DNS",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        },
+        {
+          "shop": "Авито",
+          "condition": "used",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        }
+      ],
+      "pros": "Есть аналоговый вход и подключение по радиоканалу.",
+      "cons": "Автор аудиолиста SAYO критикует звучание первого поколения Pro и Ultra.",
+      "defects": null,
+      "warning": "SAYO не рекомендует N9 Pro первого поколения из-за звучания.",
+      "editor": false,
+      "sources": [
+        "ATK",
+        "Ozon",
+        "Device buying guide",
+        "SAYO RU Community"
+      ],
+      "checkedAt": "2026-12-15",
+      "reviewAuthor": "SAYO RU Community",
+      "productUrl": "https://www.atk.store/products/atk-neptune-n9-esports-gaming-wireless-headset",
+      "photoUrl": "https://www.atk.store/products/atk-neptune-n9-esports-gaming-wireless-headset",
+      "photoLabel": "Модель на сайте ATK",
+      "guidePick": null,
+      "status": "candidate"
+    },
+    {
+      "id": "eksa-e900-pro-black-red",
+      "name": "EKSA E900 Pro",
+      "category": "audio",
+      "subtype": "headset",
+      "revision": "E900 Pro · чёрно-красная · ревизия не указана",
+      "demo": false,
+      "image": null,
+      "tier": null,
+      "tierNote": null,
+      "params": {
+        "linkType": "Проводная",
+        "connection": "USB или 3,5 мм",
+        "driver": "50 мм по карточке продавца",
+        "microphone": "Съёмный",
+        "cable": "Съёмные USB и 3,5 мм",
+        "mode": "Стерео, виртуальный 7.1 через USB",
+        "lighting": "Светодиодная"
+      },
+      "offers": [
+        {
+          "shop": "Ozon",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null,
+          "url": "https://www.ozon.ru/product/professionalnaya-igrovaya-garnitura-e900-pro-virtualnyy-obemnyy-zvuk-7-1-semnyy-mikrofon-50-5554327276/",
+          "snapshot": 3324,
+          "snapshotLabel": "дек. 2026"
+        },
+        {
+          "shop": "Wildberries",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        },
+        {
+          "shop": "DNS",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        },
+        {
+          "shop": "Авито",
+          "condition": "used",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        }
+      ],
+      "pros": "Оба кабеля можно заменить отдельно от гарнитуры.",
+      "cons": "Для настройки виртуального 7.1 нужен драйвер.",
+      "defects": null,
+      "warning": null,
+      "editor": false,
+      "sources": [
+        "EKSA",
+        "Ozon"
+      ],
+      "checkedAt": "2026-12-15",
+      "reviewAuthor": null,
+      "productUrl": "https://www.eksa.net/pages/e900-pro",
+      "photoUrl": "https://www.eksa.net/pages/e900-pro",
+      "photoLabel": "Модель на сайте EKSA",
+      "guidePick": null,
+      "status": "candidate"
+    },
+    {
+      "id": "moondrop-quark2-usbc",
+      "name": "MOONDROP Quark 2",
+      "category": "audio",
+      "subtype": "iem",
+      "revision": "Quark 2 DSP · USB-C",
+      "demo": false,
+      "image": null,
+      "tier": "A",
+      "tierNote": "SAYO · апрель 2026 · 🌟🌟",
+      "params": {
+        "connection": "USB-C",
+        "driver": "Динамический, композитная мембрана с куполом LCP",
+        "frequency": "20 Гц – 20 кГц",
+        "mode": "Цифровая коррекция звука (DSP)",
+        "sampling": "Декодирование до 32 бит / 384 кГц",
+        "cable": "Несъёмный"
+      },
+      "offers": [
+        {
+          "shop": "Ozon",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        },
+        {
+          "shop": "Wildberries",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        },
+        {
+          "shop": "DNS",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        },
+        {
+          "shop": "Авито",
+          "condition": "used",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        }
+      ],
+      "pros": "Встроенное преобразование цифрового сигнала, есть настройка звука.",
+      "cons": "Нельзя подключить напрямую к выходу 3,5 мм.",
+      "defects": null,
+      "warning": null,
+      "editor": false,
+      "sources": [
+        "MOONDROP",
+        "Device buying guide",
+        "SAYO RU Community"
+      ],
+      "checkedAt": "2026-12-15",
+      "reviewAuthor": "SAYO RU Community",
+      "productUrl": "https://moondroplab.com/en-products/quark2",
+      "photoUrl": "https://moondroplab.com/en-products/quark2",
+      "photoLabel": "Модель на сайте MOONDROP",
+      "guidePick": null,
+      "status": "candidate",
+      "guidePrice": {
+        "amount": 1340,
+        "label": "04.2026 · модель",
+        "cell": "B17"
+      }
+    },
+    {
+      "id": "7hz-crinacle-zero-2-35",
+      "name": "7Hz × Crinacle Zero:2",
+      "category": "audio",
+      "subtype": "iem",
+      "revision": "Zero:2 · 3,5 мм без микрофона",
+      "demo": false,
+      "image": null,
+      "tier": "SS",
+      "tierNote": "SAYO · апрель 2026 · 👑👑👑",
+      "params": {
+        "connection": "3,5 мм",
+        "driver": "10 мм, динамический, полимер и металл",
+        "frequency": "10 Гц – 20 кГц",
+        "impedance": "32 Ом",
+        "cable": "Съёмный, 2-pin 0,78 мм",
+        "microphone": "Нет в данной версии"
+      },
+      "offers": [
+        {
+          "shop": "Ozon",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        },
+        {
+          "shop": "Wildberries",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        },
+        {
+          "shop": "DNS",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        },
+        {
+          "shop": "Авито",
+          "condition": "used",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        }
+      ],
+      "pros": "Кабель можно заменить. В гиде SAYO отмечены комплектные насадки.",
+      "cons": "В выбранном исполнении нет микрофона.",
+      "defects": null,
+      "warning": null,
+      "editor": false,
+      "sources": [
+        "Linsoul",
+        "Device buying guide",
+        "SAYO RU Community"
+      ],
+      "checkedAt": "2026-12-15",
+      "reviewAuthor": "SAYO RU Community",
+      "productUrl": "https://www.linsoul.com/products/7hz-x-crinacle-zero-2",
+      "photoUrl": "https://www.linsoul.com/products/7hz-x-crinacle-zero-2",
+      "photoLabel": "Карточка на Linsoul",
+      "guidePick": null,
+      "status": "candidate",
+      "guidePrice": {
+        "amount": 1850,
+        "label": "04.2026 · модель",
+        "cell": "B22"
+      }
+    },
+    {
+      "id": "kiwi-ears-cadenza-verse",
+      "name": "Kiwi Ears Cadenza",
+      "category": "audio",
+      "subtype": "iem",
+      "revision": "Оригинальная Cadenza · Verse · 3,5 мм",
+      "demo": false,
+      "image": null,
+      "tier": "A",
+      "tierNote": "SAYO · апрель 2026 · 🌟🌟",
+      "params": {
+        "connection": "3,5 мм",
+        "driver": "10 мм, динамический, бериллиевая мембрана",
+        "frequency": "20 Гц – 20 кГц",
+        "impedance": "32 Ом",
+        "cable": "Съёмный, 2-pin 0,78 мм",
+        "case": "Медицинская смола",
+        "tips": "Девять пар насадок"
+      },
+      "offers": [
+        {
+          "shop": "Ozon",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        },
+        {
+          "shop": "Wildberries",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        },
+        {
+          "shop": "DNS",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        },
+        {
+          "shop": "Авито",
+          "condition": "used",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        }
+      ],
+      "pros": "Девять пар насадок для подбора посадки, сменный кабель.",
+      "cons": "Для телефона без выхода 3,5 мм потребуется переходник.",
+      "defects": null,
+      "warning": null,
+      "editor": false,
+      "sources": [
+        "Kiwi",
+        "Device buying guide",
+        "SAYO RU Community"
+      ],
+      "checkedAt": "2026-12-15",
+      "reviewAuthor": "SAYO RU Community",
+      "productUrl": "https://kiwiears.com/products/kiwi-ears-cadenza",
+      "photoUrl": "https://kiwiears.com/products/kiwi-ears-cadenza",
+      "photoLabel": "Модель на сайте Kiwi",
+      "guidePick": null,
+      "status": "candidate",
+      "guidePrice": {
+        "amount": 2500,
+        "label": "04.2026 · модель",
+        "cell": "B25"
+      }
+    },
+    {
+      "id": "simgot-em6l-35",
+      "name": "SIMGOT EM6L",
+      "category": "audio",
+      "subtype": "iem",
+      "revision": "EM6L · 3,5 мм",
+      "demo": false,
+      "image": null,
+      "tier": "A",
+      "tierNote": "SAYO · апрель 2026 · 🌟🌟",
+      "params": {
+        "connection": "3,5 мм",
+        "driver": "Один динамический 8 мм и четыре арматурных на канал",
+        "frequency": "8 Гц – 40 кГц, эффективный диапазон 20 Гц – 20 кГц",
+        "impedance": "26 Ом ±15% при 1 кГц",
+        "cable": "Съёмный, QDC 0,78 мм",
+        "sensitivity": "119 дБ/В при 1 кГц"
+      },
+      "offers": [
+        {
+          "shop": "Ozon",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        },
+        {
+          "shop": "Wildberries",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        },
+        {
+          "shop": "DNS",
+          "condition": "new",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        },
+        {
+          "shop": "Авито",
+          "condition": "used",
+          "status": "missing",
+          "amount": null,
+          "checkedAt": null
+        }
+      ],
+      "pros": "Сменный кабель, отдельные излучатели для разных участков диапазона.",
+      "cons": "Автор гида SAYO отмечает разброс звучания между экземплярами.",
+      "defects": "В гиде SAYO описано отклеивание звуководов. Доля таких экземпляров неизвестна.",
+      "warning": null,
+      "editor": false,
+      "sources": [
+        "Linsoul",
+        "Device buying guide",
+        "SAYO RU Community"
+      ],
+      "checkedAt": "2026-12-15",
+      "reviewAuthor": "SAYO RU Community",
+      "productUrl": "https://www.linsoul.com/products/simgot-em6l",
+      "photoUrl": "https://www.linsoul.com/products/simgot-em6l",
+      "photoLabel": "Карточка на Linsoul",
+      "guidePick": null,
+      "status": "candidate",
+      "guidePrice": {
+        "amount": 8000,
+        "label": "04.2026 · модель",
+        "cell": "B30"
+      }
     }
   ]
 }

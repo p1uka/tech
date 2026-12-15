@@ -148,7 +148,21 @@ function options() {
 const attribute = (d,k) => k==='subtype' ? catalog.audioTypes[d.subtype] : d.params[k];
 function baseItems() {
   if (shared) return [...sharedIds].map(id=>byId.get(id)).filter(Boolean);
-  if (term()) return catalog.devices.filter(d=>d.demo===(mode==='demo') && [d.name,d.revision].some(v=>v.toLocaleLowerCase('ru').includes(term())));
+  // Собираем поисковую строку из названия, версии и обоих названий типа.
+  // Например, «гарнитура», «гарнитуры» и «гарнитура H9» находят нужные модели.
+  if (term()) {
+    const words=term().split(/\s+/);
+    return catalog.devices.filter(d=>{
+      if (d.demo!==(mode==='demo')) return false;
+      const keywords=[d.name,d.revision,catalog.types[d.subtype],catalog.audioTypes[d.subtype],d.params.linkType]
+        .filter(Boolean).join(' ').toLocaleLowerCase('ru');
+      // «Проводная» входит в слово «беспроводная», поэтому тип сверяем целиком.
+      return words.every(word=>{
+        if (word==='проводная' || word==='беспроводная') return d.params.linkType?.toLocaleLowerCase('ru')===word;
+        return keywords.includes(word);
+      });
+    });
+  }
   if (view==='profile') return [];
   const saved={compare,kit,favorite:favorites()}[view];
   if (saved) return [...saved].map(id=>byId.get(id)).filter(Boolean);

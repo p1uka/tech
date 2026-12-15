@@ -81,7 +81,7 @@ function details(d,labels) {
   const notes = [['+ Плюсы',d.pros || 'Нет данных'],['− Минусы',d.cons || 'Нет данных'],['Брак',d.defects || 'Нет данных']];
   const credit=d.photoLicense?` · <a href="${escape(d.photoLicense.source)}" target="_blank" rel="noopener noreferrer">Источник фото</a> · <a href="${escape(d.photoLicense.url)}" target="_blank" rel="noopener noreferrer">${escape(d.photoLicense.name)}</a> · уменьшено, WebP`:'';
   return `<dl class="spec-list">${specs}</dl><div class="prices">${prices}</div>${related}<div class="notes">${notes.map(([h,v])=>`<div><strong>${h}</strong><p>${escape(v)}</p></div>`).join('')}</div>${credit?`<p class="verify">${escape(d.photoCredit)}${credit}</p>`:''}
-    ${d.demo?'':`<p class="verify">${escape(d.revision)}${d.guidePick?' · Выбор гида: '+escape(d.guidePick):''} · Проверено ${date(d.checkedAt)}${d.reviewAuthor?' · Источник: '+escape(d.reviewAuthor):''}${d.photoCredit && !d.photoLicense?' · Фото: '+escape(d.photoCredit):''}${d.productUrl?` · <a href="${escape(d.productUrl)}" target="_blank" rel="noopener noreferrer">У производителя</a>`:''}</p>`}`;
+    ${d.demo?'':`<p class="verify">${escape(d.revision)}${d.guidePick?' · Выбор гида: '+escape(d.guidePick):''} · Проверено ${date(d.checkedAt)}${d.reviewAuthor?' · Источник: '+escape(d.reviewAuthor):''}${d.photoCredit && !d.photoLicense?' · Фото: '+escape(d.photoCredit):''}${d.productUrl?` · <a href="${escape(d.productUrl)}" target="_blank" rel="noopener noreferrer">${d.productUrl.includes('linsoul.com/')?'У дистрибьютора':'У производителя'}</a>`:''}</p>`}`;
 }
 export function card(d, ctx) {
   const expanded=ctx.expanded.has(d.id);
@@ -97,8 +97,16 @@ export function card(d, ctx) {
     field('kit',`Комплект · ${d.name}`,ctx.kit.has(d.id)?'added':'add',ctx.kit.has(d.id))
   ].join('');
   const photoLabel=escape(d.photoLabel || 'Фото производителя');
+  // У моделей без локального фото показываем две характеристики прямо в сетке.
+  // В сравнении и раскрытой карточке используются те же значения из каталога.
+  const highlights=d.subtype==='headset' ? ['connection','microphone'] : ['connection','driver'];
   const photo=d.image
     ? `<button class="photo-box" ${attrs} aria-label="Подробности · ${title}"><img src="/tech/${escape(d.image)}" alt="${title}"></button>`
+    : d.category==='audio' && highlights.every(k=>d.params[k])
+    ? `<div class="photo-box audio-summary">
+        <dl>${highlights.map(k=>`<div><dt>${escape(ctx.catalog.labels[k])}</dt><dd>${escape(d.params[k])}</dd></div>`).join('')}</dl>
+        <a href="${escape(d.photoUrl || d.productUrl)}" target="_blank" rel="noopener noreferrer" aria-label="${photoLabel} · ${title}">${photoLabel} ↗</a>
+      </div>`
     : `<a class="photo-box official-photo" href="${escape(d.photoUrl || d.productUrl)}" target="_blank" rel="noopener noreferrer" aria-label="${photoLabel} · ${title}"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M3 8a2 2 0 0 1 2-2h3l1.5-2h5L16 6h3a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/><circle cx="12" cy="12.5" r="3.5"/></svg><span>${photoLabel} ↗</span></a>`;
   return `<article class="entry" data-id="${d.id}" data-type="${escape(d.subtype)}" data-tier="${escape(d.tier)}"><div class="record">
     ${photo}
