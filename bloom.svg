@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1080" preserveAspectRatio="xMidYMin slice" fill="none">
+  <title>Переливы света на тёмном фоне</title>
+  <defs>
+    <linearGradient id="veil" x1="520" y1="330" x2="1650" y2="10" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#958aff" stop-opacity="0"/>
+      <stop offset=".38" stop-color="#af7eff" stop-opacity=".10"/>
+      <stop offset=".69" stop-color="#e790c3" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#ffcece" stop-opacity=".06"/>
+    </linearGradient>
+    <linearGradient id="film" x1="700" y1="180" x2="1500" y2="352" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9a80ff" stop-opacity="0"/>
+      <stop offset=".3" stop-color="#ffb5d7" stop-opacity=".16"/>
+      <stop offset=".65" stop-color="#ff97b2" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#bfaeff" stop-opacity=".05"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="638" y1="220" x2="1500" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8288ff" stop-opacity="0"/>
+      <stop offset=".28" stop-color="#d0a6ff" stop-opacity=".45"/>
+      <stop offset=".6" stop-color="#ffe4ea"/>
+      <stop offset="1" stop-color="#fc8aa3" stop-opacity=".1"/>
+    </linearGradient>
+    <linearGradient id="ice" x1="20" x2="700" y1="900" y2="770" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#a497fe" stop-opacity=".4"/>
+      <stop offset=".6" stop-color="#6270ed" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#6270ed" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="soft" x="-35%" y="-70%" width="170%" height="240%"><feGaussianBlur stdDeviation="30"/></filter>
+    <filter id="glow" x="-25%" y="-40%" width="150%" height="180%"><feGaussianBlur stdDeviation="5"/></filter>
+    <path id="curve" d="M470 349C950 336 1101 17 1309 119C1464 196 1529 292 1710 256"/>
+    <path id="swirl" d="M472 350C976 305 1143 431 1442 -65"/>
+  </defs>
+  <path d="M320 292C667 326 937 322 1137 145C1290 10 1540 212 1700 309L1700 425C1470 294 1312 52 1142 210C901 422 634 275 320 292Z" fill="url(#veil)" filter="url(#soft)"/>
+  <path d="M470 349C950 336 1101 17 1309 119C1464 196 1529 292 1710 256L1710 414C1443 417 1352 134 1219 134C1026 134 818 397 470 349Z" fill="url(#veil)"/>
+  <use href="#curve" stroke="url(#edge)" stroke-width="8" opacity=".53" filter="url(#glow)"/>
+  <use href="#curve" stroke="url(#edge)" stroke-width="1.25" opacity=".75"/>
+  <path d="M472 350C976 305 1143 431 1442 -65L1697 -65C1422 582 939 206 472 350Z" fill="url(#film)"/>
+  <use href="#swirl" stroke="url(#edge)" stroke-width="17" opacity=".33" filter="url(#glow)"/>
+  <use href="#swirl" stroke="url(#edge)" stroke-width="1.25" opacity=".86"/>
+  <path d="M530 361C1102 268 1152 489 1531 -65" stroke="url(#edge)" opacity=".34"/>
+  <path d="M590 380C989 247 1302 535 1692 -56" stroke="url(#edge)" opacity=".5"/>
+  <path d="M-112 284C275 312 210 920 709 901C184 956 141 410-112 458Z" fill="url(#ice)" filter="url(#soft)"/>
+  <path d="M-75 320C255 362 170 902 603 916C304 958 139 712-75 595Z" fill="url(#ice)" opacity=".6"/>
+  <path d="M-75 320C255 362 170 902 603 916" stroke="url(#ice)"/>
+</svg>

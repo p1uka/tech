@@ -1,16 +1,18 @@
 <!doctype html>
-<html lang="ru">
+<html lang="ru" data-static>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101014">
+  <meta name="theme-color" content="#14121f">
   <title>Каталог периферии · Tech</title>
   <link rel="icon" href="/tech/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/tech/style.css">
-  <script type="module" src="/tech/app.js"></script>
+  <link rel="stylesheet" href="/tech/style.css?v=9d66c49b4c">
+  <script type="module" src="/tech/app.js?v=9d66c49b4c"></script>
 </head>
 <body>
   <a class="skip" href="#content">К содержанию</a>
+  <!-- Свет и лепестки движутся на отдельных слоях за каталогом. -->
+  <div class="atmosphere" aria-hidden="true"></div>
   <div class="blossoms" aria-hidden="true"></div>
   <div class="shell">
     <header>
@@ -20,17 +22,69 @@
           <path d="M0 29 18 4h13L13 29z"/><path d="M18 29 36 4h12L30 29z"/>
         </svg>
       </a>
-      <div class="search-wrap"><label class="search"><span data-icon="search"></span><input id="query" type="search" aria-label="Поиск по моделям" placeholder="Поиск по моделям" autocomplete="off"></label></div>
+      <div class="search-wrap"><label class="search"><span data-icon="search"></span><input id="query" type="search" aria-label="Поиск по моделям" placeholder="Поиск по модели или характеристикам" autocomplete="off" aria-keyshortcuts="/"><kbd aria-hidden="true">/</kbd></label></div>
       <nav id="tools" aria-label="Личные разделы"></nav>
     </header>
     <main id="content" tabindex="-1" aria-busy="true">
-      <div class="toolbar"><h1 id="heading">Каталог периферии</h1><div id="options"></div></div>
+      <div class="toolbar">
+        <div class="heading-wrap">
+          <h1 id="heading">Каталог периферии</h1>
+          <div class="metadata"><span id="results-count" role="status" aria-atomic="true"></span><span id="date-stamp"></span>
+            <button type="button" id="motion" aria-pressed="false" aria-label="Анимация сайта" hidden>Анимация</button></div>
+        </div>
+        <div id="options"></div>
+      </div>
       <nav id="tabs" aria-label="Каталог"></nav>
       <div id="filters"></div><div id="results"></div>
     </main>
     <footer><div id="credits"></div><span id="demo-foot"></span></footer>
   </div>
   <div id="notice" role="status" aria-live="polite"></div>
+  <dialog id="selection-guide" aria-labelledby="guide-title">
+    <div class="panel-top">
+      <h2 id="guide-title">Как выбрать</h2>
+      <button class="control" id="close-guide" aria-label="Закрыть памятку" autofocus></button>
+    </div>
+    <div class="guide-body">
+      <details data-topic="mice">
+        <summary>Как понять, подойдёт ли мышь?</summary>
+        <p>Возьми свою мышь за точку отсчёта. Если ладони не хватает опоры, посмотри на высоту и положение спинки. Если неудобно поднимать корпус, сравни ширину и изгиб боковин.</p>
+        <p>В гиде на форму приходится 35% оценки, на цену 20%, на качество 15%. Сенсор и электроника, клики и масса получают по 10%.</p>
+      </details>
+      <details data-topic="mech">
+        <summary>Что проверить у механической клавиатуры?</summary>
+        <p>Вспомни, как часто пользуешься стрелками, рядом F1–F12 и цифровым блоком. Затем послушай пробел и Enter. Они лучше коротких клавиш выдают дребезг стабилизаторов.</p>
+        <p>Авторы дают по 30% сборке и ощущениям от печати вместе со звуком, по 15% соотношению цены и качества и возможностям доработки. Оставшиеся 10% относятся к особенностям формата.</p>
+      </details>
+      <details data-topic="keys">
+        <summary>Когда полезны магнитные переключатели?</summary>
+        <p>В играх с частой сменой направления пригодится Rapid Trigger. Клавиша сбрасывается при обратном движении пальца. Для набора текста проверь, можно ли сохранить другой профиль с более глубоким срабатыванием.</p>
+        <p>В гиде по магнитным клавиатурам по 40% дают общему впечатлению и качеству, ещё 20% приходится на цену.</p>
+      </details>
+      <details data-topic="audio">
+        <summary>Как сравнивать наушники?</summary>
+        <p>Послушай один знакомый трек на одинаковой громкости. У внутриканальных попробуй насадки двух размеров. У полноразмерных проверь прижим с очками и то, насколько звук слышен окружающим. Для звонков послушай запись микрофона.</p>
+        <p>Звёзды в гиде учитывают звук, цену и контроль качества. Три короны означают лучший выбор в своём ценовом сегменте по мнению автора.</p>
+      </details>
+      <details data-topic="all">
+        <summary>Что означают буквы и цены?</summary>
+        <p>Буква передаёт мнение авторов на дату составления гида. Сравнивай похожие устройства в одном бюджете. Для аудио короны соответствуют SS, три звезды — S, две — A, одна — B. Прочерк означает C, отрицательная оценка — D.</p>
+        <p>Сумма с магазином относится к указанной дате. «Снимок» — сохранённое предложение. «Ориентир гида» — историческая цена или диапазон. Звёздочка рядом с датой означает, что есть уточнение к версии. Оно указано в панели.</p>
+        <p>«Выбор гида» — подборка по отметкам и оценкам авторов. Из добавленных моделей сюда попадают мыши со звёздочкой, механика с оценкой от S+ и аудио с тремя звёздами или коронами.</p>
+        <p>Фильтр бюджета учитывает пересечение диапазонов. Цены в долларах в рублёвый расчёт не входят. Схемы условны, цвет и расположение отдельных клавиш могут отличаться.</p>
+      </details>
+      <p class="guide-foot">Критерии взяты из <a id="guide-source" target="_blank" rel="noopener noreferrer">гида SAYO ↗</a>. Даты и ссылки на конкретные строки есть в карточках.</p>
+    </div>
+  </dialog>
+  <dialog id="device-panel" aria-labelledby="device-title">
+    <div class="panel-top">
+      <span id="panel-label">Об устройстве</span>
+      <button class="control" id="close-panel" aria-label="Закрыть" autofocus></button>
+    </div>
+    <div id="panel-body"></div>
+    <div id="panel-tools" aria-label="Действия с устройством"></div>
+    <div id="panel-status" role="status"></div>
+  </dialog>
   <noscript>Для поиска и сравнения устройств включи JavaScript.</noscript>
 </body>
 </html>
