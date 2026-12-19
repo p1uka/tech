@@ -1,5 +1,5 @@
-import { drawingLibrary } from './illustrations.js?v=9d66c49b4c';
-import { escape, icon, button, field, choice, date, displayAmount, fitsBudget, panelContent, deviceActions, listing, comparison, kitBar } from './catalog-ui.js?v=9d66c49b4c';
+import { drawingLibrary } from './illustrations.js?v=1215a1be2f';
+import { escape, icon, button, field, choice, date, displayAmount, fitsBudget, panelContent, deviceActions, listing, comparison, kitBar } from './catalog-ui.js?v=1215a1be2f';
 
 const el = id => document.getElementById(id);
 const query = el('query');
@@ -54,7 +54,7 @@ positions.forEach((x, i) => {
 
 async function loadCatalog() {
   try {
-    const response = await fetch('/tech/catalog.json?v=9d66c49b4c');
+    const response = await fetch('/tech/catalog.json?v=1215a1be2f');
     if (!response.ok) throw new Error('Каталог недоступен');
     return await response.json();
   } catch (error) {
@@ -70,7 +70,7 @@ const staticSite=document.documentElement.hasAttribute('data-static') || locatio
 const demoHost=!staticSite && ['127.0.0.1','localhost','[::1]'].includes(location.hostname);
 if (demoHost) {
   try {
-    const response=await fetch('/tech/demo/catalog.json?v=9d66c49b4c');
+    const response=await fetch('/tech/demo/catalog.json?v=1215a1be2f');
     if (response.ok && response.headers.get('content-type')?.includes('application/json')) catalog.devices.push(...await response.json());
   } catch { /* Демонстрационные данные доступны только на локальном стенде. */ }
 }

@@ -1,4 +1,4 @@
-import { illustration } from './illustrations.js?v=9d66c49b4c';
+import { illustration } from './illustrations.js?v=1215a1be2f';
 
 const paths = {
   all:'<rect x="3" y="3" width="7.2" height="7.2" rx="1.8"/><rect x="13.8" y="3" width="7.2" height="7.2" rx="1.8"/><rect x="3" y="13.8" width="7.2" height="7.2" rx="1.8"/><rect x="13.8" y="13.8" width="7.2" height="7.2" rx="1.8"/>',
