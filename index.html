@@ -1,28 +1,25 @@
 <!doctype html>
-<html lang="ru" data-static>
+<html lang="ru" data-motion="on" data-static>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#14121f">
+  <meta name="theme-color" content="#131316">
   <title>Каталог периферии · Tech</title>
   <link rel="icon" href="/tech/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/tech/style.css?v=1215a1be2f">
-  <script type="module" src="/tech/app.js?v=1215a1be2f"></script>
+  <link rel="stylesheet" href="/tech/style.css?v=3bc25c653c">
+  <script type="module" src="/tech/app.js?v=3bc25c653c"></script>
 </head>
 <body>
   <a class="skip" href="#content">К содержанию</a>
-  <!-- Свет и лепестки движутся на отдельных слоях за каталогом. -->
-  <div class="atmosphere" aria-hidden="true"></div>
   <div class="blossoms" aria-hidden="true"></div>
   <div class="shell">
     <header>
       <a class="brand" href="/tech" aria-label="На главную каталога">
-        <!-- Две полосы из mark.svg появляются по очереди, даже пока грузится каталог. -->
         <svg width="48" height="32" viewBox="0 0 48 32" fill="currentColor" aria-hidden="true">
           <path d="M0 29 18 4h13L13 29z"/><path d="M18 29 36 4h12L30 29z"/>
         </svg>
       </a>
-      <div class="search-wrap"><label class="search"><span data-icon="search"></span><input id="query" type="search" aria-label="Поиск по моделям" placeholder="Поиск по модели или характеристикам" autocomplete="off" aria-keyshortcuts="/"><kbd aria-hidden="true">/</kbd></label></div>
+      <div class="search-wrap"><label class="search"><span data-icon="search"></span><input id="query" type="search" aria-label="Поиск по моделям" placeholder="Модель или характеристика" autocomplete="off" aria-keyshortcuts="/"><kbd aria-hidden="true">/</kbd></label></div>
       <nav id="tools" aria-label="Личные разделы"></nav>
     </header>
     <main id="content" tabindex="-1" aria-busy="true">
@@ -34,7 +31,10 @@
         </div>
         <div id="options"></div>
       </div>
-      <nav id="tabs" aria-label="Каталог"></nav>
+      <div class="catalog-nav">
+        <nav id="tabs" aria-label="Каталог"></nav>
+        <button id="layout" hidden type="button" aria-controls="results"></button>
+      </div>
       <div id="filters"></div><div id="results"></div>
     </main>
     <footer><div id="credits"></div><span id="demo-foot"></span></footer>

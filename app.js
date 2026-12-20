@@ -1,33 +1,24 @@
-import { drawingLibrary } from './illustrations.js?v=1215a1be2f';
-import { escape, icon, button, field, choice, date, displayAmount, fitsBudget, panelContent, deviceActions, listing, comparison, kitBar } from './catalog-ui.js?v=1215a1be2f';
+import { drawingLibrary } from './illustrations.js?v=3bc25c653c';
+import { escape, icon, button, field, choice, date, displayAmount, fitsBudget, panelContent, deviceActions, listing, comparison, kitBar } from './catalog-ui.js?v=3bc25c653c';
 
 const el = id => document.getElementById(id);
 const query = el('query');
-// Zen может передавать сайту системное ограничение анимации. По умолчанию
-// соблюдаем его. Явный выбор посетителя действует только в этом каталоге.
-const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)');
+// Выбор действует до перезагрузки и не влияет на другие окна.
 const motionButton=el('motion');
-const motionKey='tech:v1:motion';
-let preference=null;
-try { preference=localStorage.getItem(motionKey); } catch { /* Хранилище отключено. */ }
-const motionOff=()=>preference==='off' || (preference!=='on' && reducedMotion.matches);
+let paused=false;
+const motionOff=()=>paused;
 function applyMotion(){
   const enabled=!motionOff();
   document.documentElement.dataset.motion=enabled?'on':'off';
   motionButton.hidden=false;
   motionButton.setAttribute('aria-pressed',String(enabled));
-  motionButton.textContent=enabled?'Анимация включена':'Включить анимацию';
+  motionButton.textContent='Анимация';
   motionButton.title=enabled?'Отключить движение фона и панели':'Включить движение фона и панели';
 }
 motionButton.onclick=()=>{
-  preference=motionOff()?'on':'off';
-  try { localStorage.setItem(motionKey,preference); } catch { /* Действует до перезагрузки. */ }
+  paused=!paused;
   applyMotion();
 };
-reducedMotion.addEventListener('change',applyMotion);
-window.addEventListener('storage',e=>{
-  if(e.key===motionKey || e.key===null){ preference=e.newValue; applyMotion(); }
-});
 applyMotion();
 // Библиотека содержит только локальные элементы SVG, без внешних изображений.
 document.body.insertAdjacentHTML('afterbegin',drawingLibrary());
@@ -48,13 +39,13 @@ positions.forEach((x, i) => {
   petal.style.setProperty('--opacity', x < 42 ? 0.21 : 0.32 + i % 3 * 0.1);
   petal.style.setProperty('--fall-time', seconds + 's');
   petal.style.setProperty('--delay', -phase * seconds + 's');
-  petal.style.setProperty('--rest', 86 * phase + '%');
+  petal.style.setProperty('--rest', 32 * phase + '%');
   blossoms.append(petal);
 });
 
 async function loadCatalog() {
   try {
-    const response = await fetch('/tech/catalog.json?v=1215a1be2f');
+    const response = await fetch('/tech/catalog.json?v=3bc25c653c');
     if (!response.ok) throw new Error('Каталог недоступен');
     return await response.json();
   } catch (error) {
@@ -70,7 +61,7 @@ const staticSite=document.documentElement.hasAttribute('data-static') || locatio
 const demoHost=!staticSite && ['127.0.0.1','localhost','[::1]'].includes(location.hostname);
 if (demoHost) {
   try {
-    const response=await fetch('/tech/demo/catalog.json?v=1215a1be2f');
+    const response=await fetch('/tech/demo/catalog.json?v=3bc25c653c');
     if (response.ok && response.headers.get('content-type')?.includes('application/json')) catalog.devices.push(...await response.json());
   } catch { /* Демонстрационные данные доступны только на локальном стенде. */ }
 }
@@ -128,7 +119,9 @@ const modes=[['real','Реальные модели'],['guide','Выбор ги�
 if(latestBatch) modes.splice(1,0,['new','Новое в каталоге']);
 if (hasDemo) modes.push(['demo','Демокаталог']);
 let mode = modes.find(([id])=>id===params.get('mode'))?.[0] || 'real';
-let order = 'editor';
+// Во «Всех» сразу показываем лучшие оценки. Ручная сортировка важнее.
+let order = null;
+const activeOrder=()=>order ?? (view==='all'?'tier':'editor');
 let filters = {};
 let authTab = 'login';
 let authBusy = false;
@@ -317,18 +310,30 @@ function navigation() {
   el('tools').innerHTML=Object.entries(tools).map(([id,[label,key]])=>
     `<button class="tool ${effective===id?'active':''}" aria-label="${label}" title="${label}" data-view="${id}" ${effective===id?'aria-current="page"':''}>${icon(key)}${id==='profile'?'':`<span class="tool-label">${label}</span>`}${counts[id]?`<span class="count">${counts[id]}</span>`:''}</button>`).join('');
 }
+// Меняем только раскладку, сохраняя фокус и выбранные устройства.
+const layoutButton=el('layout');
+function setLayout(grid){
+  el('results').classList.toggle('rows',!grid);
+  layoutButton.title=grid?'Показать списком':'Показать плитками';
+  layoutButton.setAttribute('aria-label',layoutButton.title);
+  layoutButton.innerHTML=icon(grid?'rows':'all')+'<span>'+(grid?'Список':'Плитки')+'</span>';
+}
+// При каждом открытии каталога начинаем с вертикальных карточек.
+setLayout(true);
+layoutButton.onclick=()=>setLayout(el('results').classList.contains('rows'));
 function options() {
   const listHeading={real:'Каталог периферии',new:'Новое в каталоге',guide:'Выбор гида',demo:'Выбор редакции'};
   const heading = term()?'Результаты поиска': shared?'Комплект по ссылке':view==='all'?listHeading[mode]:(tabs[view] || tools[view][0]);
   el('heading').textContent=heading;
   document.title=heading===listHeading.real ? 'Каталог периферии · Tech' : heading+' · Каталог периферии';
   const showOptions=isList() && !shared;
+  layoutButton.hidden=!showOptions;
   el('date-stamp').textContent=showOptions?'Обновлено '+date(catalog.updatedAt):'';
   if (!showOptions) { el('options').replaceChildren(); return; }
-  const sort=[['editor','По умолчанию'],['tier','По оценке'],['cheap','Сначала дешевле'],['expensive','Сначала дороже']];
+  const sort=[['editor','По каталогу'],['tier','По оценке'],['cheap','Сначала дешевле'],['expensive','Сначала дороже']];
   el('options').innerHTML=`<button class="guide-trigger" title="Как выбрать" aria-label="Как выбрать" data-action="guide" aria-haspopup="dialog" aria-controls="selection-guide">${icon('book')}Как выбрать</button>
     ${term()?'':`<select id="mode" aria-label="Версия каталога">${modes.map(([k,v])=>choice(k,v,mode)).join('')}</select>`}
-    <label class="sorting">${icon('sort')}<select id="order" aria-label="Сортировка">${sort.map(([k,v])=>choice(k,v,order)).join('')}</select></label>`;
+    <label class="sorting">${icon('sort')}<select id="order" aria-label="Сортировка">${sort.map(([k,v])=>choice(k,v,activeOrder())).join('')}</select></label>`;
 }
 // Пишем «мышь», «мыши», «механика» или название переключателей.
 // Дефисы и пробелы в названии не должны мешать поиску модели WF-1000XM5.
@@ -382,9 +387,14 @@ function visible(items) {
   const {min,max,...facets}=filters;
   const filtered=items.filter(d=>fitsBudget(d,min,max) &&
     Object.entries(facets).every(([k,v])=>!v || attribute(d,k)===v));
+  const order=activeOrder();
   if (!isList() || order==='editor') return filtered;
   const priceSort=order==='cheap'||order==='expensive';
-  const rank=d=>priceSort?displayAmount(d):d[order]==null?null:catalog.tiers.indexOf(d[order]);
+  const rank=d=>{
+    if (priceSort) return displayAmount(d);
+    const index=catalog.tiers.indexOf(d.tier);
+    return index<0?null:index;
+  };
   return filtered.sort((a,b)=>{
     const x=rank(a), y=rank(b);
     if (x==null || y==null) return Number(x==null)-Number(y==null);

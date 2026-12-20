@@ -1,6 +1,7 @@
-import { illustration } from './illustrations.js?v=1215a1be2f';
+import { illustration } from './illustrations.js?v=3bc25c653c';
 
 const paths = {
+  rows:'<path d="M4 5h16M4 12h16M4 19h16"/>',
   all:'<rect x="3" y="3" width="7.2" height="7.2" rx="1.8"/><rect x="13.8" y="3" width="7.2" height="7.2" rx="1.8"/><rect x="3" y="13.8" width="7.2" height="7.2" rx="1.8"/><rect x="13.8" y="13.8" width="7.2" height="7.2" rx="1.8"/>',
   mice:'<rect x="5.1" y="2" width="13.8" height="20" rx="6.8"/><path d="M12 6v3.7"/>',
   audio:'<path d="M3 16v-4a9 9 0 0 1 18 0v4"/><rect x="3" y="12" width="4.8" height="8.5" rx="2.2"/><rect x="16.2" y="12" width="4.8" height="8.5" rx="2.2"/>',
@@ -43,10 +44,10 @@ export function choice(value,label,selected) {
 export const field = (action, label, key, selected=false) => `<button type="button" class="control ${selected?'selected':''}" data-action="${action}" aria-label="${escape(label)}" title="${escape(label)}" aria-pressed="${selected}">${icon(key)}</button>`;
 
 const stores = {
-  Ozon: {label:'Ozon', key:'ozon', mark:'OZON', search:'https://www.ozon.ru/search/?text='},
+  Ozon: {label:'Ozon', key:'ozon', mark:'Ozon', search:'https://www.ozon.ru/search/?text='},
   Wildberries: {label:'Wildberries', key:'wb', mark:'WB', search:'https://www.wildberries.ru/catalog/0/search.aspx?search='},
   DNS: {label:'DNS', key:'dns', mark:'DNS', search:'https://www.dns-shop.ru/search/?q='},
-  Авито: {label:'Авито', key:'avito', mark:'<i></i><i></i><i></i><i></i>', search:'https://www.avito.ru/rossiya?q='},
+  Авито: {label:'Авито', key:'avito', mark:'Авито', search:'https://www.avito.ru/rossiya?q='},
   'Dr.Head': {label:'Dr.Head', key:'drhead', mark:'DH', search:'https://doctorhead.ru/search/?q='},
   SkillUp: {label:'SkillUp', key:'skillup', mark:'SU', search:'https://skillup.market/search/?q='}
 };
@@ -175,6 +176,18 @@ export function panelContent(d,catalog) {
     <div class="details"><h3>Характеристики</h3>${details(d,catalog)}</div>`;
 }
 
+// Два коротких параметра конкретной версии. Все остальные остаются в панели.
+function highlights(d){
+  const fields={
+    mice:['weight','sensor','shape','connection'],
+    keys:['format','rt','actuation','software','connection'],
+    mech:['format','software','mount','connection'],
+    audio:['connection','impedance','codec','chip','driver','pattern']
+  };
+  return (fields[d.category] || []).map(k=>d.params?.[k])
+    .filter(v=>v && String(v).length<=35).slice(0,2)
+    .map(v=>'<span>'+escape(String(v).replace(/(\d)г$/,'$1 г'))+'</span>').join('');
+}
 export function card(d, ctx) {
   const title=escape(d.name);
   const attrs='type="button" data-action="expand" aria-controls="device-panel" aria-haspopup="dialog"';
@@ -201,6 +214,7 @@ export function card(d, ctx) {
         ${d.warning?`<small class="warning-text">${escape(d.warning)}</small>`:''}
       </span>
     </button>
+    <div class="highlights">${highlights(d)}</div>
     <div class="card-metrics">
       <div class="price${price.maxAmount?' range':''}">${escape(priceText(price))}<small title="${escape(caption)}">${escape(short)}</small></div>
       <div class="grade" title="${escape(d.tierNote || 'Нет оценки')}" aria-label="${gradeLabel(d)} · ${escape(d.tier || 'Нет оценки')}">${tier(d.tier)}<span>${gradeLabel(d)}</span></div>
@@ -210,7 +224,7 @@ export function card(d, ctx) {
     </div></article>`;
 }
 export function listing(items,ctx) {
-  return `<div class="device-grid">${items.map(d=>card(d,ctx)).join('')}</div>`;
+  return `<div class="column-head" aria-hidden="true"><span>Модель</span><span>Характеристики</span><span>Оценка</span><span>Цена и источник</span><span>Магазины</span></div><div class="device-grid">${items.map(d=>card(d,ctx)).join('')}</div>`;
 }
 export function comparison(items,catalog) {
   const dataRow=(label,fn)=>`<tr><th scope="row">${escape(label)}</th>${items.map(d=>`<td>${fn(d)}</td>`).join('')}</tr>`;
